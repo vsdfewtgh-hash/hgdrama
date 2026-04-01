@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.EdgeGradientLayout android:layout_width="match_parent" android:layout_height="wrap_content" app:fqbase_edge_position="left|right" app:fqbase_edge_width="16.0dp">
+        <com.dragon.read.component.biz.impl.bookshelf.moredetail.bookinfo.RecyclerViewAtViewPager2 android:id="@id/recycler_view" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </com.dragon.read.widget.EdgeGradientLayout>
+</merge>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom" android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="bottom" android:id="@id/simple_header_iv" android:visibility="gone" android:layout_width="29.0dp" android:layout_height="16.0dp" android:layout_marginEnd="4.0dp" />
+    <RelativeLayout android:layout_gravity="bottom" android:id="@id/simple_header_tag" android:background="@drawable/bg_rectangle_gray_radius_2" android:layout_width="wrap_content" android:layout_height="16.0dp" android:paddingStart="4.0dp" android:paddingEnd="4.0dp" android:layout_marginEnd="4.0dp" app:skinTintBgColor="@color/skin_tint_color_0FFFFFFF" app:skinTintBgMode="@integer/skin_tint_change">
+        <ImageView android:id="@id/simple_header_original_iv" android:background="@drawable/simple_story_icon" android:visibility="gone" android:layout_width="10.0dp" android:layout_height="10.0dp" android:layout_centerVertical="true" android:layout_marginEnd="2.0dp" app:skinTintBgColor="@color/skin_tint_color_99FFFFFF" app:skinTintBgMode="@integer/skin_tint_change" />
+        <TextView android:textSize="10.0dp" android:textColor="@color/skin_color_short_story_303030_light" android:gravity="center" android:id="@id/simple_header_tv" android:layout_width="wrap_content" android:layout_height="17.0dp" android:text="" android:layout_toEndOf="@id/simple_header_original_iv" />
+    </RelativeLayout>
+</FrameLayout>

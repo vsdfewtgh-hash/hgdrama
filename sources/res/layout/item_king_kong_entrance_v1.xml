@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/item_king_kong_entrance_v1_0" android:background="@drawable/skin_bg_2_r8_light" android:padding="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:id="@id/entrance_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" app:layout_constraintStart_toStartOf="@id/sub_info" app:layout_constraintTop_toTopOf="@id/icon" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="11.0sp" android:textColor="@color/skin_color_gray_40_light" android:id="@id/sub_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" app:layout_constraintEnd_toStartOf="@id/icon" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/entrance_name" />
+    <com.dragon.read.base.basescale.ScaleSimpleDraweeView android:id="@id/icon" android:layout_width="40.0dp" android:layout_height="40.0dp" android:scaleType="fitXY" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

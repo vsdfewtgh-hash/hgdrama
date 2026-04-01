@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/root_layout" android:background="@drawable/fqbase_shape_video_toast" android:layout_width="180.0dp" android:layout_height="36.0dp" android:alpha="0.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/commonui_volume_progressbar_icon" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginStart="12.0dp" android:layout_marginEnd="8.0dp" app:lottie_autoPlay="false" app:lottie_fileName="video_volume_animator.json" app:lottie_loop="false" />
+    <ProgressBar android:id="@id/commonui_volume_progressbar" android:layout_width="0.0dp" android:layout_height="2.0dp" android:layout_weight="1.0" android:layout_marginEnd="20.0dp" style="@style/video_sub_progressbar_style" />
+</LinearLayout>

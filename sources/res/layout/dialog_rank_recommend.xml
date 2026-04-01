@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/bg_annual_rank_dialog" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:layout_gravity="top" android:id="@id/title_bar" android:background="@drawable/ic_rank_dialog_header" android:layout_width="match_parent" android:layout_height="48.0dp" android:text="@string/rank_my_recommend" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/iv_close" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/skin_ic_drop_down_arrow_light" android:scaleType="fitXY" android:contentDescription="@string/close" android:layout_marginStart="16.0dp" app:layout_constraintBottom_toBottomOf="@id/title_bar" app:layout_constraintStart_toStartOf="@id/title_bar" app:layout_constraintTop_toTopOf="@id/title_bar" app:tint="@color/black" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/title_bar" />
+</androidx.constraintlayout.widget.ConstraintLayout>

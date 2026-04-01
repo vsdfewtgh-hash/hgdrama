@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:clipChildren="false" android:layout_width="48.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/layout_profile" android:paddingBottom="16.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center_horizontal" android:id="@id/img_profile_cover" android:layout_width="46.0dp" android:layout_height="46.0dp" app:placeholderImage="@null" app:roundAsCircle="true" app:roundingBorderColor="@color/color_FFFFFF_80" app:roundingBorderPadding="1.0dp" app:roundingBorderWidth="1.0dp" />
+        <ImageView android:layout_gravity="right|bottom" android:id="@id/icon_douyin" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/icon_ugc_video_douyin_flag" />
+        <ImageView android:layout_gravity="center|bottom" android:id="@id/img_add_follow" android:layout_width="32.0dp" android:layout_height="33.0dp" android:layout_marginBottom="-16.0dp" android:src="@drawable/icon_ugc_video_follow" />
+        <ImageView android:layout_gravity="center|bottom" android:id="@id/img_followed" android:visibility="gone" android:layout_width="32.0dp" android:layout_height="33.0dp" android:layout_marginBottom="-16.0dp" android:src="@drawable/icon_ugc_video_followed" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/layout_digg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" app:layout_constraintTop_toBottomOf="@id/layout_profile">
+        <com.dragon.read.social.ui.VideoDiggView android:id="@id/like_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" app:digg_animation_layout_size="46.0dp" app:digg_layout_size="46.0dp" app:digg_state_off_icon="@null" app:digg_state_on_icon="@null" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/layout_comment" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" app:layout_constraintTop_toBottomOf="@id/layout_digg">
+        <ImageView android:id="@id/comment_btn" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/icon_video_rec_book_comment" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/like_btn" />
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/color_FFFFFF_80" android:id="@id/comment_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

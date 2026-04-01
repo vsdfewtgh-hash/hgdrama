@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/setting_layout" android:background="@android:color/holo_blue_light" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/view_top_line" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <View android:layout_gravity="bottom" android:id="@id/view_bottom_line" android:background="@color/reader_black_theme_text_color" android:layout_width="match_parent" android:layout_height="0.5dp" android:alpha="0.1" />
+</LinearLayout>

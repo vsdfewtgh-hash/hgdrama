@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/apk/tools">
+    <com.dragon.read.multigenre.MultiGenreBookCover android:id="@id/comic_recommend_book_cover" android:layout_width="108.0dp" android:layout_height="148.0dp" app:roundedCornerRadius="@dimen/comic_detail_recommend_item_corner_radius" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/white" android:ellipsize="end" android:id="@id/comic_recommend_book_name" android:layout_width="108.0dp" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:maxLines="1" style="@style/normalText" tools:text="斗破苍穹" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="#65ffffff" android:id="@id/comic_recommend_book_score" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" tools:text="斗破苍穹" />
+</LinearLayout>

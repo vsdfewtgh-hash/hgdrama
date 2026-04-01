@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="374.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="top" android:id="@id/gradient_view" android:layout_width="match_parent" android:layout_height="124.0dp" />
+    <View android:layout_gravity="bottom" android:background="@color/skin_color_bg_card_ff_light" android:layout_width="match_parent" android:layout_height="254.0dp" />
+    <LinearLayout android:layout_gravity="center|top" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="88.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@color/color_D7A461" android:id="@id/tv_top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/open_vip_unlock_simple_reader" />
+        <ImageView android:layout_gravity="center_vertical" android:layout_width="4.0dp" android:layout_height="7.0dp" android:layout_marginLeft="7.0dp" android:src="@drawable/icon_entrance" android:scaleType="fitXY" />
+    </LinearLayout>
+    <FrameLayout android:layout_gravity="center|bottom" android:id="@id/privilege_area" android:background="@drawable/skin_privilege_bg_light" android:layout_width="match_parent" android:layout_height="228.0dp" android:layout_marginBottom="14.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+            <View android:layout_gravity="center_vertical" android:background="@color/skin_color_gray_40_light" android:layout_width="30.0dp" android:layout_height="0.5dp" android:alpha="0.2" />
+            <View android:layout_gravity="center_vertical" android:id="@id/dot1" android:background="@drawable/skin_point_light" android:layout_width="2.0dp" android:layout_height="2.0dp" android:layout_marginLeft="2.0dp" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp" android:text="@string/vip_privilege_desc" />
+            <View android:layout_gravity="center_vertical" android:id="@id/dot2" android:background="@drawable/skin_point_light" android:layout_width="2.0dp" android:layout_height="2.0dp" android:layout_marginRight="2.0dp" />
+            <View android:layout_gravity="center_vertical" android:background="@color/skin_color_gray_40_light" android:layout_width="30.0dp" android:layout_height="0.5dp" android:alpha="0.2" />
+        </LinearLayout>
+        <GridLayout android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="144.0dp" android:layout_marginTop="54.0dp" android:rowCount="2" android:columnCount="4">
+            <com.dragon.read.component.biz.impl.sreader.VipPrivilegeItem android:id="@id/item1" android:visibility="gone" android:layout_width="70.0dp" android:layout_height="64.0dp" android:layout_marginLeft="6.0dp" android:layout_marginRight="6.0dp" android:layout_marginBottom="16.0dp" android:layout_column="0" android:layout_row="0" />
+            <com.dragon.read.component.biz.impl.sreader.VipPrivilegeItem android:id="@id/item2" android:visibility="gone" android:layout_width="70.0dp" android:layout_height="64.0dp" android:layout_marginLeft="6.0dp" android:layout_marginRight="6.0dp" android:layout_marginBottom="16.0dp" android:layout_column="1" android:layout_row="0" />
+            <com.dragon.read.component.biz.impl.sreader.VipPrivilegeItem android:id="@id/item3" android:visibility="gone" android:layout_width="70.0dp" android:layout_height="64.0dp" android:layout_marginLeft="6.0dp" android:layout_marginRight="6.0dp" android:layout_marginBottom="16.0dp" android:layout_column="2" android:layout_row="0" />
+            <com.dragon.read.component.biz.impl.sreader.VipPrivilegeItem android:id="@id/item4" android:visibility="gone" android:layout_width="70.0dp" android:layout_height="64.0dp" android:layout_marginLeft="6.0dp" android:layout_marginRight="6.0dp" android:layout_marginBottom="16.0dp" android:layout_column="3" android:layout_row="0" />
+            <com.dragon.read.component.biz.impl.sreader.VipPrivilegeItem android:id="@id/item5" android:visibility="gone" android:layout_width="70.0dp" android:layout_height="64.0dp" android:layout_marginLeft="6.0dp" android:layout_marginRight="6.0dp" android:layout_column="0" android:layout_row="1" />
+            <com.dragon.read.component.biz.impl.sreader.VipPrivilegeItem android:id="@id/item6" android:visibility="gone" android:layout_width="70.0dp" android:layout_height="64.0dp" android:layout_marginLeft="6.0dp" android:layout_marginRight="6.0dp" android:layout_column="1" android:layout_row="1" />
+            <com.dragon.read.component.biz.impl.sreader.VipPrivilegeItem android:id="@id/item7" android:visibility="gone" android:layout_width="70.0dp" android:layout_height="64.0dp" android:layout_marginLeft="6.0dp" android:layout_marginRight="6.0dp" android:layout_column="2" android:layout_row="1" />
+            <com.dragon.read.component.biz.impl.sreader.VipPrivilegeItem android:id="@id/item8" android:visibility="gone" android:layout_width="70.0dp" android:layout_height="64.0dp" android:layout_marginLeft="6.0dp" android:layout_marginRight="6.0dp" android:layout_column="3" android:layout_row="1" />
+        </GridLayout>
+    </FrameLayout>
+</FrameLayout>

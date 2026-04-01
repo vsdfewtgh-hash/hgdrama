@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.social.post.feeds.widget.CommunityTagLayout android:id="@id/interactive_info" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginEnd="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/img_close" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.dragon.read.base.basescale.ScaleImageView android:id="@id/img_close" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginTop="0.5dp" android:src="@null" app:layout_constraintBottom_toBottomOf="@id/interactive_info" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/interactive_info" app:layout_constraintTop_toTopOf="@id/interactive_info" />
+</androidx.constraintlayout.widget.ConstraintLayout>

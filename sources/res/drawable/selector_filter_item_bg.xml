@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="false" android:drawable="@color/color_gray_03" />
+    <item android:state_selected="true" android:drawable="@color/color_orange_brand_10" />
+    <item android:drawable="@color/color_gray_03" />
+</selector>

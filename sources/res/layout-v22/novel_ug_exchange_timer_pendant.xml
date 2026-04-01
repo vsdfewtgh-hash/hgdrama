@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_root" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="2.0dp" android:paddingEnd="8.0dp" android:elevation="2.0dp" android:paddingVertical="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0sp" android:textColor="@color/color_000000" android:id="@id/tv_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:maxEms="10" android:layout_marginStart="4.0dp" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/color_000000" android:gravity="center_vertical" android:id="@id/tv_countdown" android:layout_width="36.0dp" android:layout_height="wrap_content" android:layout_marginStart="4.0dp" />
+    <ImageView android:id="@id/iv_arrow" android:visibility="gone" android:layout_width="10.0dp" android:layout_height="10.0dp" android:scaleType="fitXY" />
+</LinearLayout>

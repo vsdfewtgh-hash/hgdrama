@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="false">
+        <selector>
+            <item android:state_enabled="true">
+                <layer-list>
+                    <item>
+                        <shape android:shape="oval">
+                            <size android:height="12.0dp" android:width="12.0dp" />
+                            <solid android:color="#663464ad" />
+                        </shape>
+                    </item>
+                    <item android:drawable="@drawable/community_icon_unselect" />
+                </layer-list>
+            </item>
+            <item android:state_enabled="false">
+                <layer-list>
+                    <item>
+                        <shape android:shape="oval">
+                            <size android:height="12.0dp" android:width="12.0dp" />
+                            <solid android:color="#663464ad" />
+                        </shape>
+                    </item>
+                    <item android:drawable="@drawable/community_icon_unselect" />
+                </layer-list>
+            </item>
+        </selector>
+    </item>
+    <item android:state_checked="true">
+        <layer-list>
+            <item>
+                <shape android:shape="oval">
+                    <size android:height="12.0dp" android:width="12.0dp" />
+                    <solid android:color="#ff3464ad" />
+                </shape>
+            </item>
+            <item android:drawable="@drawable/fqbase_icon_selected" />
+        </layer-list>
+    </item>
+</selector>

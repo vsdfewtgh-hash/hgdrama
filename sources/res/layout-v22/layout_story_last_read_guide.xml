@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/last_read_guide_container" android:background="@drawable/fqbase_bg_rectangle_radius_20" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="14.0dp" android:paddingEnd="16.0dp" android:backgroundTint="@color/color_6B6B6B" android:paddingVertical="6.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_back_last_read" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/story_back_last_read" />
+    <TextView android:id="@id/tv_back_last_read" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/return_original_progress" android:layout_marginStart="4.0dp" />
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipChildren="false" android:layout_width="match_parent" android:layout_height="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.video.view.ProhibitVerticalScorllSeekBar android:layout_gravity="center_vertical" android:id="@id/sb_seek_bar" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="match_parent" android:layout_height="30.0dp" app:background_progress_color_fixed="@color/color_FFFFFF_10" app:left_right_round_radius_fixed="1.0dp" app:left_right_round_style_fixed="true" app:progress_height_fixed="1.5dp" app:round_point_style_fixed="false" app:secondary_progress_color_fixed="@color/transparent" app:thumb_color_fixed="@color/transparent" app:track_color_fixed="@color/color_FFFFFF_30" />
+    <FrameLayout android:layout_gravity="center_vertical" android:id="@id/thumb_layout" android:clipChildren="false" android:layout_width="72.0dp" android:layout_height="72.0dp">
+        <ImageView android:layout_gravity="center" android:id="@id/iv_thumb_icon" android:layout_width="4.0dp" android:layout_height="4.0dp" android:src="@drawable/video_rec_book_seek_bar_thumb_default" />
+    </FrameLayout>
+</FrameLayout>

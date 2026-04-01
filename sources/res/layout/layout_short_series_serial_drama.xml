@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_16" android:textColor="@color/color_white" android:id="@id/title_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:includeFontPadding="false" android:layout_marginStart="16.0dp" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/serial_drama_recycler_view" android:fadingEdgeLength="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:requiresFadingEdge="horizontal" />
+    <View android:id="@id/divider_view" android:background="@color/color_FFFFFF_08" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="20.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+</merge>

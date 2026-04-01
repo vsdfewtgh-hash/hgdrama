@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="12.0sp" android:id="@id/emoji_text_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/emoji_text_item_margin_start"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root_view" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="right" android:id="@id/tips_top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fqbase_bg_para_popup_top" android:layout_marginEnd="30.0dp" />
+    <LinearLayout android:gravity="center" android:background="@drawable/bg_polaris_progress_tip" android:layout_width="wrap_content" android:layout_height="40.0dp">
+        <ImageView android:id="@id/tips_icon" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/icon_gold_coin_video_counter" android:layout_marginStart="16.0dp" android:layout_marginEnd="4.0dp" />
+        <TextView android:textSize="14.0dp" android:textColor="@color/color_FFFFFF" android:layout_gravity="center" android:id="@id/tips_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_marginEnd="16.0dp" />
+    </LinearLayout>
+</LinearLayout>

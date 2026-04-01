@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="top" android:orientation="horizontal" android:background="@color/skin_color_bg_fa_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="50.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/anim_icon_book_mall" app:lottie_autoPlay="false" app:lottie_loop="false" style="@style/main_bottom_bar_anim_style" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/anim_icon_book_category" app:lottie_autoPlay="false" app:lottie_loop="false" style="@style/main_bottom_bar_anim_style" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/anim_icon_community_tab" app:lottie_autoPlay="false" app:lottie_loop="false" style="@style/main_bottom_bar_anim_style" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/anim_icon_polaris" app:lottie_autoPlay="false" app:lottie_loop="false" style="@style/main_bottom_bar_anim_style" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/anim_icon_book_shelf" app:lottie_autoPlay="false" app:lottie_loop="false" style="@style/main_bottom_bar_anim_style" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/anim_icon_mine" app:lottie_autoPlay="false" app:lottie_loop="false" style="@style/main_bottom_bar_anim_style" />
+</LinearLayout>

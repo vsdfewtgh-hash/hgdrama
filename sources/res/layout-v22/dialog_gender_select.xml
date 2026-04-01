@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/container" android:background="@drawable/bg_gender_dialog_light" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/layout" android:layout_width="156.0dp" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+            <FrameLayout android:id="@id/layout_all_gender" android:paddingTop="15.0dp" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="15.0dp">
+                <TextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_color_black_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/all_gender" />
+                <ImageView android:layout_gravity="end|center" android:visibility="invisible" android:layout_width="@dimen/fqbase_dp_16" android:layout_height="@dimen/fqbase_dp_16" android:src="@drawable/ic_selected_orange" app:skinTintColor="@color/skin_color_orange_brand_dark" app:skinTintLightColor="@color/skin_color_orange_brand_light" />
+            </FrameLayout>
+            <View android:background="@color/skin_color_1A000000_light" android:layout_width="match_parent" android:layout_height="0.5dp" />
+            <FrameLayout android:id="@id/layout_male_gender" android:paddingTop="15.0dp" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="15.0dp">
+                <TextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_color_black_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/male_novel" />
+                <ImageView android:layout_gravity="end|center" android:visibility="invisible" android:layout_width="@dimen/fqbase_dp_16" android:layout_height="@dimen/fqbase_dp_16" android:src="@drawable/ic_selected_orange" app:skinTintColor="@color/skin_color_orange_brand_dark" app:skinTintLightColor="@color/skin_color_orange_brand_light" />
+            </FrameLayout>
+            <View android:background="@color/skin_color_1A000000_light" android:layout_width="match_parent" android:layout_height="0.5dp" />
+            <FrameLayout android:id="@id/layout_female_gender" android:paddingTop="15.0dp" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="15.0dp">
+                <TextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_color_black_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/female_novel" />
+                <ImageView android:layout_gravity="end|center" android:visibility="invisible" android:layout_width="@dimen/fqbase_dp_16" android:layout_height="@dimen/fqbase_dp_16" android:src="@drawable/ic_selected_orange" app:skinTintColor="@color/skin_color_orange_brand_dark" app:skinTintLightColor="@color/skin_color_orange_brand_light" />
+            </FrameLayout>
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

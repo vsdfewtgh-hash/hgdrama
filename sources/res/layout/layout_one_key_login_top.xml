@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/color_202224" android:layout_width="match_parent" android:layout_height="210.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_width="128.0dp" android:layout_height="112.0dp" android:src="@drawable/mine_bg_one_key_login_top_right" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:layout_width="109.0dp" android:layout_height="160.0dp" android:layout_marginTop="125.0dp" android:src="@drawable/mine_bg_one_key_login_top_left" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:theme="@style/fqbase_BoldText" android:textSize="20.0sp" android:textColor="@color/color_FFFFFF" android:id="@id/title_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:layout_marginTop="90.0dp" android:text="@string/mine_login_top_text_onekey" android:lineSpacingExtra="10.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

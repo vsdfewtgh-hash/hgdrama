@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fqreader_biz_robot_guess_ask_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:text="@string/fqreader_string_ai_book_guess_ask_title" />
+    <LinearLayout android:orientation="vertical" android:id="@id/question_container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

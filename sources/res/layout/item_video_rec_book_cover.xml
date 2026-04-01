@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root_container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="42.0dp" android:layout_height="60.0dp" android:layout_marginStart="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.ScaleBookCover android:layout_gravity="center" android:id="@id/book_cover" android:layout_width="42.0dp" android:layout_height="60.0dp" app:disableScale="true" app:shadow_width="0.0dp" app:skinEnable="false" />
+    <View android:layout_gravity="center" android:id="@id/stroke_view" android:background="@drawable/shape_selected_video_rec_book_cover" android:visibility="gone" android:layout_width="46.0dp" android:layout_height="64.0dp" />
+</FrameLayout>

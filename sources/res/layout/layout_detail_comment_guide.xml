@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@color/skin_color_gray_08_light" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:paddingTop="20.0dp" android:paddingBottom="20.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:id="@id/look_comment_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/look_all_book_comment" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="center_vertical" android:id="@id/look_comment_right_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_detail_comment_new_arrow" app:layout_constraintBottom_toBottomOf="@id/look_comment_tv" app:layout_constraintStart_toEndOf="@id/look_comment_tv" app:layout_constraintTop_toTopOf="@id/look_comment_tv" app:skinTintColor="@color/skin_color_black_dark" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <solid android:color="@color/color_F8F8F8" />
+        </shape>
+    </item>
+    <item android:bottom="64.0dp">
+        <bitmap android:gravity="center|bottom" android:src="@mipmap/icon_splash" />
+    </item>
+</layer-list>

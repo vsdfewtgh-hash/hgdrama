@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:id="@id/tv_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:includeFontPadding="false" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.dragon.read.widget.CommonStarView android:id="@id/top_star" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginStart="3.0dp" app:enableClick="false" app:enableScale="true" app:layout_constraintLeft_toRightOf="@id/tv_num" app:layout_constraintTop_toTopOf="@id/tv_num" app:starEmptyDrawable="@drawable/fqbase_icon_small_empty_star" app:starFullDrawable="@drawable/fqbase_icon_small_full_star" app:starHalfDrawable="@drawable/fqbase_icon_small_half_star" app:starHeight="16.0dp" app:starMargin="2.0dp" app:starWidth="16.0dp" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:id="@id/tv_description" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:drawablePadding="4.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_num" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

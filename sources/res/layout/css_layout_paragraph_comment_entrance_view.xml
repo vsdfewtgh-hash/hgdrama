@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.community.saas.ui.view.gesture.InterceptDispatchTouchConstraintLayout android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_paragraph_base" android:layout_width="32.0dp" android:layout_height="32.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textSize="8.0sp" android:textColor="@color/color_66000000" android:gravity="center" android:id="@id/tv_comment_count" android:layout_width="32.0dp" android:layout_height="32.0dp" android:includeFontPadding="false" app:layout_constraintBottom_toBottomOf="@id/iv_paragraph_base" app:layout_constraintLeft_toLeftOf="@id/iv_paragraph_base" app:layout_constraintRight_toRightOf="@id/iv_paragraph_base" app:layout_constraintTop_toTopOf="@id/iv_paragraph_base" />
+</com.dragon.community.saas.ui.view.gesture.InterceptDispatchTouchConstraintLayout>

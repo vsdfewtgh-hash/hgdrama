@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/video_web_sdk_video_bottomshadow" android:layout_width="match_parent" android:layout_height="40.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0sp" android:textColor="#ffffff" android:id="@id/video_web_sdk_video_time_play" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="14.0dp" android:layout_marginRight="12.0dp" android:text="00:00" android:shadowColor="#72000000" android:shadowDx="0.0" android:shadowDy="0.0" android:shadowRadius="2.0" />
+    <FrameLayout android:layout_gravity="center_vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <SeekBar android:id="@id/video_web_sdk_video_seekbar" android:background="@null" android:paddingLeft="0.0dp" android:paddingTop="8.0dp" android:paddingRight="0.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxHeight="1.0dp" android:max="100" android:progressDrawable="@drawable/video_web_sdk_video_seek_progress" android:minHeight="1.0dp" android:thumb="@drawable/video_web_sdk_video_seek_thumb" android:thumbOffset="0.0dp" />
+    </FrameLayout>
+    <TextView android:textSize="12.0sp" android:textColor="#ffffff" android:id="@id/video_web_sdk_video_time_total_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="00:00" android:shadowColor="#72000000" android:shadowDx="0.0" android:shadowDy="0.0" android:shadowRadius="2.0" />
+    <ImageView android:id="@id/video_web_sdk_video_full_screen" android:paddingLeft="14.0dp" android:paddingRight="14.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/video_web_sdk_video_fullscreen_enter" android:scaleType="center" />
+</LinearLayout>

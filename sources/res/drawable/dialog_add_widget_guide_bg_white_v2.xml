@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#ffffff" />
+    <corners android:topLeftRadius="@dimen/vivo_low_version_widget_guide_bg_v2" android:topRightRadius="@dimen/vivo_low_version_widget_guide_bg_v2" android:bottomLeftRadius="@dimen/vivo_low_version_widget_guide_bg_v2" android:bottomRightRadius="@dimen/vivo_low_version_widget_guide_bg_v2" />
+</shape>

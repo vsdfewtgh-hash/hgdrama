@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="44.0dp" android:layout_height="63.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/book_item_shadow" android:background="@drawable/fqbase_book_item_shadow" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:paddingBottom="3.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingEnd="3.0dp">
+        <FrameLayout android:id="@id/cover_content" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="1.0dp">
+            <View android:id="@id/round_background" android:background="@color/skin_color_gray_06_light" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <com.dragon.read.widget.bookcover.SimpleBookCover android:id="@id/simple_book_cover" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <com.dragon.read.component.biz.impl.bookshelf.bookshelfview.cover.SimpleBookGroupCover android:id="@id/simple_book_group_cover" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <ViewStub android:id="@id/view_stub_system_group_cover" android:layout="@layout/view_stub_system_book_cover_view" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintStart_toStartOf="parent" />
+            <com.dragon.read.component.biz.impl.bookshelf.bookshelfview.cover.BSBookListCover android:id="@id/book_list_cover" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintStart_toStartOf="parent" />
+            <com.dragon.read.component.biz.impl.bookshelf.bookshelfview.cover.BSShortSeriesCover android:id="@id/detail_short_series_cover" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintStart_toStartOf="parent" />
+            <View android:layout_gravity="end|top" android:id="@id/vip_tag" android:visibility="gone" android:layout_width="18.0dp" android:layout_height="10.0dp" />
+            <com.dragon.read.widget.RoundCornerFrameLayout android:id="@id/layout_asterisked" android:visibility="gone" android:layout_width="15.0dp" android:layout_height="12.0dp">
+                <View android:background="@drawable/shape_book_asterisk_bg" android:layout_width="match_parent" android:layout_height="match_parent" />
+                <ImageView android:layout_gravity="center" android:id="@id/icon_asterisked" android:layout_width="8.0dp" android:layout_height="8.0dp" android:src="@drawable/skin_icon_bookshelf_cover_asterisked_light" />
+            </com.dragon.read.widget.RoundCornerFrameLayout>
+            <com.facebook.drawee.view.SimpleDraweeView android:id="@id/book_cover_mask" android:layout_width="match_parent" android:layout_height="match_parent" app:placeholderImage="@null" app:placeholderImageScaleType="fitXY" />
+        </FrameLayout>
+    </FrameLayout>
+</FrameLayout>

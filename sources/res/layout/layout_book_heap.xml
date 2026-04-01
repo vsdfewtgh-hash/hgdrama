@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.ScaleBookCover android:layout_gravity="start|center" android:id="@id/cover1" android:layout_width="36.0dp" android:layout_height="54.0dp" app:roundedCornerRadius="4.0dp" app:shadow_width="3.269989dp" />
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="start|center" android:id="@id/shadow1" android:layout_width="13.0dp" android:layout_height="34.0dp" android:src="@drawable/fqbase_ic_book_heap_shadow" android:scaleType="fitXY" android:layout_marginStart="27.0dp" />
+    <com.dragon.read.widget.ScaleBookCover android:layout_gravity="start|center" android:id="@id/cover2" android:layout_width="36.0dp" android:layout_height="54.0dp" android:scaleX="0.9" android:scaleY="0.9" android:layout_marginStart="10.0dp" app:roundedCornerRadius="4.0dp" app:shadow_width="3.269989dp" />
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="start|center" android:id="@id/shadow2" android:layout_width="13.0dp" android:layout_height="34.0dp" android:src="@drawable/fqbase_ic_book_heap_shadow" android:scaleType="fitXY" android:layout_marginStart="33.0dp" />
+    <com.dragon.read.widget.ScaleBookCover android:layout_gravity="start|center" android:id="@id/cover3" android:layout_width="36.0dp" android:layout_height="54.0dp" android:scaleX="0.78" android:scaleY="0.78" android:layout_marginStart="20.0dp" app:roundedCornerRadius="4.0dp" app:shadow_width="3.269989dp" />
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="start|center" android:id="@id/shadow3" android:layout_width="13.0dp" android:layout_height="34.0dp" android:src="@drawable/fqbase_ic_book_heap_shadow" android:scaleType="fitXY" android:layout_marginStart="39.0dp" />
+</merge>

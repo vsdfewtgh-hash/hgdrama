@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/layout_coordinator_book_end_rec" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme" android:id="@id/layout_app_bar_book_end_rec" android:background="@null" android:fadingEdge="none" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp">
+            <androidx.appcompat.widget.Toolbar android:id="@id/tool_bar_book_end_rec" android:layout_width="match_parent" android:layout_height="wrap_content" app:contentInsetEnd="0.0dp" app:contentInsetStart="0.0dp" app:layout_scrollFlags="scroll">
+                <FrameLayout android:id="@id/layout_top_tips_book_end_rec" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </androidx.appcompat.widget.Toolbar>
+        </com.google.android.material.appbar.AppBarLayout>
+        <FrameLayout android:id="@id/infinite_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="8.0dp" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+            <com.dragon.read.ui.nested.ReaderNestedFrameLayout android:id="@id/book_end_rec_container" android:layout_width="match_parent" android:layout_height="match_parent">
+                <com.dragon.read.social.ui.SocialRecyclerView android:id="@id/rv_book_end_rec" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" app:layout_behavior="@string/appbar_scrolling_view_behavior" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent" app:need_footer="true" />
+            </com.dragon.read.ui.nested.ReaderNestedFrameLayout>
+            <FrameLayout android:id="@id/book_end_rec_common_loading" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+        </FrameLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

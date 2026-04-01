@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.skeletonnew.SkeletonCell android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <include android:id="@id/search_guess_image_mode" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="29.0dp" layout="@layout/layout_skeleton_search_guess" />
+        <include android:id="@id/search_guess_text_mode" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="29.0dp" layout="@layout/layout_skeleton_search_guess_text_mode" />
+        <include android:id="@id/search_hot" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="54.0dp" layout="@layout/layout_skeleton_search_hot" />
+        <include android:id="@id/search_hot_extend_category" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="54.0dp" layout="@layout/layout_skeleton_search_hot_extend_category" />
+    </LinearLayout>
+</com.dragon.read.widget.skeletonnew.SkeletonCell>

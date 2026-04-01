@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingTop="31.0dp" android:paddingBottom="32.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.bubblelayout.BubbleLayout android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" app:bvBackgroundColor="@color/skin_color_gray_03_light" app:bvCornerRadius="8.0dp" app:triangleHeight="4.299988dp" app:trianglePaddingPercent="0.5">
+        <TextView android:textColor="@color/skin_color_gold_brand_light" android:id="@id/tv_word_num" android:paddingLeft="20.0dp" android:paddingTop="10.0dp" android:paddingRight="20.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="20.0dp" android:paddingVertical="10.0dp" />
+    </com.dragon.read.widget.bubblelayout.BubbleLayout>
+    <com.dragon.read.widget.DoubleHeaderSectionSeekBar android:id="@id/section_seek_bar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="9.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="9.0dp" android:layout_marginHorizontal="9.0dp" app:cursor_height="52.0dp" app:cursor_res="@drawable/skin_double_header_seek_bar_cursor_light" app:cursor_shadow_height="12.0dp" app:cursor_shadow_width="12.0dp" app:cursor_width="72.0dp" app:offset_horizontal="21.0dp" />
+    <FrameLayout android:orientation="horizontal" android:id="@id/word_num_list_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="9.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="9.0dp" android:layout_marginHorizontal="9.0dp" />
+</LinearLayout>

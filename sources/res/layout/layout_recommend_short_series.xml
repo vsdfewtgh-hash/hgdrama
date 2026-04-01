@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/recommend_container" android:background="@drawable/skin_layout_bg_recommend_short_series_light" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/bg_holo" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <TextView android:textSize="28.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="76.0dp" android:text="@string/more_series_recommend" android:layout_marginStart="16.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:orientation="vertical" android:id="@id/more_series_container" android:background="@drawable/skin_short_series_recommend_list_bg_light" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginStart="@dimen/fqbase_dp_16" android:layout_marginEnd="16.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_title">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="458.0dp">
+            <FrameLayout android:id="@id/skeleton_container" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <View android:id="@id/alpha_view" android:background="@color/skin_color_gray_06_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/short_series_list" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </FrameLayout>
+        <View android:id="@id/line" android:background="@color/skin_color_gray_06_light" android:layout_width="match_parent" android:layout_height="0.5dp" />
+        <FrameLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/btn_change" android:layout_width="match_parent" android:layout_height="55.0dp">
+            <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/img_change" android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/skin_short_series_recommend_refresh_light" android:scaleType="fitCenter" android:layout_marginEnd="2.0dp" />
+                <TextView android:textSize="16.0sp" android:textColor="@color/skin_color_black_light" android:layout_gravity="center_vertical" android:id="@id/tv_change" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/try_change" android:includeFontPadding="false" />
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center|bottom" android:orientation="horizontal" android:id="@id/scroll_up_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+        <ImageView android:id="@id/arrow_img" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/skin_series_recommend_next_episode_light" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_40_light" android:id="@id/tv_next_episode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/scroll_up_to_play_next_episode" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

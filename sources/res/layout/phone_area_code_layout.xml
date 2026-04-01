@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat android:orientation="horizontal" android:id="@id/phone_area_code" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="20.0sp" android:textColor="@color/black" android:layout_gravity="center" android:id="@id/area_code" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/area_code_default" android:singleLine="true" />
+    <ImageView android:layout_gravity="center" android:id="@id/arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:src="@drawable/global_down_arrow" />
+</androidx.appcompat.widget.LinearLayoutCompat>

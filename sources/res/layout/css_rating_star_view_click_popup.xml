@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/clickPopupRoot" android:fitsSystemWindows="true" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/clickPopupPanel" android:background="@drawable/css_rating_click_popup_container_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/clickPopupOptionsRow" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/optionHalf" android:background="@drawable/css_rating_click_popup_option_bg_normal" android:focusable="true" android:clickable="true" android:layout_width="64.0dp" android:layout_height="36.0dp">
+                <ImageView android:id="@id/optionHalfIcon" android:layout_width="16.0dp" android:layout_height="16.0dp" />
+                <TextView android:textSize="12.0sp" android:id="@id/optionHalfText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="2.0dp" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/optionFull" android:background="@drawable/css_rating_click_popup_option_bg_normal" android:focusable="true" android:clickable="true" android:layout_width="64.0dp" android:layout_height="36.0dp" android:layout_marginStart="8.0dp">
+                <ImageView android:id="@id/optionFullIcon" android:layout_width="16.0dp" android:layout_height="16.0dp" />
+                <TextView android:textSize="12.0sp" android:id="@id/optionFullText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

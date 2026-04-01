@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/linearContainer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/frameRoot" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <com.bytedance.reader_ad.readflow.ui.ReadFlowNonRoundEntranceLayout android:id="@id/readFlowNonRoundEntranceLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="66.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+    <com.bytedance.reader_ad.readflow.ui.ReadFlowRoundEntranceLayout android:id="@id/readFlowRoundEntranceLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="66.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+    <LinearLayout android:id="@id/bottomViewAd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="76.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:layout_centerVertical="true">
+        <TextView android:textSize="15.0sp" android:textColor="@color/white_brand_chapter_front_continue_read_60" android:id="@id/textVip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="36.0dp" android:text="@string/chapter_front_vip_entrance_text" android:includeFontPadding="false" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/white_brand_chapter_front_continue_read_60" android:id="@id/textGoNextChapter" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+    </LinearLayout>
+</RelativeLayout>

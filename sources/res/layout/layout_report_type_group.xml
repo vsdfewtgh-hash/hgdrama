@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="24.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="16.0sp" android:textColor="@color/skin_color_black_light" android:id="@id/text_title_report_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" style="@style/BoldText" />
+    <com.dragon.read.widget.flow.ButtonLayout android:id="@id/layout_reason_type" android:layout_width="match_parent" android:layout_height="wrap_content" app:horizontal_space="8.0dp" app:vertical_space="8.0dp" />
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.community.common.ui.scale.CSSScaleFrameLayout android:id="@id/root_view" android:paddingBottom="12.0dp" android:visibility="gone" android:layout_width="64.0dp" android:layout_height="76.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.community.common.ui.image.ShapedSimpleDraweeView android:id="@id/image" android:layout_width="64.0dp" android:layout_height="64.0dp" android:scaleType="centerCrop" app:actualImageScaleType="centerCrop" app:roundedCornerRadius="4.0dp" app:shape_radius="4.0dp" />
+    <com.dragon.community.common.ui.scale.CSSScaleView android:layout_gravity="center" android:id="@id/icon_video_play" android:background="@null" android:layout_width="16.0dp" android:layout_height="16.0dp" />
+    <com.dragon.community.common.ui.scale.CSSScaleView android:background="@drawable/bg_comment_select" android:layout_width="64.0dp" android:layout_height="20.0dp" />
+    <com.dragon.community.common.ui.scale.CSSScaleImageView android:layout_gravity="end" android:id="@id/clear_img" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/icon_comment_select_image_delete" />
+    <androidx.appcompat.widget.AppCompatSeekBar android:layout_gravity="bottom" android:id="@id/seek_bar" android:visibility="gone" android:layout_width="match_parent" android:layout_height="4.0dp" android:layout_marginBottom="4.0dp" android:max="100" android:progress="0" android:progressDrawable="@drawable/bg_seekbar_video_panel" android:thumb="@null" android:paddingStart="4.0dp" android:paddingEnd="4.0dp" android:splitTrack="false" />
+    <FrameLayout android:id="@id/upload_fail_mask" android:background="@color/color_black_20" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:layout_gravity="center" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@null" />
+    </FrameLayout>
+</com.dragon.community.common.ui.scale.CSSScaleFrameLayout>

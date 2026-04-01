@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center" android:id="@id/simple_drawee_view_pic" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.read.widget.DragonLoadingFrameLayout android:id="@id/v_loading" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_40_light" android:gravity="center" android:id="@id/tv_error_text" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/series_post_pic_page_load_fail_retry" />
+</FrameLayout>

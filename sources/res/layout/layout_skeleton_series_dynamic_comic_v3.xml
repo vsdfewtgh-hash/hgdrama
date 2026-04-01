@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="12.0dp" android:paddingEnd="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+        <include layout="@layout/layout_skeleton_item_dynamic_comic_right" />
+        <Space android:layout_width="8.0dp" android:layout_height="8.0dp" />
+        <include layout="@layout/layout_skeleton_item_dynamic_comic_right" />
+        <Space android:layout_width="8.0dp" android:layout_height="8.0dp" />
+        <include layout="@layout/layout_skeleton_item_dynamic_comic_right" />
+    </LinearLayout>
+    <Space android:layout_width="8.0dp" android:layout_height="1.0dp" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+        <include layout="@layout/layout_skeleton_item_dynamic_comic_right" />
+        <Space android:layout_width="8.0dp" android:layout_height="8.0dp" />
+        <include layout="@layout/layout_skeleton_item_dynamic_comic_right" />
+        <Space android:layout_width="8.0dp" android:layout_height="8.0dp" />
+        <include layout="@layout/layout_skeleton_item_dynamic_comic_right" />
+    </LinearLayout>
+    <Space android:layout_width="8.0dp" android:layout_height="1.0dp" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+        <include layout="@layout/layout_skeleton_item_dynamic_comic_right" />
+        <Space android:layout_width="8.0dp" android:layout_height="8.0dp" />
+        <include layout="@layout/layout_skeleton_item_dynamic_comic_right" />
+        <Space android:layout_width="8.0dp" android:layout_height="8.0dp" />
+        <include layout="@layout/layout_skeleton_item_dynamic_comic_right" />
+    </LinearLayout>
+</LinearLayout>

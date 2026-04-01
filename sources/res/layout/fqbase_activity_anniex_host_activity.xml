@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/anniexHostRoot" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.awesome.fqhybrid.ui.view.TitleBar android:id="@id/titleBar" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:titlebar_leftIcon="@drawable/skin_fqhybrid_icon_back_light" />
+    <FrameLayout android:id="@id/customAnnieXContainer" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+</LinearLayout>

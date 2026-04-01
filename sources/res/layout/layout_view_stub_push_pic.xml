@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.social.ugc.topic.topicdetail.PushPicGoldTaskLayout android:id="@id/layout_push_pic_task" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</FrameLayout>

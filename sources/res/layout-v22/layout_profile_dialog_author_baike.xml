@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="20.0sp" android:textColor="@color/skin_color_black_light" android:id="@id/title_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:fontFamily="sans-serif-medium" android:lineHeight="28.0dp" />
+    <com.dragon.bdtext.richtext.BDRichTextView android:textColor="@color/skin_color_000000_70_light" android:id="@id/content_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" />
+</LinearLayout>

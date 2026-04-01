@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:background="@drawable/skin_bg_cash_toast_light" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="116.0dp" android:minHeight="117.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="center" android:id="@id/iv_toast_icon" android:layout_width="50.0dp" android:layout_height="50.0dp" android:scaleType="fitXY" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="15.0sp" android:textColor="@color/novel_toast_text_color" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_cash_amount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/novel_toast_text_color" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_toast_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bind_douyin_got_cash" android:lineSpacingExtra="4.0sp" />
+</LinearLayout>

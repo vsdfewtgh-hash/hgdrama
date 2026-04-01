@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/iv_forum_cover_layout" android:layout_width="28.0dp" android:layout_height="28.0dp">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_forum_cover" android:layout_width="28.0dp" android:layout_height="28.0dp" app:placeholderImage="@color/skin_color_cccccc_light" app:roundAsCircle="true" app:roundingBorderColor="@color/color_000000_10" app:roundingBorderWidth="0.5dp" />
+        <ImageView android:layout_gravity="center" android:id="@id/iv_forum_cover_default" android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/icon_select_forum" android:tint="@color/skin_color_white_light" />
+    </FrameLayout>
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="16.0sp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/tv_forum_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/select_forum_tip" android:maxLines="1" android:layout_weight="1.0" android:fontFamily="sans-serif-medium" android:layout_marginStart="8.0dp" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_forum_enter_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_right_arrow_select" android:tint="@color/skin_color_black_light" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+</merge>

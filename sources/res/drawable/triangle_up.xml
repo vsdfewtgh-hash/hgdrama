@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <rotate android:fromDegrees="45.0" android:pivotX="-10.000002%" android:pivotY="65.0%">
+            <shape android:shape="rectangle">
+                <size android:height="23.0dp" android:width="22.0dp" />
+                <solid android:color="@color/reader_global_text_03_black" />
+            </shape>
+        </rotate>
+    </item>
+</layer-list>

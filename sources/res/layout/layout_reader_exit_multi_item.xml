@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionLinearLayout android:orientation="vertical" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.ScaleBookCover android:id="@id/iv_book_cover" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" app:roundedCornerRadius="4.0dp" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/color_FF000000" android:ellipsize="end" android:gravity="start" android:id="@id/tv_book_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp" android:maxLines="2" android:includeFontPadding="false" android:lineSpacingExtra="3.0dp" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/color_000000_40" android:ellipsize="end" android:gravity="start" android:id="@id/tv_book_reader_count" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:includeFontPadding="false" />
+</com.bytedance.article.common.impression.ImpressionLinearLayout>

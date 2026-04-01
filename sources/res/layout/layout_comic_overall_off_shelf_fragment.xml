@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/frg_comic_layout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.widget.DragonLoadingFrameLayout android:layout_gravity="center" android:id="@id/comic_page_loading" android:focusable="false" android:focusableInTouchMode="false" android:visibility="gone" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.dragon.read.component.comic.impl.comic.ui.reader.ComicOverallOffShelfWidget android:id="@id/comic_overall_off_shelf_widget" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <View android:id="@id/dark_mask" android:background="@color/color_000000_40" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

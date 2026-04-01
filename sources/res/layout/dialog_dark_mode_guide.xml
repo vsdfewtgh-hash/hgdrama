@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="279.0dp" android:layout_height="wrap_content" app:cardCornerRadius="8.0dp" app:cardElevation="0.0dp" app:cardUseCompatPadding="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="top" android:id="@id/lottie_anim" android:layout_width="match_parent" android:layout_height="140.0dp" app:lottie_autoPlay="true" app:lottie_loop="true" />
+    <LinearLayout android:orientation="vertical" android:background="@color/color_282828" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="140.0dp">
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_dark" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/update_title_text" android:layout_width="224.0dp" android:layout_height="24.0dp" android:layout_marginTop="24.0dp" android:layout_marginBottom="8.0dp" android:text="@string/dark_mode_guide_title" android:singleLine="true" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/skin_color_1C2024_dark" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/update_description_text" android:scrollbars="vertical" android:layout_width="215.0dp" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:text="@string/dark_mode_guide_content" android:maxLines="4" android:lineSpacingMultiplier="1.2" />
+        <View android:background="@color/skin_color_black_dark" android:layout_width="match_parent" android:layout_height="0.5dp" android:alpha="0.1" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/update_btn_layout" android:layout_width="match_parent" android:layout_height="54.0dp">
+            <View android:layout_gravity="center_vertical" android:background="@color/color_1A000000" android:visibility="gone" android:layout_width="0.5dp" android:layout_height="17.0dp" />
+            <TextView android:theme="@style/BoldText" android:textSize="16.0sp" android:textColor="@color/skin_color_orange_brand_dark" android:gravity="center" android:id="@id/tv_i_know" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/iknow" android:includeFontPadding="false" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

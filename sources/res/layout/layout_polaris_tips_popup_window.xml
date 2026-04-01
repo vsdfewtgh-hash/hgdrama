@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root_view" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/layout_text_container" android:background="@drawable/bg_polaris_tips_popup_window" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:skinTintBgColor="@color/skin_color_common_popup_window_dark">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_polaris_tips_reward_type" android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/icon_reward_gold_day" android:layout_marginEnd="4.0dp" />
+        <TextView android:textSize="14.0dp" android:textColor="@color/skin_color_white_light" android:layout_gravity="center_vertical" android:id="@id/tv_polaris_tips_reward" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="254.0dp" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="center" android:id="@id/iv_polaris_tips_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_polaris_tips_popup_window_angle_down" app:skinTintColor="@color/skin_color_common_popup_window_dark" />
+</LinearLayout>

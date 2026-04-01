@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.fmr.comic.lib.ui.overscroll.OverScrollView android:id="@id/overScrollView" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" app:bottomOverScroll="148.0dp" app:enableEdgeGlow="false" app:enableOverFling="false" app:frictionFactorX="0.5" app:frictionFactorY="0.5" app:leftOverScroll="164.0dp" app:rightOverScroll="164.0dp" app:topOverScroll="148.0dp">
+        <FrameLayout android:id="@id/comic_container" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.fmreader.android.scale.view.ScaleView android:layout_width="match_parent" android:layout_height="match_parent">
+                <com.fmr.android.comic.reader.recyclerview.ComicRecyclerView android:id="@id/comicRecyclerView" android:layout_width="match_parent" android:layout_height="match_parent" />
+            </com.fmreader.android.scale.view.ScaleView>
+        </FrameLayout>
+    </com.fmr.comic.lib.ui.overscroll.OverScrollView>
+</merge>

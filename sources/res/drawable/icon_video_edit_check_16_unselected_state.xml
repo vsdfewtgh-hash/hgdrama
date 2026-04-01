@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="ring" android:useLevel="false" android:innerRadius="6.799988dp" android:thickness="1.1999817dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/skin_color_gray_20_light" />
+    <size android:height="16.0dp" android:width="16.0dp" />
+</shape>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/item_content_horizon_slip_entrance_0" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleLayout android:id="@id/icon_layout" android:clipChildren="false" android:layout_width="48.0dp" android:layout_height="48.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.read.base.basescale.ScaleSimpleDraweeView android:layout_gravity="center" android:id="@id/icon_bg" android:layout_width="88.0dp" android:layout_height="88.0dp" />
+        <com.dragon.read.base.basescale.ScaleSimpleDraweeView android:layout_gravity="center" android:id="@id/icon" android:layout_width="44.0dp" android:layout_height="44.0dp" />
+        <com.dragon.read.base.basescale.ScaleLayout android:layout_gravity="center" android:id="@id/anim_layout" android:layout_width="44.0dp" android:layout_height="44.0dp">
+            <com.airbnb.lottie.LottieAnimationView android:id="@id/anim_guide" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </com.dragon.read.base.basescale.ScaleLayout>
+    </com.dragon.read.base.basescale.ScaleLayout>
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:id="@id/entrance_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/end_book" android:layout_marginStart="2.0dp" app:layout_constraintBottom_toBottomOf="@id/icon_layout" app:layout_constraintStart_toEndOf="@id/icon_layout" app:layout_constraintTop_toTopOf="@id/icon_layout" />
+    <View android:id="@id/padding_bottom_placeholder" android:layout_width="48.0dp" android:layout_height="14.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/icon_layout" />
+</androidx.constraintlayout.widget.ConstraintLayout>

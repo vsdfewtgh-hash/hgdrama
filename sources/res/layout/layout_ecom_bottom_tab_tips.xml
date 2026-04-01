@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="45.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/ly_container" android:background="@drawable/bg_polaris_popup_light" android:paddingLeft="16.0dp" android:paddingTop="9.0dp" android:paddingRight="16.0dp" android:paddingBottom="9.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/iv_arrow_top_container">
+        <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center_vertical" android:id="@id/iv_icon" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginEnd="4.0dp" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/skin_common_gold_coin_tip_txt_light" android:layout_gravity="center_vertical" android:id="@id/tv_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/iv_arrow_bottom_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center" android:id="@id/iv_tips_arrow_middle_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/polaris_popup_arrow_bottom_light" android:adjustViewBounds="true" />
+    </FrameLayout>
+</LinearLayout>

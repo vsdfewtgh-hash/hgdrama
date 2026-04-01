@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:orientation="vertical" android:background="@color/color_gray_40" android:paddingLeft="16.0dp" android:paddingTop="16.0dp" android:paddingRight="16.0dp" android:paddingBottom="16.0dp" android:layout_width="250.0dp" android:layout_height="wrap_content" android:alpha="0.4" android:paddingHorizontal="16.0dp" android:paddingVertical="16.0dp">
+        <TextView android:textColor="@color/immersive_white" android:id="@id/tv_preload_period" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/immersive_white" android:id="@id/tv_hit_preload_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" />
+        <ScrollView android:layout_width="match_parent" android:layout_height="200.0dp" android:layout_marginTop="20.0dp" android:fillViewport="true">
+            <TextView android:textSize="14.0sp" android:textColor="@color/immersive_white" android:id="@id/tv_preload_list" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </ScrollView>
+    </LinearLayout>
+</FrameLayout>

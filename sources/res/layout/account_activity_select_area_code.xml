@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/nav_bar" layout="@layout/account_x_common_navigation_bar" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_view" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" android:layout_below="@id/nav_bar" android:fastScrollEnabled="false" />
+    <FrameLayout android:id="@id/header_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/nav_bar" android:alpha="0.9999">
+        <TextView android:textSize="13.0dp" android:textColor="#505050" android:gravity="center_vertical" android:id="@id/tv_letter_pin" android:background="#f8f8f8" android:paddingLeft="16.0dp" android:layout_width="match_parent" android:layout_height="40.0dp" />
+    </FrameLayout>
+    <com.dragon.read.component.biz.impl.mine.areacode.LetterSideBar android:id="@id/letter_slide_bar" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:barSelectedTextColor="@color/skin_color_orange_brand_light" app:barTextColor="@color/account_x_clickable_text_color" app:barTextSize="10.0dp" app:letterPaddingLeftAndRight="8.0dp" />
+</RelativeLayout>

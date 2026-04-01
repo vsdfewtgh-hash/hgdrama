@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.read.base.basescale.ScaleTextView android:theme="@style/fqbase_BoldText" android:textSize="20.0sp" android:textColor="@color/color_FF000000" android:id="@id/tv_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:includeFontPadding="false" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/color_FF000000" android:id="@id/tv_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" app:layout_constraintBaseline_toBaselineOf="@id/tv_num" app:layout_constraintLeft_toRightOf="@id/tv_num" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/color_66000000" android:ellipsize="end" android:id="@id/tv_description" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:maxEms="7" android:singleLine="true" android:drawablePadding="4.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_num" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionRelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_gravity="start" android:orientation="vertical" android:id="@id/book_info" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.dragon.read.widget.ScaleBookCover android:id="@id/book_cover" android:layout_width="120.0dp" android:layout_height="180.0dp" app:audio_width="45.0dp" app:baseScale="@integer/screen_default_scale_size" app:needSpecialScale="true" app:roundedCornerRadius="4.0dp" app:shadow_width="6.0dp" />
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/color_FF000000" android:ellipsize="end" android:id="@id/name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:maxLines="2" android:lines="2" />
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:ellipsize="end" android:id="@id/quality_info" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:lines="1" />
+        </LinearLayout>
+        <View android:layout_width="wrap_content" android:layout_height="20.0dp" />
+    </LinearLayout>
+</com.bytedance.article.common.impression.ImpressionRelativeLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.social.ui.ShadowViewGroup android:id="@id/shadow_view" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <androidx.cardview.widget.CardView android:id="@id/container" android:background="@drawable/skin_bg_bubble_dialog" android:layout_width="wrap_content" android:layout_height="wrap_content" app:skinTintBgColor="@color/skin_tint_color_282828" app:skinTintBgMode="@integer/skin_tint_change" />
+    </com.dragon.read.social.ui.ShadowViewGroup>
+    <ImageView android:layout_gravity="start|bottom" android:id="@id/arrow_down" android:layout_width="10.0dp" android:layout_height="6.0dp" android:layout_marginBottom="4.0dp" android:src="@drawable/bubble_arrow_down" app:skinTintColor="@color/skin_tint_color_282828" />
+    <ImageView android:layout_gravity="start|top" android:id="@id/arrow_top" android:layout_width="10.0dp" android:layout_height="6.0dp" android:layout_marginTop="4.0dp" android:src="@drawable/bubble_arrow_top" app:skinTintColor="@color/skin_tint_color_282828" />
+</FrameLayout>

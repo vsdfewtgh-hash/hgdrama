@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_search_more" android:layout_width="86.0dp" android:layout_height="44.0dp" app:placeholderImage="@drawable/skin_icon_search_more_light" app:placeholderImageScaleType="centerCrop" />
+</FrameLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center" android:id="@android:id/background" android:height="32.0dp" android:left="@dimen/brightness_seekbar_progress_margin" android:right="@dimen/brightness_seekbar_progress_margin">
+        <shape android:shape="rectangle">
+            <size android:height="24.0dp" />
+            <corners android:radius="17.0dp" />
+            <solid android:color="@color/comic_color_303030_5" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:id="@android:id/progress" android:height="32.0dp" android:left="@dimen/brightness_seekbar_progress_margin" android:right="@dimen/brightness_seekbar_progress_margin">
+        <clip>
+            <shape android:shape="rectangle">
+                <size android:height="24.0dp" />
+                <corners android:radius="17.0dp" />
+                <solid android:color="@color/comic_color_E1E1E1" />
+            </shape>
+        </clip>
+    </item>
+</layer-list>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_gravity="right|center" android:orientation="horizontal" android:id="@id/footer_view" android:background="#00ffffff" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/anim_view_left" android:layout_width="0.0dp" android:layout_height="wrap_content" />
+    <com.bytedance.awemeopen.apps.framework.card.view.widget.LoadingMoreView android:id="@id/more" android:layout_width="18.0dp" android:layout_height="38.0dp" />
+    <View android:id="@id/anim_view_middle" android:layout_width="0.0dp" android:layout_height="wrap_content" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/aos_text_quaternary" android:id="@id/tips" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/aos_video_card_left_move_tips" android:ems="1" android:includeFontPadding="false" android:layout_marginStart="3.0dp" />
+    <View android:id="@id/anim_view_right" android:layout_width="0.0dp" android:layout_height="wrap_content" />
+</LinearLayout>

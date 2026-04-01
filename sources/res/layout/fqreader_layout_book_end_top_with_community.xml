@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/top_area" android:background="@drawable/fqreader_bg_book_end_top_area_white" android:paddingLeft="24.0dp" android:paddingTop="28.0dp" android:paddingRight="24.0dp" android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/img_book_end" android:layout_width="178.0dp" android:layout_height="63.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/button_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/img_book_end">
+        <com.dragon.read.widget.button.FunctionButton android:gravity="center_horizontal" android:id="@id/go_bookshelf" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:func_icon="@drawable/fqbase_icon_go_bookshelf_new" app:func_text="@string/go_bookshelf" />
+        <com.dragon.read.widget.button.FunctionButton android:id="@id/go_bookmall" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:func_icon="@drawable/fqreader_icon_go_book_mall_new" app:func_text="@string/go_bookmall" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

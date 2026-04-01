@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.social.ui.SocialRecyclerView android:id="@id/rv_editor_tool_bar" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="6.0dp" android:paddingEnd="16.0dp" android:layout_marginEnd="74.0dp" />
+    <FrameLayout android:id="@id/right_container_editor_tool_bar" android:background="@color/skin_color_bg_fa_light" android:layout_width="84.0dp" android:layout_height="match_parent" app:layout_constraintEnd_toEndOf="parent">
+        <com.dragon.read.social.editor.ToolBarItemView android:layout_gravity="end|center" android:id="@id/right_item_editor_tool_bar" android:visibility="gone" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginEnd="16.0dp" />
+    </FrameLayout>
+    <View android:id="@id/left_shadow_editor_tool_bar" android:background="@drawable/skin_bg_shadow_fafafa_light" android:layout_width="16.0dp" android:layout_height="match_parent" app:layout_constraintStart_toStartOf="parent" />
+    <View android:id="@id/right_shadow_editor_tool_bar" android:background="@drawable/skin_bg_shadow_fafafa_light" android:layout_width="16.0dp" android:layout_height="match_parent" android:rotation="180.0" app:layout_constraintEnd_toStartOf="@id/right_container_editor_tool_bar" />
+</merge>

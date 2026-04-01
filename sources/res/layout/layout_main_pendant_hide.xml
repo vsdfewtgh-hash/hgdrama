@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="40.0dp" android:layout_height="64.0dp">
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/iv_red_packet" android:visibility="visible" android:layout_width="67.0dp" android:layout_height="100.0dp" android:layout_marginTop="36.0dp" android:scaleType="fitCenter" android:layout_marginStart="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:lottie_fileName="main_pendant_hide_reward.json" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

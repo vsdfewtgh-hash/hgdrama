@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/msg_container_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="22.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/tts_layout" app:layout_goneMarginTop="0.0dp">
+        <LinearLayout android:orientation="vertical" android:id="@id/content_layout" android:paddingLeft="12.0dp" android:paddingTop="9.5dp" android:paddingRight="12.0dp" android:paddingBottom="10.0dp" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="12.0dp">
+            <TextView android:textSize="16.0sp" android:id="@id/content_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/msg_feedback_inner_stub" android:visibility="gone" android:layout="@layout/item_robot_msg_feedback_inner" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" />
+        </LinearLayout>
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/loadingLayout" android:paddingLeft="12.0dp" android:paddingTop="10.0dp" android:paddingRight="12.0dp" android:paddingBottom="10.0dp" android:visibility="visible" android:layout_width="44.0dp" android:layout_height="40.0dp" android:paddingHorizontal="12.0dp" android:paddingVertical="10.0dp" app:lottie_autoPlay="true" app:lottie_fileName="imloading.json" app:lottie_loop="true" />
+    </FrameLayout>
+    <include layout="@layout/item_robot_msg_tts" />
+</androidx.constraintlayout.widget.ConstraintLayout>

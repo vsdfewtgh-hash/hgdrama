@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.skeletonnew.SkeletonCell android:id="@id/area_1" android:background="@color/skin_color_bg_card_ff_light" android:layout_width="wrap_content" android:layout_height="128.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:paddingTop="12.0dp" android:paddingBottom="20.0dp" android:layout_width="90.0dp" android:layout_height="wrap_content" android:paddingStart="12.0dp" android:paddingEnd="12.0dp">
+            <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:id="@id/cover" android:layout_width="42.0dp" android:layout_height="42.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:id="@id/line_1" android:layout_width="0.0dp" android:layout_height="12.0dp" android:layout_marginTop="22.0dp" app:layout_constraintLeft_toLeftOf="@id/cover" app:layout_constraintTop_toBottomOf="@id/cover" />
+            <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:layout_width="40.0dp" android:layout_height="12.0dp" android:layout_marginTop="8.0dp" app:layout_constraintLeft_toLeftOf="@id/line_1" app:layout_constraintTop_toBottomOf="@id/line_1" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.dragon.read.widget.skeletonnew.SkeletonCell>
+    <LinearLayout android:id="@id/area_2" android:layout_width="0.0dp" android:layout_height="60.0dp" android:layout_marginStart="10.0dp" app:layout_constraintLeft_toRightOf="@id/area_1" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="@id/area_1">
+        <com.dragon.read.widget.skeletonnew.SkeletonCell android:background="@color/skin_color_bg_card_ff_light" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:layout_width="26.0dp" android:layout_height="12.0dp" android:layout_marginTop="10.0dp" android:layout_marginStart="10.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </com.dragon.read.widget.skeletonnew.SkeletonCell>
+        <Space android:layout_width="10.0dp" android:layout_height="1.0dp" />
+        <com.dragon.read.widget.skeletonnew.SkeletonCell android:background="@color/skin_color_bg_card_ff_light" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:layout_width="26.0dp" android:layout_height="12.0dp" android:layout_marginTop="10.0dp" android:layout_marginStart="10.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </com.dragon.read.widget.skeletonnew.SkeletonCell>
+        <Space android:layout_width="10.0dp" android:layout_height="1.0dp" />
+        <com.dragon.read.widget.skeletonnew.SkeletonCell android:background="@color/skin_color_bg_card_ff_light" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:layout_width="26.0dp" android:layout_height="12.0dp" android:layout_marginTop="10.0dp" android:layout_marginStart="10.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </com.dragon.read.widget.skeletonnew.SkeletonCell>
+    </LinearLayout>
+    <LinearLayout android:id="@id/area_3" android:layout_width="0.0dp" android:layout_height="60.0dp" android:layout_marginTop="8.0dp" app:layout_constraintLeft_toLeftOf="@id/area_2" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/area_2">
+        <com.dragon.read.widget.skeletonnew.SkeletonCell android:background="@color/skin_color_bg_card_ff_light" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:layout_width="26.0dp" android:layout_height="12.0dp" android:layout_marginTop="10.0dp" android:layout_marginStart="10.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </com.dragon.read.widget.skeletonnew.SkeletonCell>
+        <Space android:layout_width="10.0dp" android:layout_height="1.0dp" />
+        <com.dragon.read.widget.skeletonnew.SkeletonCell android:background="@color/skin_color_bg_card_ff_light" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:layout_width="26.0dp" android:layout_height="12.0dp" android:layout_marginTop="10.0dp" android:layout_marginStart="10.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </com.dragon.read.widget.skeletonnew.SkeletonCell>
+        <Space android:layout_width="10.0dp" android:layout_height="1.0dp" />
+        <com.dragon.read.widget.skeletonnew.SkeletonCell android:background="@color/skin_color_bg_card_ff_light" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:layout_width="26.0dp" android:layout_height="12.0dp" android:layout_marginTop="10.0dp" android:layout_marginStart="10.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </com.dragon.read.widget.skeletonnew.SkeletonCell>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

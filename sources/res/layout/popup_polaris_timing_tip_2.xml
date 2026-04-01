@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root_view" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:id="@id/ll_content" android:background="@drawable/fqbase_bg_rectangle_radius_6" android:layout_width="wrap_content" android:layout_height="33.0dp" android:paddingStart="12.0dp" android:paddingEnd="12.0dp">
+        <TextView android:textSize="12.0sp" android:textColor="@color/color_FFFFFF" android:layout_gravity="center" android:id="@id/tv_polaris_timing_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="right" android:id="@id/tips_angle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_popup_window_angle_down" android:layout_marginEnd="20.0dp" />
+</LinearLayout>

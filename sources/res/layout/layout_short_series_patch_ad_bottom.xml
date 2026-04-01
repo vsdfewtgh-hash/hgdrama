@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="top" android:orientation="horizontal" android:id="@id/bottom_content_layout" android:background="@color/black" android:layout_width="match_parent" android:layout_height="56.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/color_orange_brand" android:id="@id/tv_count_time" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+    <TextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/white" android:id="@id/tv_close_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ad_close_tip" android:layout_marginStart="4.0dp" />
+    <TextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_cancel" android:background="@drawable/ad_cancel_grey_bg" android:visibility="gone" android:layout_width="48.0dp" android:layout_height="32.0dp" android:text="@string/cancel" android:layout_marginStart="12.0dp" />
+    <TextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_close_ad" android:background="@drawable/ad_cancel_grey_bg" android:visibility="gone" android:layout_width="72.0dp" android:layout_height="32.0dp" android:text="@string/close_ad" android:layout_marginStart="12.0dp" />
+</LinearLayout>

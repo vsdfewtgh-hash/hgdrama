@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="940.0dp" android:width="375.0dp" android:viewportWidth="375.0" android:viewportHeight="940.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <group>
+        <clip-path android:fillColor="#f6f6f6" android:pathData="M0 0V940H375V0" />
+    </group>
+</vector>

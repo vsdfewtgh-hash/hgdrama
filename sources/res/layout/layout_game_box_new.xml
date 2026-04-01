@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_close" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginBottom="4.0dp" android:src="@drawable/skin_ic_box_close_light" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_icon_container" android:layout_width="38.0dp" android:layout_height="43.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/iv_close">
+        <View android:background="@drawable/bg_game_box_icon_frame" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_game" android:layout_width="34.0dp" android:layout_height="34.0dp" android:layout_margin="2.0dp" app:actualImageScaleType="fitXY" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:roundedCornerRadius="4.0dp" />
+        <View android:id="@id/icon_mask" android:background="@drawable/bg_game_box_icon_mask" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_text_container" android:layout_width="54.0dp" android:layout_height="20.0dp" android:layout_marginTop="38.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/cl_icon_container">
+        <TextView android:textSize="10.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_desc" android:background="@drawable/bg_game_box_text" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/game_box_text_button_desc" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <View android:id="@id/text_mask" android:background="@drawable/bg_game_box_text_mask" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

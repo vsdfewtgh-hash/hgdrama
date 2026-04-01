@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <FrameLayout android:id="@id/empty_view" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="146.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_40_light" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="暂无内容" />
+    </FrameLayout>
+</merge>

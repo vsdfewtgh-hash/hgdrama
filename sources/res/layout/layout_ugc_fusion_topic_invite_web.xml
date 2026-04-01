@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root_container" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.hybrid.webview.SwipeRefreshWebView android:id="@id/web_container" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/title_bar_container" android:background="@color/skin_color_bg_f6_light" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/close" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="60.0dp" android:layout_height="match_parent" android:src="@drawable/fqbase_icon_web_close" android:paddingStart="20.0dp" android:paddingEnd="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" app:skinTintColor="@color/skin_color_black_dark" />
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:gravity="center" android:id="@id/title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/profile_req_book_topic" android:lines="1" android:layout_marginEnd="60.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/close" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

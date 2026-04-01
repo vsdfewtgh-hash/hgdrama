@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/skin_fqbase_shape_dialog_bg_light" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="48.0dp">
+        <com.dragon.read.widget.tag.TagLayout android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/download_catalog_card_update_status" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginStart="16.0dp" android:layout_marginEnd="50.0dp" android:layout_alignParentStart="true" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_btn" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginStart="13.0dp" android:layout_alignParentStart="true">
+            <View android:gravity="center_vertical" android:id="@id/second_icon_left_1" android:layout_width="26.0dp" android:layout_height="26.0dp" android:layout_marginEnd="2.0dp" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center_vertical" android:id="@id/second_line_left_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/descending" />
+        </LinearLayout>
+        <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/second_line_right_2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/audio_download_title" android:layout_marginEnd="60.0dp" android:layout_alignParentEnd="true" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/second_line_right_1" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/audio_download_title" android:layout_alignParentTop="true" android:layout_alignParentBottom="true" android:layout_marginEnd="16.0dp" android:layout_alignParentEnd="true" />
+        <View android:id="@id/horizontal_divide_below" android:background="@color/skin_color_gray_08_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+        <View android:id="@id/horizontal_divide" android:background="@color/skin_color_gray_08_light" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/content_container" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/content" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <com.dragon.read.widget.recyclerview.ScrollerRecyclerView android:id="@id/catalog_list_view" android:paddingBottom="50.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" app:fastScrollVerticalThumbDrawable="@drawable/selector_scroller_thumb_in_audio_detail" app:fastScrollVerticalTrackDrawable="@drawable/audio_selector_scroller_track" />
+                <com.dragon.read.widget.recyclerview.ScrollerRecyclerView android:id="@id/catalog_list_download_view" android:paddingBottom="25.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.0" app:fastScrollVerticalThumbDrawable="@drawable/selector_scroller_thumb_in_audio_detail" app:fastScrollVerticalTrackDrawable="@drawable/audio_selector_scroller_track" />
+            </FrameLayout>
+        </LinearLayout>
+        <com.dragon.read.widget.DragonLoadingFrameLayout android:layout_gravity="center" android:id="@id/loading" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+</LinearLayout>

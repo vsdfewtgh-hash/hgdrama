@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/entrance" android:background="@color/skin_color_bg_dialog_ff_light" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="12.0dp" android:paddingEnd="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleImageView android:id="@id/icon_view" android:layout_width="26.0dp" android:layout_height="26.0dp" android:scaleType="fitXY" />
+        <com.dragon.read.widget.glimmer.RoundedView android:layout_width="26.0dp" android:layout_height="26.0dp" app:rounded_view_half_of_height="true" />
+    </FrameLayout>
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:layout_gravity="center_vertical" android:id="@id/name_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dp" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/skin_color_gray_40_light" android:layout_gravity="center_vertical" android:id="@id/cue_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="20.0dp" />
+</LinearLayout>

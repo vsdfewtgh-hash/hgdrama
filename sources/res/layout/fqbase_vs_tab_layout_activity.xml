@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="@dimen/fqbase_sp_09" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/tab_bubble" android:background="@drawable/skin_sliding_tab_bubble_light" android:paddingLeft="5.0dp" android:paddingTop="2.0dp" android:paddingRight="5.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:translationX="17.0dp" android:translationY="-13.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

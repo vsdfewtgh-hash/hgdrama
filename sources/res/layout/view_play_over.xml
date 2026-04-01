@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/ll_play_over_root_layout" android:background="@color/color_000000_90" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" android:layout_marginRight="30.0dp">
+        <androidx.cardview.widget.CardView android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardCornerRadius="12.0dp">
+            <com.facebook.drawee.view.SimpleDraweeView android:id="@id/sdv_play_over_ad_icon" android:layout_width="64.0dp" android:layout_height="64.0dp" app:placeholderImage="@drawable/fqbase_ad_icon_place_holder" />
+        </androidx.cardview.widget.CardView>
+        <TextView android:theme="@style/fqbase_BoldText" android:textSize="15.0sp" android:textColor="@color/color_FFFFFF" android:id="@id/tv_play_over_ad_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/color_FFFFFF_80" android:ellipsize="end" android:gravity="center" android:id="@id/tv_play_over_ad_description" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:maxLines="2" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/color_FA6725" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_play_over_ad_replay" android:paddingLeft="20.0dp" android:paddingTop="10.0dp" android:paddingRight="20.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/replay" />
+    </LinearLayout>
+</FrameLayout>

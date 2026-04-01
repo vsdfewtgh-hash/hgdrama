@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/container_view" android:tag="layout/layout_corner_reader_top_banner_0" android:paddingLeft="16.0dp" android:paddingTop="4.0dp" android:paddingRight="16.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="32.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="32.0dp" android:layout_marginBottom="8.0dp" android:elevation="4.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/icon_view" android:layout_width="36.0dp" android:layout_height="36.0dp" />
+    <TextView android:id="@id/title_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="8.0dp" />
+</LinearLayout>

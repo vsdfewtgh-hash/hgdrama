@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <View android:id="@id/divider_old" android:background="@color/color_000000_1A" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginBottom="20.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+    <View android:id="@id/divider_new" android:background="@color/color_00000003" android:visibility="gone" android:layout_width="match_parent" android:layout_height="8.0dp" android:layout_marginBottom="20.0dp" />
+</LinearLayout>

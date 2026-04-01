@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/vp_pic" android:layout_width="match_parent" android:layout_height="300.0dp" />
+    <com.dragon.read.component.shortvideo.pictext.indicator.NumberIndicator android:textSize="12.0sp" android:textColor="@color/skin_color_white_light" android:id="@id/number_indicator" android:background="@drawable/skin_bg_number_indicator_light" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_alignTop="@id/vp_pic" android:paddingStart="7.0dp" android:paddingEnd="7.0dp" android:layout_marginEnd="16.0dp" android:layout_alignEnd="@id/vp_pic" />
+    <com.dragon.read.component.shortvideo.pictext.indicator.MaxDotIndicator android:id="@id/max_dot_indicator" android:layout_width="wrap_content" android:layout_height="10.0dp" android:layout_marginTop="10.0dp" android:layout_below="@id/vp_pic" android:layout_centerHorizontal="true" app:dot_space="4.0dp" app:dot_width="4.0dp" app:max_dot_count="6" app:small_dot_width="2.0dp" />
+</merge>

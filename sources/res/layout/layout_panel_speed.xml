@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="right" android:id="@id/speed_bg" android:background="@drawable/fullscreen_speed_bg" android:layout_width="208.0dp" android:layout_height="0.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.recyclerview.widget.RecyclerView android:layout_gravity="right" android:id="@id/speed_list" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_marginLeft="4.0dp" android:layout_marginTop="17.0dp" android:layout_marginRight="4.0dp" android:layout_marginBottom="17.0dp" app:layout_constraintBottom_toBottomOf="@id/speed_bg" app:layout_constraintLeft_toLeftOf="@id/speed_bg" app:layout_constraintRight_toRightOf="@id/speed_bg" app:layout_constraintTop_toTopOf="@id/speed_bg" />
+</androidx.constraintlayout.widget.ConstraintLayout>

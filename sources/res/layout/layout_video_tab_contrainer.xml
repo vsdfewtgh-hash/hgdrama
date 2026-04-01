@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.component.biz.impl.bookmall.widge.VideoTabScrollView android:id="@id/video_tab_scroll_view" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.dragon.read.component.biz.impl.bookmall.holder.video.view.VideoInfiniteFilterHeaderLayout android:id="@id/video_infinite_filter_layout" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <FrameLayout android:id="@id/container" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </LinearLayout>
+</com.dragon.read.component.biz.impl.bookmall.widge.VideoTabScrollView>

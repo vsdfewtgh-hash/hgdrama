@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/skin_bg_bookshelf_popup_menu" android:paddingTop="24.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:skinTintBgColor="@color/skin_tint_color_282828" app:skinTintBgMode="@integer/skin_tint_change"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/layout_popup_menu_more" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

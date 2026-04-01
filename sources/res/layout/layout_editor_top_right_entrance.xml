@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="end|top" android:id="@id/parent_view" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.social.ui.ShadowViewGroup android:id="@id/shadow_view" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.dragon.read.widget.bubblelayout.BubbleLayout android:layout_gravity="center|top" android:id="@id/content_v" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" app:bvBackgroundColor="@color/skin_color_dialog_bg_FFFFFF_light" app:bvCornerRadius="8.0dp" app:triangleGravity="top" app:triangleHeight="5.0dp" app:trianglePaddingPercent="0.875" app:triangleWidth="11.0dp">
+        <LinearLayout android:orientation="vertical" android:id="@id/entrance_list_view" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </com.dragon.read.widget.bubblelayout.BubbleLayout>
+</FrameLayout>

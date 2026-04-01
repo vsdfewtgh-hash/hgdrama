@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:layout_gravity="center" android:id="@id/adlp_hop_loading_vs" android:layout="@layout/adlp_layout_hop_loading_view" android:layout_width="256.0dp" android:layout_height="wrap_content" />
+    <ViewStub android:layout_gravity="center" android:id="@id/adlp_hop_wait_vs" android:layout="@layout/adlp_layout_hop_wait_view" android:layout_width="108.0dp" android:layout_height="wrap_content" />
+</merge>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/social_margin_horizontal" android:paddingEnd="@dimen/social_margin_horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.community.impl.list.view.StarHeaderView android:id="@id/star_header_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" />
+    <FrameLayout android:id="@id/fl_comment_tag" android:paddingBottom="5.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+        <com.dragon.community.common.ui.radiogroup.CSSMemoRadioGroup android:id="@id/comment_tag_container" android:layout_width="match_parent" android:layout_height="wrap_content" app:mrg_margin_horizontal="6.0dp" app:mrg_margin_vertical="6.0dp" />
+        <FrameLayout android:layout_gravity="end|bottom" android:id="@id/comment_tag_expand" android:background="@drawable/bg_rectangle_radius_6" android:visibility="gone" android:layout_width="30.0dp" android:layout_height="30.0dp">
+            <ImageView android:layout_gravity="center" android:id="@id/comment_tag_expand_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:scaleType="center" />
+        </FrameLayout>
+    </FrameLayout>
+    <com.dragon.community.impl.list.view.CSSCommentAiSummaryView android:id="@id/comment_ai_summary_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" />
+</LinearLayout>

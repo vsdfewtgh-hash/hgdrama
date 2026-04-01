@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_top" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fqreader_bg_reader_para_popup_top" />
+    <androidx.cardview.widget.CardView android:id="@id/card_view" android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardBackgroundColor="@color/color_303030" app:cardCornerRadius="8.0dp">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <FrameLayout android:id="@id/layout_item" android:layout_width="wrap_content" android:layout_height="54.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <com.dragon.read.widget.scroll.HorizontalOverScrollView android:id="@id/scroll_container" android:scrollbars="none" android:layout_width="wrap_content" android:layout_height="match_parent">
+                    <LinearLayout android:orientation="horizontal" android:id="@id/layout_container" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="match_parent" android:minWidth="308.0dp" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" />
+                </com.dragon.read.widget.scroll.HorizontalOverScrollView>
+                <FrameLayout android:layout_gravity="start" android:id="@id/left_arrow_layout" android:background="@drawable/fqreader_bg_left_side_para_popup_window_v2" android:layout_width="34.0dp" android:layout_height="match_parent">
+                    <ImageView android:layout_gravity="left|center" android:id="@id/left_arrow_image" android:layout_width="8.0dp" android:layout_height="16.0dp" android:layout_marginLeft="8.0dp" android:src="@drawable/fqreader_icon_arrow_left_white" />
+                </FrameLayout>
+                <FrameLayout android:layout_gravity="end" android:id="@id/right_arrow_layout" android:background="@drawable/fqreader_bg_right_side_para_popup_window_v2" android:layout_width="34.0dp" android:layout_height="match_parent">
+                    <ImageView android:layout_gravity="right|center" android:id="@id/right_arrow_image" android:layout_width="8.0dp" android:layout_height="16.0dp" android:layout_marginRight="8.0dp" android:src="@drawable/fqreader_icon_arrow_right_white" />
+                </FrameLayout>
+            </FrameLayout>
+            <FrameLayout android:id="@id/layout_content" android:layout_width="0.0dp" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/layout_item">
+                <View android:id="@id/content_bg" android:background="@color/white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+                <com.dragon.read.ui.paragraph.ReaderParaDictLayout android:id="@id/layout_dict" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+                <com.dragon.read.ui.paragraph.ReaderUnderlineOptionView android:id="@id/layout_underline" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+            </FrameLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fqreader_bg_reader_para_popup_bottom" />
+</LinearLayout>

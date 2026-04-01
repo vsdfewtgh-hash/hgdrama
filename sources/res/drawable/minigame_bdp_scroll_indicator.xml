@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/bdp_black_7" />
+    <size android:height="60.0dp" android:width="3.0dp" />
+</shape>

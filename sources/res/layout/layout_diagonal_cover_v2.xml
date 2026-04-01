@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/bg_stroke" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.component.biz.impl.bookmall.widge.bookcover.diagonalcover.SpineImage android:id="@id/book_spine" android:layout_width="16.0dp" android:layout_height="match_parent" android:scaleType="fitXY" />
+    <com.dragon.read.component.biz.impl.bookmall.widge.bookcover.diagonalcover.CoverImage android:id="@id/book_cover" android:layout_width="120.0dp" android:layout_height="180.0dp" app:roundedCornerRadius="6.0dp" />
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/color_000000_70" android:gravity="center" android:layout_gravity="center" android:id="@id/category_text" android:layout_width="105.0dp" android:layout_height="36.0dp" android:includeFontPadding="false" />
+</FrameLayout>

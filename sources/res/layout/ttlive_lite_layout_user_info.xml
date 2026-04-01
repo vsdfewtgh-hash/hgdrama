@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/user_info_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="8.0dp">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/ttlive_lite_bg_user_info" android:layout_width="116.0dp" android:layout_height="36.0dp">
+            <com.bytedance.android.live.livelite.image.HSImageView android:id="@id/head" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginLeft="2.0dp" android:scaleType="fitXY" app:failureImage="@drawable/ttlive_lite_ic_default_head_small" app:placeholderImage="@drawable/ttlive_lite_ic_default_head_small" app:roundAsCircle="true" />
+            <TextView android:textSize="12.0dp" android:textStyle="bold" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/user_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:maxLines="1" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,1 @@
+// 空的js文件，修复内测环境anniex容器一直提示bdlynx_core.js加载错误的问题

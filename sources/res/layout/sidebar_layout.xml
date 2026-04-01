@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:orientation="horizontal" android:id="@id/sidebar_root_view" android:background="@drawable/sidebar_bg" android:layout_width="wrap_content" android:layout_height="32.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="#ffffff" android:id="@id/sidebar_flage" android:layout_width="5.0dp" android:layout_height="18.0dp" android:layout_marginLeft="7.5dp" android:layout_marginRight="3.5dp" android:text="&lt;" />
+    <TextView android:textSize="12.0dp" android:textColor="#ffffff" android:id="@id/sidebar_text" android:layout_width="wrap_content" android:layout_height="16.0dp" android:layout_marginRight="8.0dp" android:maxWidth="100.0dp" android:layout_toRightOf="@id/sidebar_flage" />
+</RelativeLayout>

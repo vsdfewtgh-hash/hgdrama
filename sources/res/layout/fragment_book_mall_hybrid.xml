@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root_view_group" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/hybrid_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.read.pages.bullet.LynxCardView android:layout_gravity="center|bottom" android:id="@id/floating_card" android:visibility="gone" android:layout_width="126.0dp" android:layout_height="36.0dp" android:layout_marginBottom="58.0dp" />
+</FrameLayout>

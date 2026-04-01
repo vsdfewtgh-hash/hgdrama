@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="11.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/tv_hour" android:layout_width="16.0dp" android:layout_height="13.0dp" android:includeFontPadding="false" />
+    <TextView android:textSize="11.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/tv_colon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:layout_marginRight="2.0dp" android:layout_marginBottom="1.0dp" android:text="@string/colon" android:layout_marginHorizontal="2.0dp" />
+    <TextView android:textSize="11.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/tv_minute" android:layout_width="16.0dp" android:layout_height="13.0dp" android:includeFontPadding="false" />
+    <TextView android:textSize="11.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/tv_colon_second" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:layout_marginRight="2.0dp" android:layout_marginBottom="1.0dp" android:text="@string/colon" android:layout_marginHorizontal="2.0dp" />
+    <TextView android:textSize="11.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/tv_second" android:layout_width="16.0dp" android:layout_height="13.0dp" android:includeFontPadding="false" />
+</LinearLayout>

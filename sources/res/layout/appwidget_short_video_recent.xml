@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root" android:layout_width="80.0dp" android:layout_height="76.0dp" android:paddingStart="4.0dp" android:paddingEnd="4.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/video_cover" android:layout_width="54.0dp" android:layout_height="54.0dp" android:src="@drawable/icon_app_widget_short_video_recent_cover" android:scaleType="centerCrop" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="11.0dp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="@string/app_name" android:singleLine="true" android:layout_below="@id/video_cover" />
+    </RelativeLayout>
+</FrameLayout>

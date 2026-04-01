@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="@dimen/dp_72" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.multigenre.MultiGenreBookCover android:id="@id/video_container" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintDimensionRatio="36:51" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" app:placeholderImage="@null" app:roundedCornerRadius="@dimen/common_book_cover_corners_radius" app:roundingBorderWidth="0.0dp" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_6" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/video_container">
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/animator" android:visibility="gone" android:layout_width="18.0dp" android:layout_height="18.0dp" app:lottie_autoPlay="false" app:lottie_fileName="video_playing_with_shadow.json" app:lottie_loop="true" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/skin_color_white_light" android:ellipsize="end" android:id="@id/video_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

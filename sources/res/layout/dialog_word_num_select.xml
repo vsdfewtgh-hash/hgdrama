@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/fqbase_shape_radius_12dp_white_half" android:layout_width="match_parent" android:layout_height="wrap_content" app:skinTintBgColor="@color/skin_tint_color_1C1C1C" app:skinTintBgMode="@integer/skin_tint_change"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="start|center" android:id="@id/exit_icon" android:layout_width="18.0dp" android:layout_height="10.0dp" android:src="@drawable/icon_dialog_pull_down" android:layout_marginStart="20.0dp" app:skinTintColor="@color/skin_tint_color_CCFFFFFF" />
+        <TextView android:textSize="@dimen/fqbase_sp_18" android:textStyle="bold" android:textColor="@color/skin_color_FF000000_light" android:layout_gravity="center" android:id="@id/title_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="20.0dp" android:includeFontPadding="false" />
+        <TextView android:textColor="@color/skin_color_black_light" android:layout_gravity="end|center" android:id="@id/confirm_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/confirm" android:layout_marginEnd="17.0dp" />
+    </FrameLayout>
+    <View android:id="@id/top_divider" android:background="@color/skin_color_gray_03_light" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <com.dragon.read.component.biz.impl.category.widget.WordNumSelectLayout android:id="@id/word_num_select_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

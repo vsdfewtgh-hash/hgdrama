@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/msg_feedback_inner_layout" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/feedback_action_layout" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <FrameLayout android:id="@id/feedback_like_layout" android:background="@drawable/fqbase_bg_rectangle_radius_8_white" android:padding="6.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.dragon.read.plugin.im.view.IMInteractiveView android:id="@id/like_view" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/feedback_dislike_layout" android:background="@drawable/fqbase_bg_rectangle_radius_8_white" android:padding="6.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dp">
+            <com.dragon.read.plugin.im.view.IMInteractiveView android:id="@id/dislike_view" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+        </FrameLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/feedback_result_layout" android:background="@drawable/fqbase_bg_rectangle_radius_8_white" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="6.0dp" android:paddingEnd="8.0dp" android:paddingVertical="6.0dp">
+        <com.dragon.read.plugin.im.view.IMInteractiveView android:id="@id/feedback_result_image" android:layout_width="20.0dp" android:layout_height="20.0dp" app:enableClick="false" />
+        <TextView android:textSize="12.0sp" android:id="@id/feedback_result_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="2.0dp" />
+    </LinearLayout>
+</FrameLayout>

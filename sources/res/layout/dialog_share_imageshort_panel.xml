@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/share_image_short_container" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/short_image_view" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="48.0dp" android:layout_marginTop="31.0dp" android:layout_marginRight="48.0dp" android:adjustViewBounds="true" app:layout_constraintBottom_toTopOf="@id/image_share_panel" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:orientation="vertical" android:id="@id/image_share_panel" android:background="@drawable/fqbase_bg_share_panel_dialog" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_share_icon" android:paddingTop="32.0dp" android:paddingBottom="32.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <View android:id="@id/view_line" android:background="@color/color_1A000000" android:layout_width="match_parent" android:layout_height="0.5dp" />
+        <LinearLayout android:orientation="vertical" android:id="@id/bottom_list" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/more_icon" android:paddingTop="32.0dp" android:paddingBottom="32.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <View android:id="@id/line" android:background="@color/color_1A000000" android:layout_width="match_parent" android:layout_height="0.5dp" />
+        </LinearLayout>
+        <TextView android:textSize="16.0sp" android:textColor="@color/color_FF000000" android:gravity="center" android:id="@id/tv_cancel" android:layout_width="match_parent" android:layout_height="54.0dp" android:text="@string/dialog_negative" />
+    </LinearLayout>
+    <com.dragon.read.base.skin.SkinMaskView android:id="@id/dark_mask" android:background="@drawable/fqbase_bg_bottom_dialog_top_dark_mask" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="@id/image_share_panel" app:layout_constraintTop_toTopOf="@id/image_share_panel" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:topLeftRadius="@dimen/radius_playlet_comment_publish_dialog" android:topRightRadius="@dimen/radius_playlet_comment_publish_dialog" />
+    <solid android:color="@color/color_white_white" />
+</shape>

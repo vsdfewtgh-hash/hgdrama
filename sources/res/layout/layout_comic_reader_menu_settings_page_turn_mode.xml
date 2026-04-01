@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/comic_reader_menu_settings_page_turn_mode_container" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:gravity="center" android:layout_gravity="center" android:id="@id/turning_mode_up_and_down" android:background="@drawable/bg_comic_read_model_radius_normal_24" android:layout_width="wrap_content" android:layout_height="42.0dp" android:layout_weight="1.0">
+        <ImageView android:id="@id/comic_page_turning_mode_up_and_down_icon" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/comic_up_to_down_normal" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/black_70" android:gravity="center" android:id="@id/comic_page_turning_mode_up_and_down" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/comic_up_and_down_mode" android:includeFontPadding="false" android:layout_centerVertical="true" android:layout_marginStart="6.0dp" android:layout_toEndOf="@id/comic_page_turning_mode_up_and_down_icon" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:layout_gravity="center" android:id="@id/turning_mode_manga" android:background="@drawable/bg_comic_read_model_radius_normal_24" android:layout_width="wrap_content" android:layout_height="42.0dp" android:layout_weight="1.0" android:layout_marginStart="6.0dp" android:layout_marginEnd="6.0dp">
+        <ImageView android:id="@id/comic_page_turning_mode_manga_icon" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/right_to_left_normal" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/black_70" android:gravity="center" android:id="@id/comic_page_turning_mode_manga" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/comic_manga_mode" android:includeFontPadding="false" android:layout_centerVertical="true" android:layout_marginStart="6.0dp" android:layout_toEndOf="@id/comic_page_turning_mode_manga_icon" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:layout_gravity="center" android:id="@id/turning_mode_normal" android:background="@drawable/bg_comic_read_model_radius_normal_24" android:layout_width="wrap_content" android:layout_height="42.0dp" android:layout_weight="1.0">
+        <ImageView android:id="@id/comic_page_turning_mode_normal_icon" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/left_to_right_normal" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/black_70" android:gravity="center" android:id="@id/comic_page_turning_mode_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/comic_normal_mode" android:includeFontPadding="false" android:layout_centerVertical="true" android:layout_marginStart="6.0dp" android:layout_toEndOf="@id/comic_page_turning_mode_normal_icon" />
+    </RelativeLayout>
+</LinearLayout>

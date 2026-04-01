@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="100.0dp" android:layout_height="150.0dp" android:elevation="0.0dp" app:cardBackgroundColor="@color/transparent" app:cardElevation="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/shadow_bg" android:background="@drawable/fqbase_book_background_shadow" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/book_cover_layout" android:layout_width="100.0dp" android:layout_height="142.0dp" android:elevation="0.0dp" app:cardBackgroundColor="@color/transparent" app:cardElevation="0.0dp">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/book_cover_image" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" app:placeholderImage="@null" app:placeholderImageScaleType="fitXY" />
+        <com.dragon.read.widget.ComicMaskLayout android:layout_gravity="bottom" android:id="@id/comic_mask_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:cornerRadius="0.0dp" />
+        <FrameLayout android:layout_gravity="bottom" android:id="@id/fl_fake_rect_cover_bottom_layout_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <ImageView android:background="@null" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:layout_gravity="center" android:id="@id/image_audio_icon" android:visibility="gone" android:layout_width="34.0dp" android:layout_height="34.0dp" android:src="@drawable/fqbase_icon_play" />
+        <View android:id="@id/cover_mask" android:background="@color/color_000000" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.0" />
+    </FrameLayout>
+    <com.dragon.read.widget.AudioIconNew android:layout_gravity="end|bottom" android:id="@id/audio_icon_new" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" android:layout_marginEnd="-2.0dp" />
+</FrameLayout>

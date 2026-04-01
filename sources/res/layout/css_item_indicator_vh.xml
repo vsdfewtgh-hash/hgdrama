@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="8.0dp" android:layout_height="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/iv_indicator" android:layout_width="10.0dp" android:layout_height="10.0dp" android:src="@drawable/bg_indicator_white" />
+</FrameLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="20.0dp" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0sp" android:textColor="@color/skin_color_black_light" android:id="@id/tv_might_be_interested" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/might_be_interested_forum" android:layout_marginStart="16.0dp" style="@style/fqbase_BoldText" />
+    <com.dragon.read.social.ui.SocialRecyclerView android:id="@id/forum_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" />
+    <com.dragon.read.widget.SlidingPageDot android:layout_gravity="center_horizontal" android:id="@id/sliding_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" />
+</LinearLayout>

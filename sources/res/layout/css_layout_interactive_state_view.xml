@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="horizontal" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/state_view" android:layout_width="24.0dp" android:layout_height="24.0dp" />
+    <TextView android:textSize="12.0sp" android:gravity="center" android:id="@id/tv_count_right" android:layout_width="wrap_content" android:layout_height="match_parent" android:fontFamily="@font/roboto_regular" android:layout_marginStart="2.0dp" />
+    <TextView android:textSize="10.0sp" android:gravity="center|top" android:id="@id/tv_count_right_top" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginStart="0.5dp" style="@style/BoldText" />
+</merge>

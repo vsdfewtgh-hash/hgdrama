@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="bottom" android:background="@drawable/bg_comic_rectangle_radius_16" android:layout_width="match_parent" android:layout_height="194.0dp" android:layout_marginBottom="14.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="143.0dp">
+        <TextView android:textSize="12.0sp" android:textColor="@color/color_000000_60" android:gravity="center" android:layout_gravity="start|center" android:id="@id/comic_more_report" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/report_spam" android:drawableTop="@drawable/comic_report_circle" android:drawablePadding="8.0dp" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp" />
+    </FrameLayout>
+    <View android:id="@id/comic_dialog_sb_font_line" android:background="@color/color_E8E8E8" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_above="@id/comic_dialog_dismiss" />
+    <TextView android:textSize="@dimen/fqbase_sp_16" android:textColor="@color/color_303030" android:gravity="center" android:id="@id/comic_dialog_dismiss" android:layout_width="match_parent" android:layout_height="50.0dp" android:text="@string/cancel" android:layout_alignParentBottom="true" />
+</RelativeLayout>

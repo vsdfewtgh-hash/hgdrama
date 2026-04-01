@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/card_unlock_time_item" android:layout_width="wrap_content" android:layout_height="64.0dp" android:layout_marginTop="10.0dp" app:cardBackgroundColor="@color/transparent" app:cardCornerRadius="6.0dp" app:cardElevation="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <FrameLayout android:id="@id/fl_item_container" android:background="@drawable/skin_bg_audio_tts_privilege_unlock_mission_item_light" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <ImageView android:id="@id/iv_unlocktime_mission_blink" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/skin_bg_audio_tts_privilege_unlock_mission_item_blink_light" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_item_container" android:layout_width="wrap_content" android:layout_height="match_parent">
+                <ImageView android:layout_gravity="center" android:id="@id/iv_unlock_time_icon" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_marginTop="12.0dp" android:src="@drawable/ic_audio_inspire_natural_mission" />
+                <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_orange_brand_light" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_unlock_time_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:alpha="0.8" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" />
+            </LinearLayout>
+        </FrameLayout>
+    </androidx.cardview.widget.CardView>
+    <ImageView android:id="@id/btn_skip" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/skin_ic_audio_inspire_mission_skip_light" android:translationX="8.0dp" android:translationY="2.0dp" app:layout_constraintEnd_toEndOf="@id/card_unlock_time_item" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.dragon.read.widget.CommonStarView android:id="@id/star_view" android:layout_width="wrap_content" android:layout_height="wrap_content" app:maxScore="10" app:starCount="5" app:starEmptyDrawable="@drawable/skin_icon_empty_small_star_new_light" app:starFullDrawable="@drawable/skin_icon_full_small_star_new_light" app:starHeight="10.0dp" app:starMargin="1.0dp" app:starWidth="10.0dp" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:ellipsize="end" android:id="@id/tv_score_modify_info" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/modify_comment_score" android:singleLine="true" android:layout_marginStart="7.0dp" />
+        <View android:layout_gravity="center_vertical" android:id="@id/divide_line" android:background="@color/skin_color_gray_40_light" android:visibility="gone" android:layout_width="0.5dp" android:layout_height="10.0dp" android:layout_marginLeft="8.0dp" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:ellipsize="end" android:id="@id/tv_read_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:singleLine="true" />
+    </LinearLayout>
+    <TextView android:textSize="16.0sp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/tv_comment" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:includeFontPadding="false" android:lineSpacingExtra="4.0dp" />
+</merge>

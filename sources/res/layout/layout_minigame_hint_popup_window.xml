@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="end" android:id="@id/iv_top_right_arrow" android:layout_width="11.0dp" android:layout_height="5.0dp" android:src="@drawable/fqbase_icon_mini_game_guide_view" android:layout_marginEnd="6.0dp" app:skinTintColor="@color/skin_color_common_popup_window_dark" />
+    <FrameLayout android:id="@id/layout_text_container" android:background="@drawable/bg_common_popup_window" android:layout_width="102.0dp" android:layout_height="38.0dp">
+        <TextView android:textColor="@color/skin_color_white_light" android:layout_gravity="center" android:id="@id/tv_minigame_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/minigame_popup_window_text" />
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.widget.tv.SelectableInterceptEnableTextView android:textSize="16.0sp" android:textColor="@color/skin_color_black_light" android:gravity="start|center" android:id="@id/dialog_preference_mutiselect_one_oneline_first" android:background="@drawable/skin_dialog_preference_mutiselect_one_bg_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="66.0dp" android:paddingStart="20.0dp" app:checkBackgroundDrawable="@drawable/skin_dialog_preference_mutiselect_one_bg_selected_light" app:checkDrawable="@drawable/skin_dialog_tv_check_ic_light" app:drawableRightMargin="23.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:uncheckDrawable="@drawable/skin_dialog_tv_uncheck_ic_light" />
+</androidx.constraintlayout.widget.ConstraintLayout>

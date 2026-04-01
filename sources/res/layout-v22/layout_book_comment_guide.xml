@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_book_comment_guide_text_light" android:id="@id/tv_guide_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/book_comment_guide_tip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_orange_brand_light" android:id="@id/tv_guide_entrance" android:background="@drawable/skin_bg_book_comment_guide_btn_24_light" android:paddingLeft="12.0dp" android:paddingTop="4.0dp" android:paddingRight="12.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/book_comment_guide_entrance" android:paddingHorizontal="12.0dp" android:paddingVertical="4.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:skinTintBgColor="@color/color_FFFFFF_06" style="@style/fqbase_BoldText" />
+</merge>

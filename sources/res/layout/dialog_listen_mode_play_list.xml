@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root_layout" android:background="@drawable/bg_listen_mode_play_list" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/title_layout" android:layout_width="match_parent" android:layout_height="56.0dp">
+        <TextView android:theme="@style/BoldText" android:textSize="18.0sp" android:textColor="@color/skin_color_black_light" android:id="@id/title_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/listen_mode_play_list_dialog_title" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/back_btn" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/icon_listen_mode_play_list_close" android:layout_centerVertical="true" android:layout_marginStart="16.0dp" android:layout_alignParentStart="true" />
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/play_list" android:layout_width="match_parent" android:layout_height="502.0dp" />
+</LinearLayout>

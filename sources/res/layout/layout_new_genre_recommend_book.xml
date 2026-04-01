@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/comic_one_other_book_root" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_16" android:textColor="@color/color_303030" android:id="@id/big_title" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" style="@style/fqbase_BoldText" />
+    <RelativeLayout android:id="@id/comic_original_content" android:layout_width="match_parent" android:layout_height="100.0dp" android:layout_below="@id/big_title">
+        <FrameLayout android:id="@id/cover_group" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.dragon.read.widget.ScaleBookCover android:id="@id/cover" android:layout_width="68.0dp" android:layout_height="100.0dp" android:layout_marginEnd="8.0dp" app:roundedCornerRadius="4.0dp" />
+        </FrameLayout>
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="16.0sp" android:textStyle="normal" android:textColor="@color/color_303030" android:ellipsize="end" android:id="@id/book_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_alignParentTop="true" android:layout_marginEnd="14.0dp" android:layout_toStartOf="@id/book_score" android:layout_toEndOf="@id/cover_group" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="16.0sp" android:textStyle="normal" android:textColor="@color/color_303030" android:id="@id/book_score" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentEnd="true" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/color_303030_40" android:ellipsize="end" android:id="@id/introduction" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:maxLines="2" android:layout_below="@id/book_name" android:lineSpacingMultiplier="1.2" android:layout_toEndOf="@id/cover_group" style="@style/normalText" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/color_303030_40" android:ellipsize="end" android:id="@id/tags" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="1.0dp" android:maxLines="1" android:layout_alignParentBottom="true" android:layout_toEndOf="@id/cover_group" style="@style/normalText" />
+    </RelativeLayout>
+</RelativeLayout>

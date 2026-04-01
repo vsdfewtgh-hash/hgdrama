@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_container" android:background="@drawable/fqbase_shape_dialog_change_profile" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.widget.interceptenablestatus.InterceptEnableStatusTextView android:textSize="16.0sp" android:textColor="@color/color_000000" android:gravity="center" android:id="@id/generate_same_image" android:visibility="gone" android:layout_width="match_parent" android:layout_height="60.0dp" android:text="@string/generate_same_image" />
+    <View android:id="@id/view_line_generate" android:background="@color/color_E8E8E8" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <com.dragon.read.widget.interceptenablestatus.InterceptEnableStatusTextView android:textSize="16.0sp" android:textColor="@color/color_000000" android:gravity="center" android:id="@id/save_action" android:layout_width="match_parent" android:layout_height="60.0dp" android:text="@string/save" />
+    <View android:id="@id/view_line_save" android:background="@color/color_E8E8E8" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <com.dragon.read.widget.interceptenablestatus.InterceptEnableStatusTextView android:textSize="16.0sp" android:textColor="@color/color_000000" android:gravity="center" android:id="@id/collect_emoticon" android:layout_width="match_parent" android:layout_height="60.0dp" android:text="@string/collect_emoticon" />
+    <View android:id="@id/view_line_collect" android:background="@color/color_E8E8E8" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <com.dragon.read.widget.interceptenablestatus.InterceptEnableStatusTextView android:textSize="16.0sp" android:textColor="@color/color_000000" android:gravity="center" android:id="@id/cancel_action" android:layout_width="match_parent" android:layout_height="60.0dp" android:text="@string/cancel" />
+</LinearLayout>

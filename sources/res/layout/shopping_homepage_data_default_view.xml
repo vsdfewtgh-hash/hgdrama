@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/shopping_homepage_data_default_view_1898287752" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/shopping_homepage_data_default_view_328467697" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/shopping_homepage_ic_default_view" />
+    <TextView android:textSize="14.0dp" android:textColor="@color/shopping_home_color_161823" android:id="@id/mall_tv_error_status_msg" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:textSize="12.0dp" android:textColor="@color/shopping_color_alpha_60_161823" android:id="@id/mall_tv_error_status_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" />
+    <TextView android:textSize="15.0dp" android:textColor="@color/shopping_home_color_161823" android:gravity="center" android:id="@id/mall_tv_data_refresh_btn" android:background="#0d161823" android:layout_width="192.0dp" android:layout_height="36.0dp" android:layout_marginTop="20.0dp" android:text="@string/shopping_mall_refresh" />
+</LinearLayout>

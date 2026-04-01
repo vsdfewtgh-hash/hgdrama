@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/music_bg_root" android:background="@drawable/fqbase_bg_rectangle_radius_8" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dp" android:layout_marginRight="24.0dp">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#303030" android:id="@id/music_recomment_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" android:text="@string/end_line_recommend_title" app:layout_constraintLeft_toLeftOf="@id/music_bg_root" app:layout_constraintTop_toTopOf="@id/music_bg_root" />
+        <ImageView android:id="@id/music_recomment_close" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="8.0dp" android:src="@drawable/icon_music_recommend_close" app:layout_constraintRight_toRightOf="@id/music_bg_root" app:layout_constraintTop_toTopOf="@id/music_bg_root" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/music_recomment_more" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="@id/music_bg_root" app:layout_constraintLeft_toLeftOf="@id/music_bg_root" app:layout_constraintRight_toRightOf="@id/music_bg_root">
+            <TextView android:textSize="12.0sp" android:textColor="#66303030" android:id="@id/music_recomment_more_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="16.0dp" android:text="@string/end_line_recommend_bottom_tips" android:drawablePadding="6.0dp" android:drawableEnd="@drawable/fqbase_icon_sub_color_arrow_white" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root_container" android:tag="@string/special_value_143" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/loading" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.dragon.read.widget.skeletonnew.SkeletonLayout android:id="@id/skeleton_loading" android:layout_width="match_parent" android:layout_height="match_parent" app:skeleton_layout_id="@layout/layout_staggered_feed_skeleton" />
+        <com.dragon.read.widget.DragonLoadingFrameLayout android:layout_gravity="center" android:id="@id/dragon_loading" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <com.dragon.read.widget.CommonErrorView android:id="@id/error" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

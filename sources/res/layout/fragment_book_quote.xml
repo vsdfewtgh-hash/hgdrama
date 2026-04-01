@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root_container" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.social.profile.comment.CommentRecycleView android:id="@id/quote_recycler_view" android:paddingBottom="6.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <androidx.core.widget.NestedScrollView android:id="@id/loading_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.dragon.read.widget.DragonLoadingFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="180.0dp" />
+    </androidx.core.widget.NestedScrollView>
+    <androidx.core.widget.NestedScrollView android:id="@id/error_layout" android:tag="@string/special_value_114" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.dragon.read.widget.CommonErrorView android:id="@id/error_view" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </androidx.core.widget.NestedScrollView>
+</FrameLayout>

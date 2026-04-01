@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root_layout" android:background="@drawable/bg_short_series_catalog_layer" android:layout_width="match_parent" android:layout_height="@dimen/short_series_catalog_container_height"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TableLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:shrinkColumns="2" android:layout_marginStart="16.0dp" android:layout_marginEnd="48.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TableRow android:gravity="center_vertical">
+            <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleImageView android:id="@id/icon_tv" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/icon_catalog_album" android:layout_marginEnd="4.0dp" app:layout_goneMarginEnd="0.0dp" />
+            <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/type_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/select_episode_tag" />
+            <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:id="@id/update_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+        </TableRow>
+    </TableLayout>
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleImageView android:id="@id/catalog_next_top" android:layout_width="20.0dp" android:layout_height="10.0dp" android:src="@drawable/single_next" android:layout_marginEnd="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

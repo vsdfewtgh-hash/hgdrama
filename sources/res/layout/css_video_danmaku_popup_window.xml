@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_arrow_up" android:layout_width="17.0dp" android:layout_height="6.0dp" android:src="@drawable/icon_danmaku_pop_arrow_up" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:tint="@color/video_danmaku_popup_window_bg" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_popup_window_menu" android:background="@drawable/css_bg_video_danmaku_pupup_window" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/iv_arrow_up" />
+</androidx.constraintlayout.widget.ConstraintLayout>

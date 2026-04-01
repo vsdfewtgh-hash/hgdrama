@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionLinearLayout android:orientation="vertical" android:layout_width="68.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:background="@drawable/fqbase_book_item_shadow" android:paddingBottom="6.0dp" android:layout_width="68.0dp" android:layout_height="102.0dp">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_book_cover" android:layout_width="68.0dp" android:layout_height="96.0dp" android:scaleType="centerCrop" app:placeholderImage="@color/white" app:roundedCornerRadius="3.0dp" />
+        <View android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <TextView android:textSize="13.0sp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:gravity="start" android:id="@id/tv_book_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:maxLines="2" android:includeFontPadding="false" android:lineSpacingExtra="3.0dp" />
+</com.bytedance.article.common.impression.ImpressionLinearLayout>

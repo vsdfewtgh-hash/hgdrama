@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/skin_color_bg_f6_light" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/title_bar" layout="@layout/layout_draft_box_common_title_bar" />
+    <include android:id="@id/title_bar_editor" android:visibility="gone" layout="@layout/layout_draft_box_editor_title_bar" />
+    <FrameLayout android:id="@id/draft_list_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="48.0dp" />
+    <include android:id="@id/bottom_bar_editor" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" layout="@layout/layout_draft_box_bottom_bar" />
+</androidx.constraintlayout.widget.ConstraintLayout>

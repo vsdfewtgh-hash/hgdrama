@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/skin_color_bg_card_ff_light" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/bg_header" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintDimensionRatio="W,104:179" app:layout_constraintTop_toTopOf="parent" app:skinAlpha="1.0 0.0" />
+    <FrameLayout android:id="@id/top_entrance_layout" android:paddingLeft="10.0dp" android:paddingTop="16.0dp" android:paddingRight="10.0dp" android:paddingBottom="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+        <ViewStub android:id="@id/top_entrance" android:layout="@layout/view_stub_staggered_combine_card_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent" />
+    </FrameLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/content_list" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/top_entrance_layout" />
+    <FrameLayout android:id="@id/bottom_entrance_layout" android:paddingTop="10.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/content_list">
+        <ViewStub android:layout_gravity="center_horizontal" android:id="@id/bottom_button_vs" android:layout="@layout/view_stub_staggered_new_card_style_button_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

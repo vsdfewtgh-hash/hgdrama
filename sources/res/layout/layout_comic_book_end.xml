@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/comicEndPager" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/comicBookEndTitleContent" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:layout_gravity="center" android:id="@id/comicBookEndCover" android:background="@drawable/comic_book_end_cover" android:layout_width="match_parent" android:layout_height="294.0dp" android:layout_marginTop="14.0dp" android:layout_marginStart="30.0dp" />
+        <View android:layout_gravity="right|top" android:id="@id/comicBookEndCoverNew" android:background="@drawable/comic_book_end_cover_new" android:layout_width="259.0dp" android:layout_height="150.0dp" />
+        <LinearLayout android:orientation="vertical" android:id="@id/comicBookEndTitle" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/comicEndState" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="74.0dp" android:singleLine="true" android:includeFontPadding="false" />
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/white_70" android:layout_gravity="center" android:id="@id/comicEndSub" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:singleLine="true" android:includeFontPadding="false" />
+            <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/comicEndSkipLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="36.0dp">
+                <com.dragon.read.base.basescale.ScaleTextView android:theme="@style/fqbase_BoldText" android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/comicBookEndBookshelf" android:background="@drawable/comic_detail_add_book_shelf" android:layout_width="100.0dp" android:layout_height="38.0dp" android:text="@string/comic_go_bookshelf" android:singleLine="true" android:includeFontPadding="false" android:layout_marginEnd="20.0dp" />
+                <com.dragon.read.base.basescale.ScaleTextView android:theme="@style/fqbase_BoldText" android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/comicBookEndBookstore" android:background="@drawable/comic_book_end_bg" android:layout_width="100.0dp" android:layout_height="38.0dp" android:text="@string/comic_go_bookstore" android:singleLine="true" android:includeFontPadding="false" />
+            </LinearLayout>
+            <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/comicEndSkipLayoutNew" android:background="@drawable/bg_comic_end_jump_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="23.0dp">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/comicBookEndBookshelfNew" android:layout_width="130.0dp" android:layout_height="70.0dp">
+                    <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/icon_comic_end_to_bookshelf" />
+                    <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/comicBookEndBookshelfText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/comic_go_bookshelf" android:singleLine="true" />
+                </LinearLayout>
+                <View android:layout_gravity="center_vertical" android:background="@color/color_FFFFFF_10" android:layout_width="0.5dp" android:layout_height="20.0dp" />
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/comicBookEndBookstoreNew" android:layout_width="130.0dp" android:layout_height="70.0dp">
+                    <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/icon_comic_end_to_bookstore" />
+                    <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/comicBookendBookstoreText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/comic_go_bookstore" android:singleLine="true" android:includeFontPadding="false" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <RelativeLayout android:id="@id/comicEndPagerRecommendWidget" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/comicBookEndTitleContent">
+        <com.dragon.read.component.comic.impl.comic.detail.widget.ComicOriginalBookView android:id="@id/comicBookEndOriginal" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" app:parentScene="readerEnd" />
+        <com.dragon.read.component.comic.impl.comic.detail.widget.ComicRecommendView android:id="@id/comicBookEndRecommendBook" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/comicBookEndOriginal" app:parentScene="readerEnd" />
+        <com.dragon.read.component.comic.impl.comic.detail.widget.ComicSimilarBookView android:id="@id/comicBookEndSimilar" android:background="@color/transparent" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:layout_below="@id/comicBookEndRecommendBook" app:parentScene="readerEnd" />
+    </RelativeLayout>
+</RelativeLayout>

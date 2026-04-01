@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:paddingLeft="16.0dp" android:paddingTop="20.0dp" android:paddingRight="16.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/tv_count_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/total_comment_count" android:layout_alignParentStart="true" />
+    <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="top" android:id="@id/tv_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@id/tv_count" android:layout_toEndOf="@id/tv_count_text" />
+</merge>

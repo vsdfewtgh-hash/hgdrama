@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/dialog_view" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fqbase_ic_triangle_top" android:layout_marginEnd="4.0dp" app:layout_constraintRight_toRightOf="@id/recycler_view" app:layout_constraintTop_toTopOf="parent" app:skinTintColor="@color/skin_tint_color_282828" />
+        <ImageView android:id="@id/icon_black" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fqbase_ic_triangle_top_black" android:layout_marginEnd="4.0dp" app:layout_constraintRight_toRightOf="@id/recycler_view" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:id="@id/icon_default" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/fqbase_white_triangle" android:layout_marginEnd="20.0dp" app:layout_constraintRight_toRightOf="@id/recycler_view" app:layout_constraintTop_toTopOf="parent" app:skinTintColor="@color/skin_tint_color_282828" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:background="@drawable/fqbase_bg_feedback_dialog_down" android:layout_width="180.0dp" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/icon" app:skinTintBgColor="@color/skin_tint_color_282828" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

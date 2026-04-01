@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.tv.RightBubbleTextView android:textSize="15.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center_vertical" android:id="@id/setting_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_centerVertical="true" app:bubbleColor="@color/skin_color_orange_brand_light" app:bubbleMarginLeft="6.0dp" app:bubblePaddingHorizontal="5.0dp" app:bubblePaddingVertical="4.0dp" app:bubbleTextColor="@color/white" app:bubbleTextSize="8.0sp" />
+    <ImageView android:id="@id/setting_selected" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

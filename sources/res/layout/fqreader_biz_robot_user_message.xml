@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="end" android:tag="layout/fqreader_biz_robot_user_message_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="bottom" android:id="@id/retry_btn" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginRight="6.0dp" android:src="@drawable/fqreader_icon_msg_error_light" />
+    <FrameLayout android:layout_gravity="right" android:id="@id/text_container" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.widget.CollapsibleTextView android:id="@id/text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+</LinearLayout>

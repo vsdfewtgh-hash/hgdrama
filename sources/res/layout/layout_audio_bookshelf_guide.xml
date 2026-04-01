@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/audioBookshelfRoot" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="match_parent" android:layout_height="69.0dp" android:layout_centerInParent="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/audioBookshelfRealContainer" android:layout_width="match_parent" android:layout_height="match_parent">
+        <View android:id="@id/audioBookshelfBgCover" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/audioBookshelfGuideCard" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center_vertical" android:id="@id/audioBookShelfGuideHomeIv" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/audio_inspire_coin_icon" android:layout_marginStart="11.0dp" android:layout_marginEnd="12.0dp" app:roundedCornerRadius="4.0dp" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:layout_marginBottom="14.0dp" android:layout_weight="1.0">
+                <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="#7e5833" android:gravity="top" android:id="@id/audioBookshelfGuideBookNameTv" android:layout_width="141.0dp" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" />
+                <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="#667e5833" android:gravity="top" android:id="@id/audioBookshelfGuideListenCountTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:maxLines="1" android:singleLine="true" android:lineSpacingExtra="0.0sp" android:alpha="0.6" />
+            </LinearLayout>
+            <LinearLayout android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <FrameLayout android:layout_gravity="center_vertical" android:id="@id/audioBookshelfGuideActionAdd" android:background="@color/transparent" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="10.0dp">
+                    <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/audioBookshelfGuideTv" android:background="@drawable/shape_audio_bookshelf_guide_add_button" android:layout_width="68.0dp" android:layout_height="28.0dp" android:text="@string/audio_bookshelf_guide_add_bookshelf" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/audioBookshelfGuideActionClose" android:background="@color/transparent" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="23.0dp" android:layout_marginBottom="22.0dp" android:layout_marginStart="12.0dp" android:layout_marginEnd="10.0dp">
+                    <View android:layout_gravity="center" android:background="@drawable/ic_audio_bookshelf_guide_close" android:layout_width="10.0dp" android:layout_height="10.0dp" />
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <FrameLayout android:layout_width="21.0dp" android:layout_height="14.0dp" android:layout_marginTop="45.0dp" android:layout_marginStart="36.0dp">
+            <View android:background="@drawable/ic_audio_bookshelf_guide_smallplay_rounded_rectangle" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <View android:id="@id/iv_audio_icon_cover" android:background="@drawable/ic_audio_bookshelf_guide_smallplay_triangle" android:layout_width="8.0dp" android:layout_height="8.0dp" android:layout_marginTop="3.0dp" android:layout_marginStart="7.0dp" />
+        </FrameLayout>
+        <View android:id="@id/audioBookshelfNightCover" android:background="@color/black" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.2" />
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.awemeopen.apps.framework.base.view.seekbar.SupportSeekBarFrameLayout android:id="@id/supportSeekBarFL" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.bytedance.awemeopen.apps.framework.base.view.RoundImageView android:layout_gravity="center|bottom" android:id="@id/video_thumb" android:background="@drawable/aos_common_feed_bg_video_thumb" android:padding="1.0dp" android:visibility="gone" android:layout_width="160.0dp" android:layout_height="90.0dp" android:layout_marginBottom="144.0dp" app:radius="4.0dp" />
+    <com.bytedance.awemeopen.apps.framework.base.view.seekbar.CustomizedUISeekBar android:layout_gravity="bottom" android:id="@id/video_seek_bar" android:visibility="invisible" android:layout_marginLeft="50.0dp" android:layout_marginRight="50.0dp" android:layout_marginBottom="64.0dp" android:progress="0" style="@style/common_feed_customized_ui_seek_bar" />
+    <LinearLayout android:layout_gravity="bottom" android:id="@id/video_duration_pinned" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="80.0dp" android:layout_marginStart="50.0dp">
+        <TextView android:textSize="12.0sp" android:textColor="@color/aos_const_text_inverse2" android:id="@id/current_video_time_pinned" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="2.0dp" />
+        <ImageView android:layout_gravity="center_vertical" android:layout_width="3.0dp" android:layout_height="10.0dp" android:src="@drawable/aos_common_feed_seek_bar_duration_slash" android:layout_marginStart="2.0dp" android:layout_marginEnd="2.0dp" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/aos_const_text_inverse4" android:id="@id/total_video_time_pinned" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="2.0dp" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="center|bottom" android:orientation="horizontal" android:id="@id/video_seek_duration" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="108.0dp">
+        <TextView android:textSize="16.0sp" android:textColor="@color/aos_const_text_inverse2" android:id="@id/current_seek_video_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="2.0dp" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/seek_bar_time_diagonal" android:layout_width="3.0dp" android:layout_height="11.0dp" android:src="@drawable/aos_common_feed_seek_bar_duration_slash" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/aos_const_text_inverse4" android:id="@id/total_video_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="2.0dp" />
+    </LinearLayout>
+</com.bytedance.awemeopen.apps.framework.base.view.seekbar.SupportSeekBarFrameLayout>

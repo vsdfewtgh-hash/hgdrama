@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/clarity_label_root_view" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:focusable="true" android:layout_width="wrap_content" android:layout_height="match_parent" android:contentDescription="@string/acc_video_toolbar_switch_clarity"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/clarity" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toLeftOf="@id/clarity_fps" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/content_5" android:gravity="center" android:id="@id/video_action_control_area_right" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:id="@id/clarity_icon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" />
+    </FrameLayout>
+    <ImageView android:gravity="center" android:id="@id/clarity_fps" android:paddingLeft="3.0dp" android:paddingTop="2.0dp" android:paddingRight="3.0dp" android:paddingBottom="2.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:includeFontPadding="false" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/clarity" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

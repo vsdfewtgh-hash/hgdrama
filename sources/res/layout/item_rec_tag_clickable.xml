@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="1.0dp" android:paddingBottom="1.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="4.0dp" android:paddingEnd="6.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:id="@id/tag_name" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.dragon.read.base.basescale.ScaleImageView android:id="@id/more_icon" android:layout_width="4.0dp" android:layout_height="7.0dp" android:src="@mipmap/fqbase_icon_arrow_black" android:layout_marginStart="2.0dp" />
+</LinearLayout>

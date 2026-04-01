@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/root_view" android:background="@drawable/bg_goldbox_tip" android:paddingTop="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="10.0dp" android:paddingEnd="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:padding="4.0dp" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/icon_gold_coin" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/color_FFFFFF" android:layout_gravity="center" android:id="@id/tips_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/total_not_get_reward_amount" android:singleLine="true" />
+</LinearLayout>

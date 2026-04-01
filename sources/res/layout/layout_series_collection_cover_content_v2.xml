@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.bookcover.bizcover.SimpleShortVideoCover android:id="@id/simple_short_video_cover" android:layout_width="match_parent" android:layout_height="match_parent">
+        <View android:id="@id/view_book_select_shadow" android:background="@drawable/fqbase_bg_bookshelf_item_shadow" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.3" />
+    </com.dragon.read.widget.bookcover.bizcover.SimpleShortVideoCover>
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="9.0sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:layout_gravity="end|top" android:id="@id/tv_book_status" android:background="@drawable/skin_bg_tv_book_progress_light" android:paddingTop="1.0dp" android:paddingBottom="1.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:minWidth="26.0dp" android:text="@string/book_status_off_shelf" android:maxLines="1" android:paddingStart="4.0dp" android:paddingEnd="4.0dp" android:layout_marginEnd="4.0dp" />
+    <View android:layout_gravity="end|bottom" android:id="@id/select_icon" android:background="@drawable/skin_selector_check_state_b_new_light" android:visibility="gone" android:layout_width="22.0dp" android:layout_height="22.0dp" android:layout_marginBottom="4.0dp" android:button="@null" android:layout_marginEnd="4.0dp" />
+</FrameLayout>

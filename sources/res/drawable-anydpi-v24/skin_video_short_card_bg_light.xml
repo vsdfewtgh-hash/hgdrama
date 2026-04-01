@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="270.0dp" android:width="358.0dp" android:viewportWidth="358.0" android:viewportHeight="270.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$skin_video_short_card_bg_light__0" android:pathData="M0,8C0,3.58 3.58,0 8,0H350C354.42,0 358,3.58 358,8V263C358,267.42 354.42,271 350,271H8C3.58,271 0,267.42 0,263L0,8Z" android:fillType="evenOdd" />
+</vector>

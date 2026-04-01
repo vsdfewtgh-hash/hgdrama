@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/skin_color_bg_card_ff_light" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/emoji_btn_panel" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginTop="6.0dp" android:layout_marginBottom="6.0dp" android:layout_marginStart="16.0dp" app:layout_constraintBottom_toTopOf="@id/emoji_panel" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:id="@id/emoji_btn" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/icon_series_post_template_add_emoji" app:skinTintColor="@color/skin_color_black_light" />
+    </FrameLayout>
+    <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_30_light" android:gravity="center_vertical" android:id="@id/text_count" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/series_post_template_editor_toolbar_height" android:includeFontPadding="false" android:layout_marginEnd="12.0dp" app:layout_constraintBottom_toTopOf="@id/emoji_panel" app:layout_constraintEnd_toStartOf="@id/arrow_down_btn_panel" app:layout_constraintTop_toTopOf="parent" />
+    <FrameLayout android:id="@id/arrow_down_btn_panel" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginTop="6.0dp" android:layout_marginBottom="6.0dp" android:layout_marginEnd="16.0dp" app:layout_constraintBottom_toTopOf="@id/emoji_panel" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:id="@id/arrow_down_btn" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/icon_series_post_template_editor_down_arrow" app:skinTintColor="@color/skin_color_black_dark" />
+    </FrameLayout>
+    <com.dragon.read.social.emoji.EmojiPanel android:id="@id/emoji_panel" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/text_count" />
+</androidx.constraintlayout.widget.ConstraintLayout>

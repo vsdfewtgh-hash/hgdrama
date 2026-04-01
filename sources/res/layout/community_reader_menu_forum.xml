@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/fqbase_sp_10" android:gravity="center" android:id="@id/forum_entrance" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/forum" android:drawableTop="@drawable/icon_forum_menu" android:layout_centerInParent="true" />
+    <TextView android:textSize="@dimen/fqbase_sp_10" android:gravity="center" android:id="@id/tv_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@id/forum_entrance" android:layout_marginStart="-2.0dp" android:layout_toEndOf="@id/forum_entrance" style="@style/fqbase_BoldText" />
+</RelativeLayout>

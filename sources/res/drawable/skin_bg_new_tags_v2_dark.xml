@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true" android:drawable="@drawable/skin_bg_tags_selected_v2_dark" />
+    <item android:state_checked="false" android:drawable="@drawable/skin_bg_tags_unselect_v2_dark" />
+    <item android:drawable="@drawable/skin_bg_tags_unselect_v2_dark" />
+</selector>

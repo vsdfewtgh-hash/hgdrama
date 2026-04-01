@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="100.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/func_img_panel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/func_img" android:layout_width="48.0dp" android:layout_height="48.0dp" app:actualImageScaleType="centerCrop" app:placeholderImage="@color/skin_color_gray_03_light" app:placeholderImageScaleType="fitXY" app:roundAsCircle="true" app:skinDarkMask="@color/skin_dark_mask_default" />
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/skin_color_white_light" android:ellipsize="end" android:gravity="center" android:layout_gravity="end" android:id="@id/num_red_dot" android:visibility="gone" android:layout_width="25.0dp" android:layout_height="18.0dp" android:maxLines="1" android:includeFontPadding="false" />
+    </FrameLayout>
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:id="@id/func_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/func_img_panel" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/digg_root_view" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="40.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_comment" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@null" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textSize="10.0sp" android:textColor="@color/white" android:id="@id/tv_comment" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:layout_marginStart="20.0dp" app:layout_constraintBottom_toBottomOf="@id/iv_comment" app:layout_constraintLeft_toLeftOf="@id/iv_comment" />
+</androidx.constraintlayout.widget.ConstraintLayout>

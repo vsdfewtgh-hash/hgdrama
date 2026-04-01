@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/layout_option" android:layout_width="match_parent" android:layout_height="40.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_check_public" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/fqreader_selector_underline_public_option_white" android:layout_marginEnd="2.0dp" />
+    <TextView android:textSize="10.0sp" android:textColor="@color/immersive_white_70" android:id="@id/tv_option" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="公开" />
+</LinearLayout>

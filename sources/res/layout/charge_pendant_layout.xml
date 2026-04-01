@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="118.0dp" android:layout_height="122.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:fresco="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="end" android:id="@id/close" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/skin_ic_close_reader_pendant_light" android:layout_marginEnd="5.0dp" />
+    <com.dragon.read.widget.shape.ShapeConstraintLayout android:layout_gravity="end|bottom" android:id="@id/chargePendant" android:layout_width="26.0dp" android:layout_height="94.0dp" fresco:sc_cornerRadius="13.0dp" fresco:sc_fillColor="#23252d">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/halfBattery" android:layout_width="26.0dp" android:layout_height="94.0dp" fresco:placeholderImage="@drawable/icon_battery_half" fresco:roundAsCircle="false" fresco:roundedCornerRadius="13.0dp" />
+        <TextView android:textSize="@dimen/fqbase_sp_11" android:textColor="#2bf9c2" android:gravity="center_horizontal" android:id="@id/chargeRingText" android:layout_width="14.0dp" android:layout_height="72.0dp" android:layout_marginTop="8.0dp" android:text="@string/charge_for_author" android:includeFontPadding="false" android:lineSpacingMultiplier="0.8" fresco:layout_constraintEnd_toEndOf="parent" fresco:layout_constraintStart_toStartOf="parent" fresco:layout_constraintTop_toTopOf="parent" />
+        <com.dragon.read.ad.onestop.charge.view.CapsuleProgressView android:id="@id/chargeProgress" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </com.dragon.read.widget.shape.ShapeConstraintLayout>
+    <com.dragon.read.widget.shape.ShapeConstraintLayout android:id="@id/chargeToast" android:layout_width="118.0dp" android:layout_height="50.0dp" android:layout_marginTop="28.0dp" android:alpha="0.0" android:layout_marginStart="118.0dp" fresco:sc_cornerRadius="100.0dp" fresco:sc_fillColor="#4d4d4d">
+        <ImageView android:id="@id/fullBattery" android:layout_width="30.0dp" android:layout_height="44.0dp" android:src="@drawable/icon_battery_full" android:layout_marginStart="12.0dp" fresco:layout_constraintBottom_toBottomOf="parent" fresco:layout_constraintStart_toStartOf="parent" fresco:layout_constraintTop_toTopOf="parent" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dp" fresco:layout_constraintBottom_toBottomOf="parent" fresco:layout_constraintStart_toEndOf="@id/fullBattery" fresco:layout_constraintTop_toTopOf="parent">
+            <TextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/white" android:id="@id/chargeCountText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/electricity" />
+            <TextView android:textSize="@dimen/fqbase_sp_12" android:textColor="#d7a461" android:gravity="center" android:id="@id/tipText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/check_now" />
+        </LinearLayout>
+    </com.dragon.read.widget.shape.ShapeConstraintLayout>
+</FrameLayout>

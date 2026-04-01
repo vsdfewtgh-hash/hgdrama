@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.component.biz.impl.bookmall.widge.PageEdgeOverTouchLayout android:background="@color/color_black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/body_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/short_video_module_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.read.base.skin.SkinMaskView android:id="@id/short_video_book_mall_mask" android:layout_width="match_parent" android:layout_height="match_parent" app:skin_mask_color="@color/skin_mask" />
+    <View android:layout_gravity="bottom" android:id="@id/bottom_tab_mask" android:background="@drawable/bg_shape_top12r_fafafa" android:layout_width="match_parent" android:layout_height="0.0dp" />
+    <com.dragon.read.component.biz.impl.bookmall.widge.VideoFeedFilterPanelDefaultBtn android:layout_gravity="center|top" android:id="@id/filter_panel_default_btn" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="45.0dp" />
+</com.dragon.read.component.biz.impl.bookmall.widge.PageEdgeOverTouchLayout>

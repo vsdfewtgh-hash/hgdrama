@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.ScaleBookCover android:id="@id/bc_book_cover" android:layout_width="40.0dp" android:layout_height="57.0dp" app:disableScale="true" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/color_FAFAFA" android:gravity="center" android:id="@id/stv_add_bookshelf" android:background="@drawable/shape_video_recommend_book_item_bookshelf_bg" android:layout_width="72.0dp" android:layout_height="28.0dp" android:text="@string/add_bookshelf" app:layout_constraintBottom_toBottomOf="@id/bc_book_cover" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/bc_book_cover" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginRight="16.0dp" android:layout_marginStart="10.0dp" app:layout_constraintBottom_toBottomOf="@id/bc_book_cover" app:layout_constraintEnd_toStartOf="@id/stv_add_bookshelf" app:layout_constraintStart_toEndOf="@id/bc_book_cover" app:layout_constraintTop_toTopOf="@id/bc_book_cover">
+        <TextView android:textSize="14.0sp" android:textColor="@color/color_FFFFFF" android:ellipsize="end" android:id="@id/stv_book_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/color_FFFFFF_50" android:ellipsize="end" android:id="@id/stv_sub_info" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:maxLines="1" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

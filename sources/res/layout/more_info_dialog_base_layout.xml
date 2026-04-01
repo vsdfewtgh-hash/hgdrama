@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.swipeback.SwipeBackLayout android:id="@id/swipeBackLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:isEdgeSwipeOnly="false" app:track_edge="top"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/container" android:background="@drawable/fqbase_bg_dialog_book_comment" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/top_bar" android:layout_width="match_parent" android:layout_height="64.0dp">
+            <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleImageView android:id="@id/back_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/global_unfold" android:scaleType="fitXY" android:layout_marginStart="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="@dimen/fqbase_sp_16" android:textColor="@color/black_a_40" android:id="@id/confirm_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/confirm" android:layout_marginEnd="@dimen/dp_16" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <FrameLayout android:id="@id/action_content_container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</com.dragon.read.widget.swipeback.SwipeBackLayout>

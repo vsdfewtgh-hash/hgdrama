@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/container_view" android:background="@drawable/skin_shape_bottom_action_dialog_light" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="center_horizontal" android:id="@id/top_line" android:background="@drawable/shape_dialog_top_line" android:layout_width="36.0dp" android:layout_height="4.0dp" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" />
+    <ScrollView android:id="@id/scroll_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:id="@id/share_scroll_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/share_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="16.0dp" android:overScrollMode="never" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

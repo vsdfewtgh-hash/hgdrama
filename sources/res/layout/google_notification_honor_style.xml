@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/bg_to_notification" android:paddingTop="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="30.0dp" android:paddingEnd="30.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_permission_icon" android:layout_width="wrap_content" android:layout_height="60.0dp" android:layout_marginBottom="12.0dp" android:src="@drawable/icon_honor_ring_notification" android:contentDescription="@string/push_notification" />
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#000000" android:gravity="center" android:id="@id/tv_permission_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tv_permission_title_content_honor" />
+</LinearLayout>

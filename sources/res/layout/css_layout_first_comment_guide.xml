@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/empty_image_view" android:layout_width="94.0dp" android:layout_height="78.0dp" android:scaleType="fitXY" app:srcCompat="@drawable/css_icon_comment_empty" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="14.0sp" android:textColor="@color/skin_color_empty_comment_tips_light" android:ellipsize="end" android:id="@id/empty_tips_text_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:text="@string/css_empty_comment_tips" android:maxLines="1" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="14.0sp" android:textColor="@color/skin_color_bold_light" android:ellipsize="end" android:gravity="center" android:id="@id/empty_btn_text_view" android:background="@drawable/skin_bg_css_comment_guide_btn_light" android:paddingLeft="15.0dp" android:paddingTop="6.0dp" android:paddingRight="15.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/css_empty_comment_btn" android:maxLines="1" />
+</LinearLayout>

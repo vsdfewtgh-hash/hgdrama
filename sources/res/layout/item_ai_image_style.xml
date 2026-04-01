@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/sd_image_style" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintDimensionRatio="1:1" app:layout_constraintTop_toTopOf="parent" app:placeholderImage="@drawable/ai_image_style_loading_white" app:placeholderImageScaleType="fitXY" app:roundedCornerRadius="6.0dp" app:roundingBorderWidth="0.5dp" />
+    <CheckBox android:id="@id/iv_select_image_style" android:layout_width="19.0dp" android:layout_height="19.0dp" android:layout_marginTop="4.0dp" android:button="@null" android:layout_marginEnd="4.299988dp" app:layout_constraintEnd_toEndOf="@id/sd_image_style" app:layout_constraintTop_toTopOf="@id/sd_image_style" />
+    <TextView android:textSize="14.0sp" android:ellipsize="end" android:id="@id/tv_desc_image_style" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.5dp" android:maxLines="1" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/sd_image_style" />
+</merge>

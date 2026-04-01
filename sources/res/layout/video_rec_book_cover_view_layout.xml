@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root_container" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fresco="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_book_list_shadow" android:layout_width="168.0dp" android:layout_height="209.0dp" fresco:actualImageScaleType="fitXY" />
+    <ImageView android:layout_width="9.0dp" android:layout_height="181.0dp" android:src="@drawable/fqbase_video_rec_book_list_cover_slide" android:layout_marginStart="123.0dp" />
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_book_cover" android:layout_width="129.0dp" android:layout_height="183.0dp" fresco:actualImageScaleType="fitXY" fresco:roundedCornerRadius="10.0dp" />
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_book_list_cover_mask" android:layout_width="129.0dp" android:layout_height="183.0dp" fresco:actualImageScaleType="fitXY" />
+</FrameLayout>

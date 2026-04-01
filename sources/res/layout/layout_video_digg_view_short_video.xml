@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/digg_layout" android:clipChildren="false" android:clipToPadding="false" android:layout_width="32.0dp" android:layout_height="32.0dp">
+        <FrameLayout android:layout_gravity="center" android:id="@id/anim_layout" android:clipChildren="false" android:clipToPadding="false" android:layout_width="50.0dp" android:layout_height="50.0dp">
+            <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center" android:id="@id/animation_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:lottie_autoPlay="false" app:lottie_loop="false" />
+        </FrameLayout>
+        <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center" android:id="@id/state_view" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@null" />
+    </FrameLayout>
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/color_FFFFFF_80" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_digg_count" android:layout_width="46.0dp" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" />
+</LinearLayout>

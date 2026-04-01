@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.social.pagehelper.bookcover.view.ScoreLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="42.0dp" app:descriptionDrawablePadding="4.0dp" app:descriptionText="1239人点评" app:descriptionTextColor="@color/color_66000000" app:descriptionTextSize="12.0sp" app:enableScale="false" app:numTextColor="@color/color_FF000000" app:numTextSize="20.0sp" app:unitText="分" app:unitTextColor="@color/color_FF000000" app:unitTextSize="12.0sp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

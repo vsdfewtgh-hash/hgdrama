@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient android:startColor="@color/polaris_bg_red_packet_dialog_v2_btn_start" android:endColor="@color/polaris_bg_red_packet_dialog_v2_btn_end" android:angle="0.0" />
+    <corners android:radius="@dimen/polaris_bg_red_packet_dialog_v2_btn_radius" />
+</shape>

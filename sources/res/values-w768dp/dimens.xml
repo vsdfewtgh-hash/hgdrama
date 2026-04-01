@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="pad_fit_margin_side_12">18.0dp</dimen>
+    <dimen name="pad_fit_margin_side_16">24.0dp</dimen>
+    <dimen name="pad_fit_margin_side_18">27.0dp</dimen>
+    <dimen name="pad_fit_margin_side_24">36.0dp</dimen>
+    <dimen name="pad_fit_margin_side_4">6.0dp</dimen>
+    <dimen name="pad_fit_margin_side_8">12.0dp</dimen>
+</resources>

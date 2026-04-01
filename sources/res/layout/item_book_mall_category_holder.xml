@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.HotTagItemLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.bytedance.article.common.impression.ImpressionConstraintLayout android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="12.0dp" android:paddingEnd="12.0dp">
+        <com.dragon.read.widget.HotTagIconLayout android:id="@id/icon_layout" android:layout_width="16.0dp" android:layout_height="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.facebook.drawee.view.SimpleDraweeView android:id="@id/icon" android:layout_width="match_parent" android:layout_height="match_parent" app:actualImageScaleType="none" app:placeholderImageScaleType="fitXY" />
+        </com.dragon.read.widget.HotTagIconLayout>
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:id="@id/category_tag" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginStart="2.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/icon_layout" app:layout_constraintTop_toTopOf="parent" app:layout_goneMarginLeft="0.0dp" />
+    </com.bytedance.article.common.impression.ImpressionConstraintLayout>
+</com.dragon.read.widget.HotTagItemLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="false">
+        <selector>
+            <item android:state_enabled="true">
+                <shape android:shape="oval">
+                    <size android:height="@dimen/common_brand_login_checkbox_radius" android:width="@dimen/common_brand_login_checkbox_radius" />
+                    <solid android:color="@color/transparent" />
+                    <stroke android:width="0.8000001dp" android:color="@color/color_66000000" />
+                </shape>
+            </item>
+            <item android:state_enabled="false">
+                <shape android:shape="oval">
+                    <size android:height="@dimen/common_brand_login_checkbox_radius" android:width="@dimen/common_brand_login_checkbox_radius" />
+                    <solid android:color="@color/transparent" />
+                    <stroke android:width="0.8000001dp" android:color="@color/skin_color_1E000000_light" />
+                </shape>
+            </item>
+        </selector>
+    </item>
+    <item android:state_checked="true">
+        <layer-list>
+            <item>
+                <shape android:shape="oval">
+                    <size android:height="@dimen/common_brand_login_checkbox_radius" android:width="@dimen/common_brand_login_checkbox_radius" />
+                    <solid android:color="@color/skin_color_orange_brand_light" />
+                </shape>
+            </item>
+            <item android:drawable="@drawable/fqbase_icon_selected" />
+        </layer-list>
+    </item>
+</selector>

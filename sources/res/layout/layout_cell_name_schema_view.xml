@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/schema_cell_name" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/pad_fit_text_size_16" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:id="@id/schema_head" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <TableLayout android:layout_width="0.0dp" android:layout_height="wrap_content" android:shrinkColumns="0" app:layout_constraintBottom_toBottomOf="@id/schema_head" app:layout_constraintLeft_toRightOf="@id/schema_head" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="@id/schema_head">
+            <TableRow android:gravity="center_vertical">
+                <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/pad_fit_text_size_16" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/schema_cell_name_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="true" />
+                <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/pad_fit_text_size_16" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:id="@id/schema_tail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" app:layout_constraintBottom_toBottomOf="@id/topic_name_tv" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintLeft_toRightOf="@id/topic_name_tv" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="@id/topic_name_tv" />
+            </TableRow>
+        </TableLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/pad_fit_text_size_16" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/cell_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/fqbase_BoldText" />
+</merge>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/view_background" android:visibility="gone" android:layout_width="match_parent" android:layout_height="20.0dp" />
+    <include android:id="@id/layout_container" android:layout_width="match_parent" android:layout_height="32.0dp" layout="@layout/fqreader_layout_reader_bottom_container" />
+</LinearLayout>

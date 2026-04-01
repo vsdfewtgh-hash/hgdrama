@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="479.0dp" android:width="335.0dp" android:viewportWidth="335.0" android:viewportHeight="479.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M0,6C0,2.69 2.69,0 6,0L329,0C332.31,0 335,2.69 335,6V473C335,476.31 332.31,479 329,479H6C2.69,479 0,476.31 0,473V6Z" />
+        <path android:fillColor="@drawable/$comic_famous_scene_loading_place_holder__0" android:pathData="M0,0h335v479h-335z" />
+    </group>
+</vector>

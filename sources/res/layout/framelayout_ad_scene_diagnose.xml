@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:id="@id/linearEditArea" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp">
+        <TextView android:textSize="13.0dp" android:layout_gravity="center_vertical" android:id="@id/inputEditText" android:background="@drawable/button_bg" android:paddingLeft="18.0dp" android:paddingTop="6.0dp" android:paddingRight="18.0dp" android:paddingBottom="6.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/ad_log_choose_scene" android:layout_weight="1.0" android:layout_marginStart="5.0dp" />
+        <TextView android:textSize="13.0dp" android:gravity="center" android:layout_gravity="center" android:id="@id/btnInference" android:background="@drawable/button_unselected_background" android:paddingLeft="8.0dp" android:paddingTop="6.0dp" android:paddingRight="8.0dp" android:paddingBottom="6.0dp" android:layout_width="80.0dp" android:layout_height="wrap_content" android:text="@string/ad_log_inference" android:layout_marginStart="10.0dp" android:layout_marginEnd="5.0dp" />
+    </LinearLayout>
+    <View android:background="@drawable/divider_line_bg" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <TextView android:textSize="13.0dp" android:paddingLeft="8.0dp" android:paddingTop="10.0dp" android:paddingRight="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ad_log_result" android:layout_marginStart="5.0dp" />
+    <RelativeLayout android:id="@id/frameInferenceResultArea" android:layout_width="match_parent" android:layout_height="432.0dp" android:layout_margin="10.0dp">
+        <TextView android:id="@id/textDiagnoseResult" android:background="@drawable/button_bg" android:paddingLeft="13.0dp" android:paddingTop="36.0dp" android:paddingRight="13.0dp" android:paddingBottom="36.0dp" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <TextView android:gravity="center" android:id="@id/textClip" android:background="@drawable/corner_text_bg" android:paddingLeft="10.0dp" android:paddingTop="3.0dp" android:paddingRight="10.0dp" android:paddingBottom="3.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginRight="10.0dp" android:text="@string/ad_log_copy" android:layout_alignRight="@id/textDiagnoseResult" />
+    </RelativeLayout>
+</LinearLayout>

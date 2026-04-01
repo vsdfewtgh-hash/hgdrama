@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/container" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/user_header" android:visibility="gone" layout="@layout/include_layout_user_book_list_header" />
+    <include android:id="@id/normal_header" android:visibility="gone" layout="@layout/include_layout_normal_book_list_header" />
+    <include android:id="@id/topic_header" android:visibility="gone" layout="@layout/include_layout_topic_book_list_header" />
+    <include android:id="@id/comment_header" android:visibility="gone" layout="@layout/include_layout_post_book_list_header" />
+</FrameLayout>

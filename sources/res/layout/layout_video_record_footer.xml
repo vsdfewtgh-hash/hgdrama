@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/video_history_header" android:layout_width="120.0dp" android:layout_height="67.0dp" android:paddingStart="@dimen/fqbase_dp_4" android:layout_marginStart="4.0dp" android:layout_marginEnd="@dimen/fqbase_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/skin_color_black_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/video_record_show_more" android:alpha="0.4" />
+    <com.dragon.read.base.basescale.ScaleImageView android:id="@id/video_history_header_arrow" android:layout_width="14.0dp" android:layout_height="14.0dp" android:src="@drawable/fqbase_right_arrow" android:contentDescription="@string/video_record_watch_history" app:skinTintColor="@color/skin_color_gray_40_dark" app:skinTintLightColor="@color/skin_color_gray_40_light" />
+</LinearLayout>

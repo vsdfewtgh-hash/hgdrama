@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_bottom_inspire_entrance" android:padding="20.0dp" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_centerVertical="true">
+        <ImageView android:id="@id/iv_coin_icon" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/icon_gold_coin" android:layout_marginEnd="4.0dp" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/color_303030" android:gravity="center" android:id="@id/go_next_chapter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+        <ImageView android:id="@id/go_next_arrow" android:layout_width="16.0dp" android:layout_height="16.0dp" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_bottom_double_inspire_entrance" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:weightSum="2.0" android:layout_centerVertical="true">
+        <RelativeLayout android:id="@id/ll_bottom_no_ad_area" android:background="@drawable/shape_inspire_entrance_bg_blue" android:visibility="gone" android:layout_width="match_parent" android:layout_height="36.0dp" android:layout_weight="1.0" android:layout_marginEnd="5.0dp">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_centerInParent="true" android:layout_centerHorizontal="true" android:layout_centerVertical="true">
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/icon_no_ad_reward" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/icon_inspire_entrance_no_ad" />
+                <TextView android:theme="@style/fqbase_BoldText" android:textSize="12.0sp" android:textColor="@color/color_B2303030" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/tv_no_ad_reward" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/icon_no_ad_arrow" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/icon_inspire_entrance_arrow" android:layout_marginStart="2.0dp" />
+            </LinearLayout>
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/ll_bottom_coin_reward_area" android:background="@drawable/shape_inspire_entrance_bg_blue" android:visibility="gone" android:layout_width="match_parent" android:layout_height="36.0dp" android:layout_weight="1.0" android:layout_marginStart="5.0dp">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_centerInParent="true" android:layout_centerHorizontal="true" android:layout_centerVertical="true">
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/icon_coin_reward" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/icon_inspire_entrance_coin" />
+                <TextView android:theme="@style/fqbase_BoldText" android:textSize="12.0sp" android:textColor="@color/color_B2303030" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/tv_coin_reward" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/icon_coin_arrow" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/icon_inspire_entrance_arrow" android:layout_marginStart="2.0dp" />
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_bottom_vip_and_inspire_entrance" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_centerVertical="true">
+        <TextView android:textSize="14.0sp" android:textColor="@color/color_303030" android:id="@id/tv_vip_entrance" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/chapter_front_vip_entrance_text" android:layout_marginEnd="8.0dp" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/color_303030" android:gravity="center" android:id="@id/go_next_chapter_new" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</RelativeLayout>

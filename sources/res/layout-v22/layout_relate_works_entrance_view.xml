@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root_container" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp">
+        <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleDraweeView android:id="@id/relate_work_cover" android:layout_width="38.0dp" android:layout_height="38.0dp" app:enableImageScale="false" app:roundAsCircle="true" app:roundingBorderColor="@color/skin_color_gray_20_light" app:roundingBorderWidth="0.5dp" />
+        <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleImageView android:layout_gravity="center|bottom" android:id="@id/mask" android:layout_width="38.0dp" android:layout_height="16.0dp" android:src="@drawable/series_relate_book_entrance_icon_mask" android:alpha="0.3" app:enableImageScale="false" />
+    </FrameLayout>
+    <com.dragon.read.widget.blurview.BlurView android:layout_gravity="center|bottom" android:id="@id/blur_view" android:layout_width="40.0dp" android:layout_height="wrap_content" app:blurOverlayColor="@color/color_664040_40">
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:paddingTop="1.0dp" android:paddingBottom="1.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingVertical="1.0dp">
+            <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleImageView android:id="@id/left_icon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:enableImageScale="false" />
+            <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="9.0dp" android:textColor="@color/immersive_white" android:id="@id/text_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" app:enableTextScale="false" />
+            <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleImageView android:layout_gravity="center" android:id="@id/right_icon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:enableImageScale="false" />
+        </LinearLayout>
+    </com.dragon.read.widget.blurview.BlurView>
+</FrameLayout>

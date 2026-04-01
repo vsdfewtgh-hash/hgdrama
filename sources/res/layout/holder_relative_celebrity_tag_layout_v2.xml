@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/skin_bg_celebrity_tag_light" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_70_light" android:ellipsize="end" android:id="@id/celebrity_name_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="4.0dp" android:maxLines="1" />
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleImageView android:id="@id/next_iv" android:layout_width="10.0dp" android:layout_height="10.0dp" android:layout_marginLeft="2.0dp" android:src="@drawable/skin_celebrity_tag_next10_light" android:scaleType="fitXY" />
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleLayout android:id="@id/video_cover_layout" android:layout_width="84.0dp" android:layout_height="126.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.read.widget.bookcover.CommonCoverStyle android:id="@id/video_cover" android:layout_width="match_parent" android:layout_height="match_parent" app:content_layout="@layout/layout_video_history_cover_content" />
+    </com.dragon.read.base.basescale.ScaleLayout>
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/video_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="2" android:includeFontPadding="false" android:lineSpacingExtra="4.0sp" app:layout_constraintEnd_toEndOf="@id/video_cover_layout" app:layout_constraintStart_toStartOf="@id/video_cover_layout" app:layout_constraintTop_toBottomOf="@id/video_cover_layout" />
+</androidx.constraintlayout.widget.ConstraintLayout>

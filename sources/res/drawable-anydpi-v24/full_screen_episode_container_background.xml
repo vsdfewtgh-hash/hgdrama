@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="390.0dp" android:width="554.0dp" android:viewportWidth="554.0" android:viewportHeight="390.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$full_screen_episode_container_background__0" android:pathData="M0,19.2C0,12.48 0,9.12 1.31,6.55C2.46,4.29 4.29,2.46 6.55,1.31C9.12,0 12.48,0 19.2,0H554V390H19.2C12.48,390 9.12,390 6.55,388.69C4.29,387.54 2.46,385.71 1.31,383.45C0,380.88 0,377.52 0,370.8V19.2Z" />
+</vector>

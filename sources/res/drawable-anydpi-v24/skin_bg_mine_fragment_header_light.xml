@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="349.0dp" android:width="390.0dp" android:alpha="0.6" android:viewportWidth="390.0" android:viewportHeight="349.0"
+  xmlns:aapt="http://schemas.android.com/aapt" xmlns:android="http://schemas.android.com/apk/res/android">
+    <group>
+        <clip-path android:pathData="M0,0h390v349h-390z" />
+        <path android:fillColor="#f6f6f6" android:pathData="M0,0h390v349h-390z" />
+        <path android:fillColor="@drawable/$skin_bg_mine_fragment_header_light__0" android:pathData="M450,-51H-270.02V388.5H450V-51Z" android:strokeAlpha="0.5" android:fillAlpha="0.5" />
+        <path android:fillColor="@drawable/$skin_bg_mine_fragment_header_light__1" android:pathData="M-446,366C-446,366 171.7,-48.45 351.72,-23.96C505.69,-3 401.61,366 401.61,366H-446Z" android:strokeAlpha="0.5" android:fillAlpha="0.5" />
+        <path android:fillColor="@drawable/$skin_bg_mine_fragment_header_light__2" android:pathData="M-446,366C-446,366 171.7,-48.45 351.72,-23.96C505.69,-3 401.61,366 401.61,366H-446Z" android:strokeAlpha="0.5" android:fillAlpha="0.5" />
+        <path android:fillColor="@drawable/$skin_bg_mine_fragment_header_light__3" android:pathData="M-262,392C-262,392 217.8,79.58 299.19,95.6C368.26,109.18 188.68,392 188.68,392H-262Z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
+        <path android:fillColor="@drawable/$skin_bg_mine_fragment_header_light__4" android:pathData="M-262,392C-262,392 217.8,79.58 299.19,95.6C368.26,109.18 188.68,392 188.68,392H-262Z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
+    </group>
+</vector>

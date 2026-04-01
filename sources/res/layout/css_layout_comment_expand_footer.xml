@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/footer_root" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/expand_footer" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="56.0dp">
+        <View android:layout_gravity="center_vertical" android:id="@id/start_line" android:background="@color/color_gray_20_white" android:layout_width="24.0dp" android:layout_height="0.5dp" android:layout_marginEnd="8.0dp" />
+        <com.dragon.community.common.ui.scale.CSSScaleTextView android:textSize="14.0sp" android:textColor="@color/color_black_white" android:gravity="center" android:layout_gravity="center" android:id="@id/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="4.0dp" android:text="@string/comment_footer_expand_text" android:includeFontPadding="false" />
+        <com.dragon.community.common.ui.scale.CSSScaleImageView android:layout_gravity="center" android:id="@id/arrow" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginTop="6.0dp" android:layout_marginBottom="6.0dp" android:src="@null" android:layout_marginStart="2.0dp" />
+        <FrameLayout android:layout_gravity="center" android:id="@id/loading_layout" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="24.0dp" />
+    </LinearLayout>
+</FrameLayout>

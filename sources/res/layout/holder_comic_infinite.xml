@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionFrameLayout android:id="@id/root" android:tag="layout/holder_comic_infinite_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginRight="11.0dp" />
+</com.bytedance.article.common.impression.ImpressionFrameLayout>

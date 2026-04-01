@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:background="@drawable/bg_scene_retain_dialog_timon" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="48.0dp" android:layout_marginRight="48.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_content" android:paddingLeft="24.0dp" android:paddingTop="16.0dp" android:paddingRight="24.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="17.0dp" android:textStyle="bold" android:textColor="#161823" android:layout_gravity="center_horizontal" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" />
+        <TextView android:textSize="14.0dp" android:textColor="#161823" android:gravity="center" android:id="@id/content" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:paddingLeft="16.0dp" android:paddingTop="8.0dp" android:paddingRight="16.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp">
+        <TextView android:textSize="15.0dp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:id="@id/confirm" android:background="@drawable/btn_scene_retain_dialog_timon_confirm" android:layout_width="match_parent" android:layout_height="44.0dp" android:text="立即开启" />
+        <TextView android:textSize="15.0dp" android:textStyle="bold" android:textColor="#161823" android:gravity="center" android:id="@id/cancel" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="取消" />
+    </LinearLayout>
+</LinearLayout>

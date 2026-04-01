@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_treble_container" android:paddingTop="0.0dp" android:paddingBottom="@dimen/fqbase_dp_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.component.biz.impl.mine.highfreq.TrebleDetailInfoLayout android:id="@id/fl_top_banner_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="12.0dp" android:layout_marginHorizontal="16.0dp" />
+    <RelativeLayout android:id="@id/rl_treble_func_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_treble_func" android:fadingEdge="none" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <View android:id="@id/v_treble_gradient_lr" android:background="@color/transparent" android:layout_width="16.0dp" android:layout_height="59.0dp" android:layout_alignParentLeft="true" />
+        <View android:id="@id/v_treble_gradient_rl" android:background="@color/transparent" android:layout_width="16.0dp" android:layout_height="59.0dp" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <com.dragon.read.component.biz.impl.mine.highfreq.TrebleDetailInfoLayout android:id="@id/fl_treble_info_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="-10.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="16.0dp" android:layout_marginHorizontal="16.0dp" />
+</LinearLayout>

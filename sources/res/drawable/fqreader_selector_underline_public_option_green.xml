@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true" android:drawable="@drawable/fqreader_icon_underline_public_option_checked_green" />
+    <item android:state_selected="false" android:drawable="@drawable/fqreader_icon_underline_public_option_unchecked" />
+</selector>

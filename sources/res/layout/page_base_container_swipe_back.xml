@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.novel.base.view.swipeback.SwipeBackLayout android:id="@id/swipe_back_layout" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" app:isEdgeSwipeOnly="false" app:track_edge_novel="top"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/novel_container_activity_root" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.bytedance.novel.story.container.impl.NovelBulletView android:id="@id/novel_lynx_bullet_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+</com.bytedance.novel.base.view.swipeback.SwipeBackLayout>

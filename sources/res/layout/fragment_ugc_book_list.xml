@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/layout_coordinator" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:id="@id/author_header_bg_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="307.0dp">
+            <com.facebook.drawee.view.SimpleDraweeView android:id="@id/author_header_back_ground" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <View android:layout_gravity="bottom" android:background="@drawable/fqbase_bg_bottom_tp_top_white_gradient" android:layout_width="match_parent" android:layout_height="58.0dp" />
+        </FrameLayout>
+        <com.google.android.material.appbar.AppBarLayout android:id="@id/layout_app_bar" android:fadingEdge="none" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp" app:layout_behavior="com.dragon.read.widget.behavior.CommonAppBarLayoutBehavior">
+            <com.google.android.material.appbar.CollapsingToolbarLayout android:orientation="vertical" android:id="@id/layout_collapsing_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_scrollFlags="scroll|exitUntilCollapsed">
+                <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_book_list_header" android:layout_width="150.0dp" android:layout_height="150.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <include android:visibility="gone" layout="@layout/layout_topic_book_list_app_bar" />
+                <include android:visibility="gone" layout="@layout/layout_post_book_list_app_bar" />
+                <com.dragon.read.component.biz.impl.bookshelf.booklist.UgcBookListAuthorHeaderView android:id="@id/author_info_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/action_bar" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_collapseMode="pin">
+                    <View android:id="@id/view_foreground" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.0" app:layout_constraintTop_toTopOf="parent" />
+                    <com.dragon.read.base.basescale.ScaleImageView android:id="@id/iv_nav_back" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@null" android:layout_marginStart="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                    <com.dragon.read.base.basescale.ScaleTextView android:textSize="18.0sp" android:textColor="@color/color_FF33363A" android:ellipsize="end" android:gravity="center" android:id="@id/tv_title_name" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:alpha="0.0" android:layout_marginStart="40.0dp" android:layout_marginEnd="40.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/iv_nav_more" app:layout_constraintStart_toEndOf="@id/iv_nav_back" app:layout_constraintTop_toTopOf="parent" style="@style/fqbase_BoldText" />
+                    <com.dragon.read.base.basescale.ScaleImageView android:id="@id/iv_nav_more" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/fqbase_icon_nav_more" android:layout_marginEnd="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </com.google.android.material.appbar.CollapsingToolbarLayout>
+        </com.google.android.material.appbar.AppBarLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/content_recycler_view" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/new_bookshelf_list_margin" android:layout_marginRight="@dimen/new_bookshelf_list_margin" android:overScrollMode="never" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+        <com.dragon.read.widget.CommonErrorView android:id="@id/empty_layout" android:tag="@string/special_parent_two_five" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <FrameLayout android:id="@id/common_layout_container" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/novel_sdk_iv_image" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" app:actualImageScaleType="fitXY" />
+    <com.bytedance.novel.widget.LoadingImageLayout android:id="@id/status_layout" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

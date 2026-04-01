@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/tab_recycler" android:layout_width="match_parent" android:layout_height="48.0dp" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/catalog_recycler" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginBottom="8.0dp" android:layout_weight="1.0" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" />
+    <LinearLayout android:orientation="horizontal" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+        <com.dragon.read.widget.RoundCornerLinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/jump_download_btn" android:background="@color/color_gray_03" android:layout_width="0.0dp" android:layout_height="36.0dp" android:layout_weight="1.0" android:layout_marginEnd="12.0dp">
+            <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleRoundedTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/color_bold_white" android:gravity="center" android:id="@id/jump_download_btn_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/jump_download_page" android:includeFontPadding="false" />
+            <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleRoundedTextView android:textSize="9.0sp" android:textStyle="bold" android:textColor="@color/color_white" android:gravity="center" android:id="@id/jump_download_btn_red_hot" android:background="@color/color_orange_brand" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="15.0dp" android:minWidth="15.0dp" android:includeFontPadding="false" android:paddingStart="4.0dp" android:paddingEnd="4.0dp" android:layout_marginStart="2.0dp" />
+        </com.dragon.read.widget.RoundCornerLinearLayout>
+        <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleRoundedTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/immersive_white" android:gravity="center" android:id="@id/download_btn" android:background="#ff7e0d" android:layout_width="0.0dp" android:layout_height="36.0dp" android:text="@string/series_start_download" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

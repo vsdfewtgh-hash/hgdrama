@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/fqbase_bg_dialog_book_comment" android:layout_width="match_parent" android:layout_height="wrap_content" app:skinTintBgColor="@color/skin_color_bg_dialog_ff_dark"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp">
+        <TextView android:theme="@style/fqbase_BoldText" android:textSize="18.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center_vertical" android:id="@id/tv_reading" android:layout_width="wrap_content" android:layout_height="25.0dp" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/iv_close" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/fqbase_icon_close_day" android:layout_marginStart="20.0dp" app:skinTintColor="@color/skin_tint_color_CCFFFFFF" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_70_light" android:id="@id/tv_reward_num_now" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="10.0sp" android:textColor="@color/skin_color_white_light" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_double_tag" android:background="@drawable/fqbase_bg_rectangle_radius_2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="18.0dp" android:paddingStart="5.0dp" android:paddingEnd="5.0dp" android:layout_marginStart="4.0dp" app:skinTintBgColor="@color/skin_color_orange_brand_dark" />
+        <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center_vertical" android:id="@id/iv_wechat_withdraw" android:visibility="gone" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginStart="2.0dp" app:actualImageScaleType="fitXY" app:placeholderImage="@drawable/icon_wechat_withdraw" app:placeholderImageScaleType="fitXY" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_reading" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.5dp" android:layout_marginTop="27.0dp" android:layout_marginRight="15.5dp" android:overScrollMode="never" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/skin_color_white_light" android:gravity="center" android:id="@id/tv_bottom_button" android:background="@drawable/bg_gold_coin_button" android:layout_width="297.0dp" android:layout_height="48.0dp" android:layout_marginTop="27.0dp" android:layout_marginBottom="24.0dp" android:text="@string/earn_more" app:skinTintBgColor="@color/skin_color_orange_brand_dark" />
+</LinearLayout>

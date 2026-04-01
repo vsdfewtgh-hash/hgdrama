@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.skeleton.SkeletonFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="34.0dp">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <View android:id="@id/sk_user_avatar" android:background="@drawable/skin_bg_skeleton_avatar_light" android:layout_width="58.0dp" android:layout_height="58.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="148.0dp" android:layout_height="14.0dp" android:layout_marginTop="9.0dp" android:layout_marginStart="14.0dp" app:layout_constraintStart_toEndOf="@id/sk_user_avatar" app:layout_constraintTop_toTopOf="parent" />
+            <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="148.0dp" android:layout_height="14.0dp" android:layout_marginBottom="9.0dp" android:layout_marginStart="14.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/sk_user_avatar" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="0.0dp" android:layout_height="48.0dp" android:layout_weight="1.0">
+            <View android:background="@drawable/skin_bg_skeleton_radius_15_light" android:layout_width="70.0dp" android:layout_height="36.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</com.dragon.read.widget.skeleton.SkeletonFrameLayout>

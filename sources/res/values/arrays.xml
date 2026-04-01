@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="audio_tts_tip_file_array">
+        <item>warningtone_template_39_1.mp3</item>
+        <item>warningtone_pre_time_less10min_hongguo_1.aac</item>
+        <item>warningtone_pre_time_less20min_hongguo_1.aac</item>
+        <item>warningtone_pre_time_less30min_hongguo_1.aac</item>
+        <item>warningtone_pre_time_less40min_hongguo_1.aac</item>
+        <item>warningtone_pre_time_less50min_hongguo_1.aac</item>
+        <item>warningtone_pre_time_less60min_hongguo_1.aac</item>
+    </string-array>
+    <string-array name="brand_gradient_color_dark">
+        <item>#DA464D</item>
+        <item>#CC425A</item>
+        <item>#DD9C5E</item>
+    </string-array>
+    <string-array name="brand_gradient_color_light">
+        <item>#FF6868</item>
+        <item>#FF4C6D</item>
+        <item>#EFB662</item>
+    </string-array>
+    <string-array name="brand_gradient_position">
+        <item>0</item>
+        <item>0.32</item>
+        <item>1</item>
+    </string-array>
+    <string-array name="cny_loading_color">
+        <item>#F74140</item>
+        <item>#F75254</item>
+        <item>#F76A6B</item>
+        <item>#F57D83</item>
+        <item>#F4959C</item>
+        <item>#F3B5B5</item>
+        <item>#F5CAC1</item>
+        <item>#E4C9BE</item>
+        <item>#DDD6C7</item>
+        <item>#F8D5CB</item>
+    </string-array>
+    <string-array name="cny_loading_offset">
+        <item>0f</item>
+        <item>0.0487f</item>
+        <item>0.0943f</item>
+        <item>0.1331f</item>
+        <item>0.1824f</item>
+        <item>0.257f</item>
+        <item>0.3294f</item>
+        <item>0.3817f</item>
+        <item>0.4955f</item>
+        <item>0.6114f</item>
+    </string-array>
+    <string-array name="css_danmaku_option_text_size_array">
+        <item>小</item>
+        <item>较小</item>
+        <item>适中</item>
+        <item>较大</item>
+        <item>大</item>
+    </string-array>
+    <string-array name="css_danmaku_option_text_speed_array">
+        <item>慢</item>
+        <item>较慢</item>
+        <item>适中</item>
+        <item>较快</item>
+        <item>快</item>
+    </string-array>
+    <string-array name="default_prefetch_channels">
+        <item>growth_novel-vest-fission-lynx</item>
+        <item>growth_novel-vest-fission</item>
+    </string-array>
+    <string-array name="new_brand_gradient_color_dark">
+        <item>#FF9233</item>
+        <item>#FF7E0D</item>
+    </string-array>
+    <string-array name="new_brand_gradient_color_light">
+        <item>#FF9233</item>
+        <item>#FF7E0D</item>
+    </string-array>
+    <string-array name="reader_gradient_color_black">
+        <item>#FF6868</item>
+        <item>#FF4C6D</item>
+        <item>#EFB662</item>
+    </string-array>
+    <string-array name="reader_gradient_color_blue">
+        <item>#5CA1E5</item>
+        <item>#3D85CC</item>
+    </string-array>
+    <string-array name="reader_gradient_color_green">
+        <item>#7EB148</item>
+        <item>#65992E</item>
+    </string-array>
+    <string-array name="reader_gradient_color_white">
+        <item>#FF6868</item>
+        <item>#FF4C6D</item>
+        <item>#EFB662</item>
+    </string-array>
+    <string-array name="reader_gradient_color_yellow">
+        <item>#F2A330</item>
+        <item>#E59218</item>
+    </string-array>
+    <string-array name="speed_gold_anim_list">
+        <item>https://lf-sourcecdn-tos.bytegecko.com/obj/byte-gurd-source/growth/luckycat/lynx/gold_box_static_resource/video_box_gold_redpacket_increasing.ed0d1e2664ddc138024f1bdbca2e59a3.json</item>
+        <item>https://lf-sourcecdn-tos.bytegecko.com/obj/byte-gurd-source/growth/luckycat/lynx/gold_box_static_resource/video_box_gold_redpacket_increasing_round.5be9248115b5c40814e37a66ab723bb9.json</item>
+    </string-array>
+    <string-array name="speed_round_anim_list">
+        <item>https://lf-sourcecdn-tos.bytegecko.com/obj/byte-gurd-source/growth/luckycat/lynx/gold_box_static_resource/video_box_redpacket_increase_style_round.ef4598ef5da9978fcf9b819a546d2289.json</item>
+        <item>https://lf-sourcecdn-tos.bytegecko.com/obj/byte-gurd-source/growth/luckycat/lynx/gold_box_static_resource/video_box_redpacket_increasing_round.f6314ed6db047959d423e4adcbd81691.json</item>
+        <item>https://lf-sourcecdn-tos.bytegecko.com/obj/byte-gurd-source/growth/luckycat/lynx/gold_box_static_resource/video_box_redpacket_style_exit_round.767f6a69c26e5d28257907f5006b2c5b.json</item>
+    </string-array>
+    <string-array name="speed_square_anim_list">
+        <item>https://lf-sourcecdn-tos.bytegecko.com/obj/byte-gurd-source/growth/luckycat/lynx/gold_box_static_resource/video_box_redpacket_increase_style.ca788425309cbca64c397cb4d23cf940.json</item>
+        <item>https://lf-sourcecdn-tos.bytegecko.com/obj/byte-gurd-source/growth/luckycat/lynx/gold_box_static_resource/video_box_redpacket_increasing.bff7a6d25c0ea678c309d866cad38251.json</item>
+        <item>https://lf-sourcecdn-tos.bytegecko.com/obj/byte-gurd-source/growth/luckycat/lynx/gold_box_static_resource/video_box_redpacket_style_exit.73a55c012e80166a02bef059af9ee2e9.json</item>
+    </string-array>
+    <string-array name="url_preset_values">
+        <item>https://baidu.com</item>
+        <item>https://m.yuanfudao.com/primary/templates/post-time?pageId=2307&amp;solutionId=7502&amp;keyfrom=yfd-mkt-xiaoxue-xg3056-TT-xpttss-29rw2-bj1-0-66&amp;adid=1675448148101156&amp;creativeid=1675448228135981&amp;creativetype=15&amp;clickid=EK2I6YP7-fwCGOPr0LuY9MICIN2pp_KGAjAMONC4AkIiMjAyMDA4MjcxMjU5MzUwMTAwMjkwNDkxOTkyNTRGNUE1REiQ8QQ</item>
+        <item>bullet://bullet?packages=test&amp;url=lynxview%3A%2F%2F%3Fsurl%3Dhttp%253A%252F%252F10.95.40.183%253A3452%252Ftemplate.js</item>
+        <item>bullet://bullet?packages=test&amp;url=lynxview%3a%2f%2Fcard-trend%2Ftemplate.js%3Fgroup%3D05982f0758e0a3a22498c68e2b9be332%26fallback_url%3Dhttps://www.baidu.com/</item>
+        <item>bullet://bullet?packages=test&amp;url=lynxview%3A%2F%2Fmap_card%2Ftemplate.js%3Fgroup%3D05982f0758e0a3a22498c68e2b9be332%26test1%3D1%26test2%3Dhello</item>
+    </string-array>
+</resources>

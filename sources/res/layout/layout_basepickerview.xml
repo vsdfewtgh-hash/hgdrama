@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/outmost_container" android:background="@color/pickerview_bgColor_overlay" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/content_container" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <View android:id="@id/dark_mask" android:background="@drawable/skin_shape_dialog_change_profile_mask" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

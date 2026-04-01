@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:id="@id/left_shadow" android:layout_width="20.0dp" android:layout_height="0.0dp" android:src="@drawable/icon_bookshelf_detail_tag_shadow" android:scaleType="fitXY" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" app:skinTintColor="@color/skin_color_bg_dialog_ff_dark" />
+        <ImageView android:id="@id/right_shadow" android:layout_width="20.0dp" android:layout_height="0.0dp" android:src="@drawable/icon_bookshelf_detail_tag_shadow" android:scaleType="fitXY" android:rotation="180.0" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:skinTintColor="@color/skin_color_bg_dialog_ff_dark" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

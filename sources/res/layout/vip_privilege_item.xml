@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="80.0dp" android:layout_height="64.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center|top" android:id="@id/image" android:layout_width="40.0dp" android:layout_height="40.0dp" app:actualImageScaleType="fitXY" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_000000_70_light" android:layout_gravity="center|bottom" android:id="@id/text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</FrameLayout>

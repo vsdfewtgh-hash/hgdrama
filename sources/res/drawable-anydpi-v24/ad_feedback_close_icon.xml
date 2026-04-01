@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="20.0dp" android:width="20.0dp" android:viewportWidth="20.0" android:viewportHeight="20.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:name="Union" android:fillColor="#161823" android:pathData="M14.2803,7.28033 C14.5732,6.98744,14.5732,6.51256,14.2803,6.21967 C13.9874,5.92678,13.5126,5.92678,13.2197,6.21967 L9.75,9.68934 L6.28033,6.21967 C5.98744,5.92678,5.51256,5.92678,5.21967,6.21967 C4.92678,6.51256,4.92678,6.98744,5.21967,7.28033 L8.68934,10.75 L5.21967,14.2197 C4.92678,14.5126,4.92678,14.9874,5.21967,15.2803 C5.51256,15.5732,5.98744,15.5732,6.28033,15.2803 L9.75,11.8107 L13.2197,15.2803 C13.5126,15.5732,13.9874,15.5732,14.2803,15.2803 C14.5732,14.9874,14.5732,14.5126,14.2803,14.2197 L10.8107,10.75 L14.2803,7.28033 Z" android:strokeWidth="1.0" android:strokeAlpha="0.9" android:fillAlpha="0.9" android:fillType="evenOdd" />
+</vector>

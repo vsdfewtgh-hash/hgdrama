@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/header" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" layout="@layout/layout_skeleton_cell_audio_header" />
+    <include android:id="@id/rank_skeleton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" app:layout_constraintTop_toBottomOf="@id/header" layout="@layout/layout_skeleton_cell_rank_audio" />
+    <com.dragon.read.widget.skeletonnew.SkeletonCell android:background="@color/skin_color_bg_card_ff_light" android:paddingTop="20.0dp" android:paddingBottom="30.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" app:layout_constraintTop_toBottomOf="@id/rank_skeleton">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:id="@id/cell_name" android:layout_width="64.0dp" android:layout_height="12.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:layout_width="40.0dp" android:layout_height="12.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/cell_name" />
+            <include android:id="@id/tab" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/cell_name" layout="@layout/layout_skeleton_tab_4_space_12" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.dragon.read.widget.skeletonnew.SkeletonCell>
+</androidx.constraintlayout.widget.ConstraintLayout>

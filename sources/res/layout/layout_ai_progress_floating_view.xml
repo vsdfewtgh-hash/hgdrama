@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="56.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/img_close" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/skin_ic_close_reader_pendant_light" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.dragon.read.social.ai.progress.AIProgressBackgroundView android:id="@id/background_view" android:layout_width="56.0dp" android:layout_height="64.0dp" android:layout_marginTop="10.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/img_close" />
+    <LinearLayout android:orientation="vertical" android:id="@id/status_progress_and_fail_container" android:paddingTop="10.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="64.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/background_view">
+        <com.dragon.read.social.ai.progress.CircularProgressView android:layout_gravity="center_horizontal" android:id="@id/progress_view" android:layout_width="28.0dp" android:layout_height="28.0dp" />
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/img_status" android:background="@drawable/bg_ai_progress_circle" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/icon_ai_progress_fail" />
+        <TextView android:textSize="10.0sp" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="生成中" style="@style/BoldText" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/status_success_container" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="match_parent" android:layout_height="64.0dp" android:paddingStart="2.0dp" android:paddingEnd="2.0dp" app:layout_constraintTop_toBottomOf="@id/img_close" app:layout_constraintTop_toTopOf="@id/background_view">
+        <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center" android:id="@id/img_cover" android:layout_width="52.0dp" android:layout_height="60.0dp" android:scaleType="centerCrop" app:actualImageScaleType="centerCrop" app:placeholderImage="@drawable/loading_book_cover" app:placeholderImageScaleType="fitXY" app:roundedCornerRadius="6.0dp" />
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/img_play" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:src="@drawable/icon_ai_progress_cover_play" />
+        <com.dragon.read.widget.RoundCornerFrameLayout android:layout_gravity="bottom" android:background="@drawable/bg_ai_progress_bottom_mask" android:layout_width="52.0dp" android:layout_height="23.0dp" app:fqbase_bottomLeftRadius="6.0dp" app:fqbase_bottomRightRadius="6.0dp">
+            <TextView android:textSize="10.0sp" android:layout_gravity="center|bottom" android:id="@id/tv_view_result" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6.0dp" style="@style/BoldText" />
+        </com.dragon.read.widget.RoundCornerFrameLayout>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

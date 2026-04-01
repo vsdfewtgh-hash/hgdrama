@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipChildren="false" android:layout_width="match_parent" android:layout_height="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.video.view.SSSeekBarFixed android:layout_gravity="center_vertical" android:id="@id/sb_seek_bar" android:layout_width="match_parent" android:layout_height="wrap_content" app:background_progress_color_fixed="@color/color_FFFFFF_20" app:progress_height_fixed="2.0dp" app:round_point_style_fixed="true" app:secondary_progress_color_fixed="@color/color_FFFFFF_50" app:thumb_color_fixed="@color/transparent" app:track_color_fixed="@color/color_FA6725" />
+    <FrameLayout android:layout_gravity="center_vertical" android:id="@id/fl_thumb_layout" android:clipChildren="false" android:layout_width="72.0dp" android:layout_height="72.0dp">
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/lav_thumb_animator" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:lottie_autoPlay="false" app:lottie_fileName="video_tomato_juice_animator.json" app:lottie_loop="true" />
+        <ImageView android:layout_gravity="center" android:id="@id/iv_thumb_icon" android:layout_width="14.0dp" android:layout_height="14.0dp" android:src="@drawable/fqbase_icon_video_seek_bar_thumb" />
+    </FrameLayout>
+</FrameLayout>

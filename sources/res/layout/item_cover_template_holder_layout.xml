@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root" android:clipChildren="true" android:layout_width="84.0dp" android:layout_height="118.0dp" app:skinDarkMask="@color/color_gray_20"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/cover_container" android:layout_width="84.0dp" android:layout_height="118.0dp" />
+    <ImageView android:layout_gravity="center" android:id="@id/selected_border" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/cover_template_item_selected_border" />
+    <View android:background="@color/color_gray_20" android:visibility="gone" android:layout_width="84.0dp" android:layout_height="118.0dp" app:skinVisibleDark="true" />
+</FrameLayout>

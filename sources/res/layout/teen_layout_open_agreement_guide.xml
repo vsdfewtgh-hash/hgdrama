@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_msg" android:background="@drawable/fqbase_bg_login_agreement_guide" android:padding="16.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/teen_agreement_guide" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/iv_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fqbase_bg_triangle_bottom" android:layout_marginStart="8.0dp" app:layout_constraintLeft_toLeftOf="@id/tv_msg" app:layout_constraintTop_toBottomOf="@id/tv_msg" />
+</androidx.constraintlayout.widget.ConstraintLayout>

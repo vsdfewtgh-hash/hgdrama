@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/rifle_browser_popup_bg" android:layout_width="180.0dp" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:elevation="3.0dp">
+        <TextView android:id="@id/rifle_popup_refresh" android:background="?android:selectableItemBackground" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/rifle_browser_popup_menu_refresh" />
+        <TextView android:id="@id/rifle_popup_copylink" android:background="?android:selectableItemBackground" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/rifle_browser_popup_menu_copy_link" />
+        <TextView android:id="@id/rifle_open_with_browser" android:background="?android:selectableItemBackground" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/rifle_browser_popup_menu_open_with_browser" />
+    </LinearLayout>
+</LinearLayout>

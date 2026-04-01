@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/skin_skeleton_base_color_08000000_light" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/pad_fit_text_size_12" android:textColor="@color/skin_color_gray_70_light" android:ellipsize="end" android:gravity="center" android:id="@id/text" android:paddingTop="@dimen/pad_fit_item_divider_8" android:paddingBottom="@dimen/pad_fit_item_divider_8" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:paddingStart="@dimen/pad_fit_item_divider_16" android:paddingEnd="@dimen/pad_fit_item_divider_16" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

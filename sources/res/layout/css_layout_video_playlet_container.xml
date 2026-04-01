@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.community.common.ui.scale.CSSScaleImageView android:id="@id/img_back" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="16.0dp" android:tint="@color/skin_color_black_light" android:layout_marginStart="16.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@null" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guideline_horizontal_center" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.5" />
+    <com.dragon.community.impl.widget.CommentCountInfoView android:id="@id/video_comment_count_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" app:layout_constraintEnd_toStartOf="@id/guideline_horizontal_center" app:layout_constraintTop_toTopOf="parent" app:tag_text="@string/comment_text" />
+    <com.dragon.community.impl.widget.CommentCountInfoView android:id="@id/playlet_comment_count_info" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toEndOf="@id/guideline_horizontal_center" app:layout_constraintTop_toTopOf="@id/video_comment_count_info" app:tag_text="@string/playlet_comment_text" />
+    <com.dragon.community.common.ui.base.SaasCustomViewPager android:id="@id/comment_view_pager" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/video_comment_count_info" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/skin_color_bg_ff_light" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:gravity="center" android:id="@id/title" android:paddingTop="8.0dp" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/video_book_card_dialog_title" android:maxLines="1" android:layout_marginStart="50.0dp" android:layout_marginEnd="50.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_book_cover_list" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/title" />
+    <View android:id="@id/content_shadow" android:layout_width="match_parent" android:layout_height="24.0dp" app:layout_constraintBottom_toTopOf="@id/bottom_panel" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/bottom_panel" android:background="@color/skin_color_bg_ff_light" android:layout_width="match_parent" android:layout_height="57.0dp" app:layout_constraintBottom_toBottomOf="parent">
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/skin_color_white_light" android:gravity="center" android:id="@id/read_btn" android:background="@drawable/fqbase_shape_privacy_button_bg" android:layout_width="238.0dp" android:layout_height="36.0dp" android:layout_marginTop="10.5dp" android:text="@string/video_book_card_read_btn" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

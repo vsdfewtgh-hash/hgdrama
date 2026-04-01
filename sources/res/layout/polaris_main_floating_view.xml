@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="bottom" android:id="@id/polaris_floating_view" android:background="@drawable/skin_bg_floating_view_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="56.0dp" android:layout_marginBottom="58.0dp" android:paddingStart="20.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/polaris_image" android:layout_width="29.0dp" android:layout_height="29.0dp" android:src="@drawable/fqbase_polaris_one_yuan" android:layout_marginEnd="8.0dp" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/white" android:layout_gravity="center_vertical" android:id="@id/polaris_desc_tv" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_close" android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@mipmap/fqbase_icon_close" android:layout_marginEnd="6.0dp" />
+</LinearLayout>

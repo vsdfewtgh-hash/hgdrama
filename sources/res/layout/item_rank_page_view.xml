@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/content_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="4.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.story.impl.tab.page.feed.holder.staggered.mainrank.RankItemBookView android:id="@id/rank_row0" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.dragon.read.story.impl.tab.page.feed.holder.staggered.mainrank.RankItemBookView android:id="@id/rank_row1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" />
+    <com.dragon.read.story.impl.tab.page.feed.holder.staggered.mainrank.RankItemBookView android:id="@id/rank_row2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" />
+    <com.dragon.read.story.impl.tab.page.feed.holder.staggered.mainrank.RankItemBookView android:id="@id/rank_row3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" />
+</LinearLayout>

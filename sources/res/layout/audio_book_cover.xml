@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/fqbase_book_item_shadow" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/book_cover_layout" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:id="@id/cover_inside" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="6.0dp">
+            <com.facebook.drawee.view.SimpleDraweeView android:id="@id/book_origin_cover" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" app:actualImageScaleType="none" app:placeholderImage="@null" app:placeholderImageScaleType="fitXY" app:roundedCornerRadius="@dimen/bg_bookshelf_add_item_radius" />
+            <ImageView android:background="@null" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <TextView android:textSize="9.0sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:layout_gravity="end|top" android:id="@id/tv_book_status" android:background="@drawable/skin_bg_tv_book_progress_light" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="14.0dp" android:layout_marginTop="4.0dp" android:minWidth="26.0dp" android:maxLines="1" android:paddingStart="4.0dp" android:paddingEnd="4.0dp" android:layout_marginEnd="4.0dp" />
+            <ImageView android:layout_gravity="center" android:id="@id/audio_cover" android:visibility="gone" android:layout_width="@dimen/record_tab_audio_play_size" android:layout_height="@dimen/record_tab_audio_play_size" />
+            <ImageView android:layout_gravity="end|bottom" android:id="@id/audio_listener" android:visibility="gone" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_marginBottom="4.0dp" android:layout_marginEnd="4.0dp" />
+            <com.dragon.read.base.skin.SkinMaskView android:background="@color/skin_dark_mask_default" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </FrameLayout>
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingTop="53.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="18.0sp" android:textColor="@color/skin_gender_item_text_1_light" android:gravity="center" android:id="@id/gender_select_1" android:background="@drawable/skin_preference_hg_gender_1_light" android:layout_width="178.0dp" android:layout_height="188.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/BoldText" />
+    <TextView android:textSize="18.0sp" android:textColor="@color/skin_gender_item_text_2_light" android:gravity="center" android:id="@id/gender_select_2" android:background="@drawable/skin_preference_hg_gender_2_2_light" android:layout_width="172.0dp" android:layout_height="172.0dp" app:layout_constraintCircle="@id/gender_select_1" app:layout_constraintCircleAngle="150" app:layout_constraintCircleRadius="160.0dp" app:layout_constraintStart_toEndOf="@id/gender_select_1" app:layout_constraintTop_toTopOf="parent" style="@style/BoldText" />
+</androidx.constraintlayout.widget.ConstraintLayout>

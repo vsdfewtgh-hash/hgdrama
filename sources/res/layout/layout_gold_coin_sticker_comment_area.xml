@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/bg_gold_coin_sticker_comment_area" android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginTop="1.0dp" android:paddingStart="6.0dp" android:paddingEnd="6.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="10.0sp" android:textColor="@color/color_FA6725" android:gravity="center_vertical" android:id="@id/tv_reward" android:layout_width="match_parent" android:layout_height="match_parent" android:fontFamily="sans-serif-medium" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/gold_coin_sticker_arrow" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/gold_coin_sticker_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/gold_coin_sticker_arrow_fa6725" android:layout_marginStart="2.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/tv_reward" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

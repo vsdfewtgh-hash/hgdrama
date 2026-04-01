@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fresco="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="28.0dp" android:layout_marginEnd="28.0dp">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/second_floor_back_up_image" android:layout_width="match_parent" android:layout_height="wrap_content" fresco:viewAspectRatio="2.2333" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/color_1E2023" android:id="@id/second_floor_back_up_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/string_second_floor_back_up" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/color_FFFFFF" android:id="@id/second_floor_card_confirm_btn" android:background="@drawable/bg_polaris_button_light" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/string_go_to_polaris" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center|bottom" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_up_swipe" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/ec_color_black_161823_30" android:id="@id/second_floor_bottom_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/string_up_swipe" android:layout_marginStart="2.0dp" />
+    </LinearLayout>
+</FrameLayout>

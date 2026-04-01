@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="5.0dp" android:width="11.0dp" android:viewportWidth="22.0" android:viewportHeight="9.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/common_gold_coin_tip_bg_light" android:pathData="M8.309,7.554C9.835,8.941 12.165,8.941 13.691,7.554L22,0H0L8.309,7.554Z" />
+</vector>

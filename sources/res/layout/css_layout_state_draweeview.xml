@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.community.common.ui.image.GifShapedSimpleDraweeView android:id="@id/img_attach_picture" android:layout_width="match_parent" android:layout_height="match_parent" app:placeholderImage="@color/color_EEEEEE" app:roundingBorderColor="@color/color_000000_06" app:roundingBorderWidth="0.5dp" style="@style/CommentAttachPicture" />
+    <com.dragon.community.common.ui.image.LoadingImageLayout android:id="@id/layout_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</FrameLayout>

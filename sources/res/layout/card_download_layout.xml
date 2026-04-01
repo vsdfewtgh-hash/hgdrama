@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/color_card_download_bg" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/cardAdLogo" android:layout_width="67.0dp" android:layout_height="67.0dp" android:layout_marginTop="105.0dp" android:layout_centerHorizontal="true" app:cardCornerRadius="34.0dp" app:cardElevation="0.0dp">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/imageAdLogo" android:layout_width="67.0dp" android:layout_height="67.0dp" />
+    </androidx.cardview.widget.CardView>
+    <TextView android:textSize="17.0sp" android:textColor="#ffffff" android:ellipsize="end" android:gravity="center" android:id="@id/textAdName" android:layout_width="173.0dp" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:maxLines="1" android:includeFontPadding="false" android:layout_below="@id/cardAdLogo" android:layout_centerHorizontal="true" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/marketing_tag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_below="@id/textAdName" android:layout_centerHorizontal="true">
+        <TextView android:textColor="@color/color_B3FFFFFF" android:id="@id/marketingTagFirst" android:background="@drawable/color_market_tags_bg" android:padding="4.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dp" android:includeFontPadding="false" />
+        <TextView android:textColor="@color/color_B3FFFFFF" android:id="@id/marketingTagSecond" android:background="@drawable/color_market_tags_bg" android:padding="4.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dp" android:includeFontPadding="false" />
+        <TextView android:textColor="@color/color_B3FFFFFF" android:id="@id/marketingTagThird" android:background="@drawable/color_market_tags_bg" android:padding="4.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/downloadContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="12.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="24.0dp" android:layout_below="@id/marketing_tag" />
+</RelativeLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.swipeback.SwipeBackLayout android:id="@id/swipeBackLayout" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" app:isEdgeSwipeOnly="false" app:track_edge="top" app:useDefaultListener="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/root" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/content_layout" android:background="@drawable/skin_shape_dialog_bg_light" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" app:skinTintBgColor="@color/skin_tint_color_282828">
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/title" android:layout_width="match_parent" android:layout_height="64.0dp" android:text="@string/audio_tone_title" />
+            <com.dragon.read.component.audio.impl.ui.tone.ToneCardViewLayout android:id="@id/tone_card_tab_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <View android:background="@color/skin_color_gray_10_light" android:layout_width="match_parent" android:layout_height="0.5dp" />
+            <TextView android:textSize="17.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/dialog_close" android:layout_width="match_parent" android:layout_height="50.0dp" android:text="@string/close" />
+        </LinearLayout>
+        <View android:id="@id/dark_mask" android:background="@drawable/fqbase_bg_bottom_dialog_dark_mask" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </RelativeLayout>
+</com.dragon.read.widget.swipeback.SwipeBackLayout>

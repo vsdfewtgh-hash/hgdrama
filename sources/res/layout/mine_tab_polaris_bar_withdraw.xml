@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:id="@id/polaris_bar_withdraw" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="center_vertical" android:id="@id/polaris_iv_tab_withdraw" android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/mine_icon_withdraw" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/skin_color_FF000000_light" android:gravity="center_horizontal" android:id="@id/polaris_tv_tab_withdraw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/withdraw" android:includeFontPadding="false" android:layout_marginStart="4.0dp" android:layout_marginEnd="1.0dp" />
+    <com.dragon.read.base.basescale.ScaleImageView android:id="@id/polaris_iv_tab_withdraw_arrow" android:layout_width="8.0dp" android:layout_height="16.0dp" android:src="@drawable/skin_ic_right_arrow_light" />
+</LinearLayout>

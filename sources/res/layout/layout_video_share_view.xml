@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/share_container" android:layout_width="46.0dp" android:layout_height="46.0dp">
+        <ImageView android:layout_gravity="center" android:id="@id/iv_share_original" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/icon_short_series_share" />
+        <ImageView android:layout_gravity="center" android:id="@id/share_weixin_cep" android:visibility="gone" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/share_weixin_cep" android:alpha="0.0" android:scaleX="0.0" android:scaleY="0.0" />
+    </FrameLayout>
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/color_FFFFFF_80" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_share_num" android:layout_width="46.0dp" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="#0afe3824" android:layout_width="match_parent" android:layout_height="50.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/annie_x_risk_info_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="17.0dp" android:src="@drawable/annie_x_risk_info" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:layout_marginStart="17.0dp" android:layout_alignParentStart="true" />
+    <TextView android:textSize="14.0dp" android:textColor="#fe3824" android:gravity="center_vertical" android:id="@id/annie_x_risk_info_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_toRightOf="@id/annie_x_risk_info_iv" android:layout_centerVertical="true" android:layout_marginStart="8.0dp" android:layout_toEndOf="@id/annie_x_risk_info_iv" />
+    <ImageView android:id="@id/annie_x_risk_close_iv" android:layout_width="44.0dp" android:layout_height="match_parent" android:src="@drawable/ic_title_bar_close_normal" android:scaleType="centerInside" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" />
+</RelativeLayout>

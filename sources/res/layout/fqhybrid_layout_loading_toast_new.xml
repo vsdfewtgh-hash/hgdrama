@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/fqbase_polaris_toast_amount_new" android:paddingLeft="16.0dp" android:paddingTop="12.0dp" android:paddingRight="16.0dp" android:paddingBottom="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="120.0dp" android:minHeight="44.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ProgressBar android:id="@id/progress_bar" android:layout_width="16.0dp" android:layout_height="16.0dp" android:indeterminateTint="@color/white" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/fqhybrid_skin_color_white_light" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_toast_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:lineSpacingExtra="4.0sp" />
+    </LinearLayout>
+</FrameLayout>

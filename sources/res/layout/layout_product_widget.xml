@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/fl_product_icon" android:layout_width="68.0dp" android:layout_height="68.0dp">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_product" android:layout_width="match_parent" android:layout_height="match_parent" app:roundedCornerRadius="4.0dp" />
+        <com.dragon.read.base.skin.SkinMaskView android:layout_width="match_parent" android:layout_height="match_parent" app:radius="4.0dp" />
+    </FrameLayout>
+    <androidx.appcompat.widget.LinearLayoutCompat android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/skin_color_orange_brand_light" android:layout_gravity="bottom" android:id="@id/tv_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/reader_global_text_40_white" android:layout_gravity="bottom" android:id="@id/tv_origin_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="4.0dp" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    <TextView android:textSize="10.0sp" android:textColor="@color/reader_global_text_40_white" android:id="@id/tv_sell_num" android:background="@drawable/bg_sell_num_white" android:paddingLeft="4.0dp" android:paddingTop="3.0dp" android:paddingRight="4.0dp" android:paddingBottom="3.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" />
+</androidx.appcompat.widget.LinearLayoutCompat>

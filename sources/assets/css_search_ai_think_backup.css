@@ -1,0 +1,23 @@
+body{
+    theme-color: color1#1;
+}
+p, li {
+    font-size: 14px;
+    theme-color: color1#1;
+    line-height: 22px;
+}
+
+hr {
+    border-top: 0.5px;
+    border-color: color2#1;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+hr:first-child {
+  margin-top: 0;
+}
+
+hr:last-child {
+  margin-bottom: 0;
+}

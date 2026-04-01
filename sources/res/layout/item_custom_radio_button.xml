@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RadioButton android:textSize="14.0sp" android:textColor="@color/skin_text_color_new_category_tag_light" android:gravity="center" android:id="@id/rb_tag" android:background="@drawable/bg_bookshelf_filter_tags" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@null" android:includeFontPadding="false" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" app:skinTintBgColor="@color/skin_color_gray_06_dark"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

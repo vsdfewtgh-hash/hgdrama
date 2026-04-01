@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" layout="@layout/layout_skeleton_search_result_select_tab" />
+        <include android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="26.0dp" layout="@layout/layout_skeleton_search_result_tab_inner_content" />
+    </LinearLayout>
+    <include android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/layout_skeleton_search_result_bottom_feedback" />
+</FrameLayout>

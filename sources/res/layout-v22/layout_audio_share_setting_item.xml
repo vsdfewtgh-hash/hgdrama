@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="54.0dp" android:paddingHorizontal="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/icon" android:layout_width="24.0dp" android:layout_height="24.0dp" />
+    <TextView android:textSize="14.0sp" android:id="@id/text" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="6.0dp" />
+    <TextView android:textSize="12.0sp" android:id="@id/sub_desc_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ImageView android:id="@id/arrow" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/icon_next_arrow" />
+    <com.dragon.read.widget.SwitchButtonV2 android:id="@id/switch_btn" android:visibility="gone" android:layout_width="36.0dp" android:layout_height="20.0dp" app:sb2_animator_duration="300" app:sb2_button_color="@color/skin_color_white_light" app:sb2_checked_color="@color/skin_color_orange_brand_light" app:sb2_enable_animator="true" app:sb2_enable_vibrate="true" app:sb2_uncheck_color="@color/skin_color_cccccc_light" app:sb2_vibrate_duration="50" />
+</LinearLayout>

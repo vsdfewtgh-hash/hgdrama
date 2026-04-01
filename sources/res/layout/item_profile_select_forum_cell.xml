@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.social.videorecommendbook.CustomHorizontallyScrollRecyclerView android:id="@id/list_select_forum" android:paddingTop="16.0dp" android:paddingBottom="20.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" />
+</FrameLayout>

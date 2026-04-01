@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root_view" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/cover_layout" android:layout_width="match_parent" android:layout_height="250.0dp">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/source_cover" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.0" />
+        <ImageView android:id="@id/result_cover" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+    <cc.solart.nestedceiling.widget.NestedParentScrollView android:id="@id/scroll_view" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/info_content_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.dragon.read.component.shortvideo.impl.seriesdetail.ShortSeriesHeaderLayout android:id="@id/header_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <com.dragon.read.component.shortvideo.impl.seriesdetail.ShortSeriesDetailCelebrityLayout android:id="@id/celebrity_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <com.dragon.read.component.shortvideo.impl.seriesdetail.ShortSeriesEpisodeLayout android:id="@id/episode_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <FrameLayout android:id="@id/fl_playlet_comment_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <View android:id="@id/divide_line" android:background="@color/color_FFFFFF_03" android:visibility="gone" android:layout_width="match_parent" android:layout_height="8.0dp" android:layout_marginTop="20.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                <LinearLayout android:orientation="vertical" android:id="@id/relate_book_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" />
+                <ViewStub android:id="@id/serial_drama_layout_vs" android:layout="@layout/view_stub_short_series_serial_drama_layout" android:inflatedId="@id/serial_drama_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <FrameLayout android:id="@id/relate_video_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" />
+                <FrameLayout android:id="@id/fl_playlet_same_product_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" />
+            </LinearLayout>
+            <com.dragon.read.component.shortvideo.impl.seriesdetail.recommend.ShortSeriesRecommendRecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+        </LinearLayout>
+    </cc.solart.nestedceiling.widget.NestedParentScrollView>
+    <com.dragon.read.component.shortvideo.impl.seriesdetail.VideoCommonTitleBar android:id="@id/title_bar" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="44.0dp" app:ctb_leftIcon="@null" app:ctb_rightIcon="@null" app:ctb_rightIcon2="@null" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom" android:id="@id/bottom_layout" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="match_parent" android:layout_height="60.0dp">
+        <LinearLayout android:gravity="center" android:id="@id/collect_layout" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="0.0" android:layout_marginEnd="8.0dp" android:paddingVertical="8.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toLeftOf="@id/play_layout" app:layout_constraintTop_toTopOf="parent">
+            <com.dragon.read.base.basescale.ScaleImageView android:id="@id/collect_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/color_FFFFFF" android:id="@id/collect_text" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/fqbase_BoldText" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/play_layout" android:paddingTop="8.0dp" android:paddingRight="7.0dp" android:paddingBottom="8.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="0.0" android:layout_marginStart="8.0dp" android:paddingVertical="8.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/collect_layout" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.dragon.read.base.basescale.ScaleImageView android:id="@id/play_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@null" />
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/color_FFFFFF" android:id="@id/play_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/continue_to_play" style="@style/fqbase_BoldText" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View android:background="@color/skin_dark_mask_default" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:skinVisibleDark="true" />
+    <com.dragon.read.widget.CommonErrorView android:id="@id/empty_layout" android:background="@color/skin_color_bg_ff_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="81.0dp" />
+</FrameLayout>

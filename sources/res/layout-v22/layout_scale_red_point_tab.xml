@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/video_recent_card_title_margin_vertical" android:layout_marginBottom="@dimen/video_recent_card_title_margin_vertical" android:layout_marginVertical="@dimen/video_recent_card_title_margin_vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:id="@id/tv_tab_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+    <TextView android:textColor="@android:color/white" android:gravity="center" android:id="@id/iv_tab_red" android:background="@drawable/fqbase_little_circle_red" android:visibility="gone" android:layout_width="6.0dp" android:layout_height="6.0dp" android:layout_marginStart="2.0dp" android:layout_toEndOf="@id/tv_tab_title" />
+</RelativeLayout>

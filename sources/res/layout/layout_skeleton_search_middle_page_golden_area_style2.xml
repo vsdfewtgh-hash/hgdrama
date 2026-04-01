@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/pad_fit_margin_side_16" android:paddingEnd="@dimen/pad_fit_margin_side_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.widget.skeleton.SkeletonFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="9.0dp">
+        <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/layout_skeleton_search_golden_area_style2" />
+    </com.dragon.read.widget.skeleton.SkeletonFrameLayout>
+    <com.dragon.read.widget.skeleton.SkeletonFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp">
+        <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/layout_skeleton_search_history" />
+    </com.dragon.read.widget.skeleton.SkeletonFrameLayout>
+    <com.dragon.read.widget.skeleton.SkeletonFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp">
+        <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/layout_skeleton_search_rank" />
+    </com.dragon.read.widget.skeleton.SkeletonFrameLayout>
+</LinearLayout>

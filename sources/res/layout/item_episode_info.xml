@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/bg_episode_item" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="14.0sp" android:id="@id/tv_episode_index" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginBottom="12.0dp" android:layout_marginStart="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:orientation="vertical" android:id="@id/info_layout" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginBottom="12.0dp" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/right_top_container" app:layout_constraintStart_toEndOf="@id/tv_episode_index" app:layout_constraintTop_toTopOf="parent" app:layout_goneMarginEnd="12.0dp">
+        <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="14.0sp" android:ellipsize="end" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" />
+        <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+            <com.dragon.read.widget.tag.TagLayout android:textSize="12.0sp" android:gravity="center_vertical" android:id="@id/tv_sub_title" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleFrameLayout>
+    </LinearLayout>
+    <FrameLayout android:id="@id/right_top_container" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleFrameLayout android:id="@id/play_icon_container" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginTop="4.0dp" android:layout_marginEnd="4.0dp">
+            <com.airbnb.lottie.LottieAnimationView android:id="@id/animator" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:lottie_autoPlay="false" app:lottie_fileName="video_playing_orange_big.json" app:lottie_loop="true" />
+        </com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleFrameLayout>
+        <com.dragon.read.widget.RoundCornerFrameLayout android:id="@id/right_tag_container" android:background="@color/color_orange_brand_10" android:visibility="gone" android:layout_width="18.0dp" android:layout_height="18.0dp" app:fqbase_bottomLeftRadius="6.0dp" app:fqbase_topRightRadius="6.0dp">
+            <TextView android:textSize="9.0sp" android:textStyle="bold" android:textColor="@color/color_orange_brand" android:layout_gravity="center" android:id="@id/right_tag_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/series_new_tag_name" />
+        </com.dragon.read.widget.RoundCornerFrameLayout>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

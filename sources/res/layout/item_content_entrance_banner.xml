@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:layout_width="match_parent" android:layout_height="44.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleSimpleDraweeView android:id="@id/cell_bg" android:layout_width="0.0dp" android:layout_height="88.0dp" app:actualImageScaleType="fitXY" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.dragon.read.base.basescale.ScaleSimpleDraweeView android:id="@id/iv_entrance_icon" android:layout_width="44.0dp" android:layout_height="44.0dp" app:actualImageScaleType="fitXY" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/layout_text" app:layout_constraintHorizontal_chainStyle="packed" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/iv_entrance_icon" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.read.base.basescale.ScaleTextView android:theme="@style/fqbase_BoldText" android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_color_black_light" android:id="@id/tv_entrance_title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/skin_color_gray_40_light" android:id="@id/tv_entrance_sub_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

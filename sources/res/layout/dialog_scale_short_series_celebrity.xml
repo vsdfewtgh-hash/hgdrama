@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.swipeback.SwipeBackLayout android:id="@id/swipe_back_layout" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" app:isEdgeSwipeOnly="false" app:maskAlpha="0" app:track_edge="top" app:useDefaultListener="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/root_layout" android:background="@drawable/skin_bg_short_series_episode_dialog" android:layout_width="match_parent" android:layout_height="match_parent" app:skinTintBgColor="@color/skin_color_bg_dialog_ff_dark" app:skinTintLightColor="@color/skin_color_bg_dialog_ff_light">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="64.0dp">
+                <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleImageView android:id="@id/dialog_top_dismiss" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="20.0dp" android:layout_marginBottom="20.0dp" android:src="@null" android:scaleType="fitCenter" android:layout_marginStart="16.0dp" />
+                <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:layout_gravity="center" android:id="@id/dialog_top_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/celebrity_dialog_title" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/content_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </LinearLayout>
+    </FrameLayout>
+</com.dragon.read.widget.swipeback.SwipeBackLayout>

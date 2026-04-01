@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/divider" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <com.dragon.community.saas.ui.view.recyclerview.OnlyScrollRecyclerView android:id="@id/recycler_view" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="48.0dp" android:paddingStart="9.0dp" android:paddingEnd="9.0dp" />
+</LinearLayout>

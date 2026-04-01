@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/seek_bar_hint_container" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/seekbar_top_gradient_area" android:layout_width="match_parent" android:layout_height="67.0dp" />
+    <RelativeLayout android:id="@id/seekbar_hint_text_container" android:layout_width="match_parent" android:layout_height="37.0dp">
+        <TextView android:textSize="24.0sp" android:id="@id/seekbar_progress_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dp" android:layout_toLeftOf="@id/seekbar_progress_text_divider" android:layout_centerVertical="true" />
+        <TextView android:textSize="18.0sp" android:id="@id/seekbar_progress_text_divider" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/audio_time_divider" android:layout_centerInParent="true" />
+        <TextView android:textSize="24.0sp" android:id="@id/seekbar_duration_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_toRightOf="@id/seekbar_progress_text_divider" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</LinearLayout>

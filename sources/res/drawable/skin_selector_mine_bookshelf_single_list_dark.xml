@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:dither="true" android:enterFadeDuration="200" android:exitFadeDuration="200"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true" android:drawable="@drawable/skin_mine_bookshelf_icon_selected_state_dark" />
+    <item android:state_checked="false" android:drawable="@drawable/mine_bookshelf_list_uncheck_dark" />
+    <item android:drawable="@drawable/mine_bookshelf_list_uncheck_dark" />
+</selector>

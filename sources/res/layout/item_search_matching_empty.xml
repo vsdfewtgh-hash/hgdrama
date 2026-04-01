@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/skin_bg_matching_word_light" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="16.0dp" android:paddingEnd="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="16.0sp" android:textColor="@color/skin_color_black_light" android:id="@id/search_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/search" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="16.0sp" android:textColor="@color/skin_color_orange_brand_light" android:id="@id/query" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="@id/search_text" app:layout_constraintLeft_toRightOf="@id/search_text" app:layout_constraintTop_toTopOf="@id/search_text" />
+</androidx.constraintlayout.widget.ConstraintLayout>

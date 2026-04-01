@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionLinearLayout android:orientation="vertical" android:id="@id/root" android:tag="layout/item_comic_hot_new_0" android:paddingTop="20.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="95.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.multigenre.MultiGenreBookCover android:id="@id/comic_cover" android:layout_width="95.0dp" android:layout_height="134.0dp" android:scaleType="fitXY" app:placeholderImage="@null" app:placeholderImageScaleType="fitXY" app:roundedCornerRadius="4.0dp" />
+    <LinearLayout android:orientation="vertical" android:id="@id/comic_info_layout" android:layout_width="95.0dp" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/comic_cover_layout">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/comic_name" android:layout_width="74.0dp" android:layout_height="wrap_content" android:maxLines="1" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/comic_abstract" android:layout_width="74.0dp" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:lines="1" />
+    </LinearLayout>
+</com.bytedance.article.common.impression.ImpressionLinearLayout>

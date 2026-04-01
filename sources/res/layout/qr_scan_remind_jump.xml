@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:layout_width="16.0dp" android:layout_height="16.0dp" android:indeterminateOnly="true" android:indeterminateDrawable="@drawable/qr_ss_progressbar" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/qr_ssxinzi8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:text="跳转中" android:shadowColor="@color/qr_text_shadow_color" android:shadowDx="0.0" android:shadowDy="1.0" android:shadowRadius="2.0" />
+</LinearLayout>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/skin_color_bg_ff_light" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="50.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_new_no_ceiling_header_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="259.0dp" android:scaleType="matrix" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/iv_new_ceiling_header_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="129.0dp" android:src="@drawable/skin_img_701_my_user_bg_ceiling_light" android:scaleType="fitXY" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/layout_mine_tab_coordinator" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.google.android.material.appbar.AppBarLayout android:id="@id/layout_mine_tab_app_bar" android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp" app:layout_behavior="com.dragon.read.component.biz.impl.mine.widget.HongguoMineAppBarBehavior">
+            <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/layout_collapsing_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="89.0dp" app:layout_scrollFlags="scroll|exitUntilCollapsed">
+                <ImageView android:id="@id/iv_no_ceiling_header_bg" android:layout_width="match_parent" android:layout_height="259.0dp" android:src="@drawable/skin_bg_mine_fragment_header_light" android:scaleType="matrix" />
+                <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/ll_header_container" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="89.0dp">
+                    <include android:id="@id/layout_user_profile" android:visibility="gone" app:layout_constraintTop_toTopOf="parent" layout="@layout/layout_fragment_mine_user_profile" />
+                    <include android:id="@id/layout_login_panel" android:visibility="gone" app:layout_constraintTop_toBottomOf="@id/layout_user_profile" layout="@layout/layout_fragment_mine_login_panel" />
+                    <LinearLayout android:orientation="vertical" android:id="@id/layout_function_list" android:background="@drawable/skin_mine_bg_function_list_light" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/layout_login_panel" app:layout_scrollFlags="scroll" />
+                    <View android:id="@id/slide_sidebar_area" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="@id/layout_function_list" app:layout_constraintTop_toTopOf="@id/layout_login_panel" />
+                    <FrameLayout android:id="@id/mine_page_auto_pager_container" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/layout_function_list">
+                        <com.dragon.read.widget.viewpager.AutoViewPager android:layout_gravity="center_horizontal" android:id="@id/mine_page_auto_pager" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="8.0dp" android:layout_marginHorizontal="16.0dp" app:indicator_margin_bottom="8.0dp" app:indicator_normal_drawable="@drawable/fqbase_shape_indicator_black_10" app:indicator_selected_drawable="@drawable/fqbase_shape_indicator_black_40" />
+                    </FrameLayout>
+                    <include app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" layout="@layout/layout_mine_search_header" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <View android:id="@id/layout_header_foreground_view" android:background="@color/skin_color_bg_ff_light" android:layout_width="match_parent" android:layout_height="wrap_content" android:alpha="0.0" app:layout_collapseMode="pin" />
+                <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/layout_title_bar" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_collapseMode="pin" app:layout_constraintTop_toTopOf="parent">
+                    <include layout="@layout/layout_fragment_mine_title_bar" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </com.google.android.material.appbar.CollapsingToolbarLayout>
+        </com.google.android.material.appbar.AppBarLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <ImageView android:id="@id/iv_ceiling_header_bg" android:layout_width="match_parent" android:layout_height="128.0dp" android:src="@drawable/skin_bg_mine_fragment_ceiling_header_light" android:scaleType="fitXY" android:alpha="0.0" app:layout_constraintTop_toTopOf="parent" />
+    <FrameLayout android:id="@id/multi_tab_header_container" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

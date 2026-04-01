@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:id="@id/linearEditArea" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp">
+        <EditText android:textSize="13.0dp" android:id="@id/inputEditText" android:background="@drawable/button_bg" android:paddingLeft="18.0dp" android:paddingTop="6.0dp" android:paddingRight="18.0dp" android:paddingBottom="6.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:hint="@string/ad_log_input_filter" android:layout_weight="1.0" android:layout_marginStart="5.0dp" />
+        <TextView android:textSize="13.0dp" android:gravity="center" android:layout_gravity="center" android:id="@id/textFind" android:background="@drawable/button_unselected_background" android:paddingLeft="8.0dp" android:paddingTop="6.0dp" android:paddingRight="8.0dp" android:paddingBottom="6.0dp" android:layout_width="80.0dp" android:layout_height="wrap_content" android:text="@string/ad_log_find" android:layout_marginStart="10.0dp" android:layout_marginEnd="5.0dp" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerLogList" android:layout_width="match_parent" android:layout_height="460.0dp" android:layout_margin="10.0dp" />
+</LinearLayout>

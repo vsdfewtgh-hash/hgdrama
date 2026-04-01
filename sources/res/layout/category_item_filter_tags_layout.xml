@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/total_container" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/heading_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/book_category" android:layout_marginEnd="20.0dp" />
+    <LinearLayout android:orientation="vertical" android:id="@id/tags_containers" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.dragon.read.component.biz.impl.category.CategoryTagLayout android:id="@id/tags_container" android:layout_width="match_parent" android:layout_height="wrap_content" app:horizontal_space="20.0dp" app:vertical_space="@dimen/new_cayegory_detail_vertical_space" />
+        <com.dragon.read.component.biz.impl.category.CategoryTagLayout android:id="@id/sub_tags_container" android:paddingTop="7.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:horizontal_space="20.0dp" app:vertical_space="@dimen/new_cayegory_detail_vertical_space" />
+    </LinearLayout>
+</LinearLayout>

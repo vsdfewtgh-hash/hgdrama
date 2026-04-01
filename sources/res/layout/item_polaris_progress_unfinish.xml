@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/fqbase_sp_17" android:textColor="#99b4b4b4" android:gravity="center" android:id="@id/polaris_progress_value" android:background="@mipmap/gold_unfinish" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/din_alternate_bold" />
+    <LinearLayout android:gravity="center|bottom" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/fqbase_sp_17" android:textColor="@color/color_CACACA" android:id="@id/polaris_progress_minutes" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/fqbase_BoldText" />
+        <TextView android:textSize="@dimen/fqbase_sp_10" android:textColor="@color/color_CACACA" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="1.0dp" android:layout_marginBottom="0.5dp" android:text="@string/unit_minute" />
+    </LinearLayout>
+</LinearLayout>

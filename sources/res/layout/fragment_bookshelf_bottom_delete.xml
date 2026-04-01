@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center|bottom" android:background="@color/skin_color_FAFAFA_light" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/move_to_group_area" android:layout_width="wrap_content" android:layout_height="match_parent" app:layout_constraintEnd_toStartOf="@id/delete_area" app:layout_constraintStart_toStartOf="parent">
+        <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="center" android:id="@id/move_to_group_area_iv" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/icon_move_into" app:skinTintColor="@color/skin_tint_color_CCFFFFFF" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="16.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center" android:layout_gravity="center" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="4.0dp" android:text="@string/move" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/delete_area" android:layout_width="wrap_content" android:layout_height="match_parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/move_to_group_area">
+        <com.dragon.read.base.basescale.ScaleImageView android:id="@id/delete_area_iv" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/skin_icon_delete_new_light" app:skinTintColor="@color/skin_tint_color_CC561F" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="16.0sp" android:textColor="@color/skin_color_E02E0B_light" android:gravity="center" android:layout_gravity="center" android:id="@id/delete" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="4.0dp" android:text="@string/delete" />
+    </LinearLayout>
+    <View android:layout_gravity="top" android:background="@color/skin_color_main_bar_line_light" android:layout_width="match_parent" android:layout_height="0.5dp" app:layout_constraintBottom_toBottomOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

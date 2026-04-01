@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/ugc_video_book_list_cover_container" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.social.ui.PicVideoBaseCoverV2 android:id="@id/pic_video_cover" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.dragon.read.social.ui.PicBookVideoCover android:id="@id/pic_ec_video_cover" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.dragon.read.social.ui.PicECContentVideoCover android:id="@id/pic_ec_content_video_cover" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</FrameLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/top_area" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.base.basescale.ScaleImageView android:id="@id/iv_top_area_title" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fqreader_image_book_end_update_text" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="24.0sp" android:textColor="@color/color_303030" android:gravity="center" android:id="@id/tv_update_tag" android:background="@drawable/fqreader_bg_book_end_serial_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" />
+    <com.dragon.read.base.basescale.ScaleImageView android:id="@id/iv_chapter_text" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fqreader_image_book_end_chapter_text" />
+</merge>

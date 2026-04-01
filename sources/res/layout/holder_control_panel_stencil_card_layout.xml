@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center_horizontal" android:background="@drawable/skin_selector_stencil_card_bg_light" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center" android:id="@id/cover_sdv" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" app:actualImageScaleType="fitCenter" />
+    <ViewStub android:layout_gravity="center" android:id="@id/default_stub" android:visibility="gone" android:layout="@layout/view_stub_default_stencil_preview_model_layout" android:inflatedId="@id/default_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ImageView android:layout_gravity="end|bottom" android:id="@id/download_iv" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginBottom="4.0dp" android:src="@drawable/skin_icon_stencil_download_light" android:layout_marginEnd="4.0dp" />
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_17" android:textColor="@color/skin_color_black_light" android:id="@id/title_tv" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginTop="20.0dp" style="@style/fqbase_BoldText" />
+    <com.dragon.read.widget.flow.FixedFlowLayout android:id="@id/category_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="40.0dp" app:itemHorizontalMargins="8.0dp" app:itemVerticalMargins="20.0dp" app:lastItemFixed="true" app:maxLines="2" />
+</LinearLayout>

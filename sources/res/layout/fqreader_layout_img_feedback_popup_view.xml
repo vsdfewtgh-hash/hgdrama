@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_arrow_top" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fqreader_icon_img_feedback_popup" android:layout_marginEnd="21.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_container" android:background="@drawable/fqbase_bg_rectangle_radius_8" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/iv_arrow_top">
+        <TextView android:id="@id/tv_like_img" android:paddingTop="16.0dp" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/fqreader_like_img" android:drawablePadding="4.0dp" android:drawableStart="@drawable/fqreader_img_feedback_like" />
+        <View android:id="@id/view_line" android:background="@color/black" android:layout_width="108.0dp" android:layout_height="0.5dp" />
+        <TextView android:id="@id/tv_dislike_img" android:paddingTop="15.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/fqreader_dislike_img" android:drawablePadding="4.0dp" android:drawableStart="@drawable/fqreader_img_feedback_dislike" />
+    </LinearLayout>
+    <ImageView android:id="@id/iv_arrow_bottom" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fqreader_icon_img_feedback_popup" android:rotationX="180.0" android:layout_marginEnd="21.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/layout_container" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/skin_color_FAFAFA_light" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/video_cover" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintDimensionRatio="w,1.4:1" app:layout_constraintTop_toTopOf="parent">
+        <include android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/layout_result_short_video" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/extend_view_container" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="@id/video_cover" app:layout_constraintLeft_toLeftOf="@id/video_cover" app:layout_constraintRight_toRightOf="@id/video_cover" app:layout_constraintTop_toTopOf="@id/video_cover" />
+    <LinearLayout android:orientation="vertical" android:paddingTop="10.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" app:layout_constraintTop_toBottomOf="@id/video_cover">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_FF000000_light" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/video_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:includeFontPadding="false" />
+        <com.dragon.read.widget.tag.TagLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/sub_info_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" />
+        <com.dragon.read.component.biz.impl.ui.SearchSecondaryTagLayout android:id="@id/tv_sub_title_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/pad_fit_item_divider_4" app:horizontal_divider="4.0dp" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

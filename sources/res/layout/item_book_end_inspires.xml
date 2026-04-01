@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionRelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/image_layout" android:layout_width="72.0dp" android:layout_height="99.0dp">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/image" android:background="@drawable/shape_border_book_cover" android:layout_width="match_parent" android:layout_height="match_parent" app:placeholderImage="@null" app:placeholderImageScaleType="fitXY" />
+    </FrameLayout>
+    <TextView android:textSize="17.0sp" android:textColor="@color/black_text" android:ellipsize="end" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="14.0dp" android:layout_marginTop="2.0dp" android:lines="1" android:includeFontPadding="false" android:layout_toEndOf="@id/image_layout" style="@style/BoldText" />
+    <TextView android:textSize="13.0sp" android:textColor="@color/black_text" android:ellipsize="end" android:id="@id/desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="14.0dp" android:layout_marginTop="7.0dp" android:lines="2" android:includeFontPadding="false" android:layout_below="@id/title" android:lineSpacingExtra="4.0dp" android:alpha="0.4" android:layout_toEndOf="@id/image_layout" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/color_303030" android:gravity="center" android:id="@id/add_to_shelf" android:layout_width="72.0dp" android:layout_height="26.0dp" android:layout_alignBottom="@id/image_layout" android:layout_alignParentEnd="true" />
+    <TextView android:textSize="13.0sp" android:textColor="@color/black_text" android:gravity="center_vertical" android:id="@id/tv_reader_count" android:layout_width="wrap_content" android:layout_height="16.0dp" android:layout_marginLeft="14.0dp" android:layout_marginBottom="2.0dp" android:layout_alignBaseline="@id/add_to_shelf" android:layout_alignBottom="@id/image_layout" android:alpha="0.6" android:layout_toEndOf="@id/image_layout" />
+</com.bytedance.article.common.impression.ImpressionRelativeLayout>

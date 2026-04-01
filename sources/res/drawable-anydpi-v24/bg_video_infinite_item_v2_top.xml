@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="30.0dp" android:width="175.0dp" android:viewportWidth="175.0" android:viewportHeight="30.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$bg_video_infinite_item_v2_top__0" android:pathData="M0,8C0,3.58 3.58,0 8,0H167C171.42,0 175,3.58 175,8V30H0V8Z" />
+</vector>

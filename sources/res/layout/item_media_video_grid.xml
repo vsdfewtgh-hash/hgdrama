@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.mediafinder.widget.SquareFrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/media_thumbnail" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.mediafinder.widget.CheckLayout android:id="@id/check_layout" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:layout_gravity="end|bottom" android:background="@drawable/bg_video_duration" android:layout_width="match_parent" android:layout_height="32.0dp">
+        <TextView android:textSize="10.0sp" android:textColor="@color/color_white" android:gravity="center" android:layout_gravity="end|bottom" android:id="@id/video_duration" android:layout_width="wrap_content" android:layout_height="17.0dp" android:layout_marginBottom="4.0dp" android:paddingStart="5.0dp" android:paddingEnd="5.0dp" android:layout_marginEnd="6.0dp" />
+    </FrameLayout>
+</com.dragon.mediafinder.widget.SquareFrameLayout>

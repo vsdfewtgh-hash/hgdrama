@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/icon_save_book" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/icon_topic_comment_save" app:skinTintColor="@color/skin_color_gray_40_dark" app:skinTintLightColor="@color/skin_color_gray_40_light" />
+    <com.dragon.read.widget.tag.TagLayout android:gravity="center_vertical" android:id="@id/tag_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="2.0dp" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/color_4E535C" />
+    <corners android:radius="@dimen/fqbase_bookshelf_item_label_radius_v2" />
+</shape>

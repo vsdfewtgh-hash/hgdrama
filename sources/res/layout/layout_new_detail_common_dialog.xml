@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.swipeback.SwipeBackLayout android:id="@id/swipeBackLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:isEdgeSwipeOnly="false" app:track_edge="top" app:useDefaultListener="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_content" android:tag="@string/fit_parent_tag" android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/layout_top" android:background="@drawable/fqbase_bg_dialog_book_comment" android:layout_width="match_parent" android:layout_height="64.0dp" app:skinTintBgColor="@color/skin_tint_color_282828">
+                <ImageView android:id="@id/dialog_dismiss" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                <TextView android:textSize="15.0sp" android:textColor="@color/skin_color_black_light" android:id="@id/dialog_right_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                <TextView android:theme="@style/BoldText" android:textSize="17.0sp" android:textColor="@color/skin_color_black_light" android:id="@id/dialog_title" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                <View android:id="@id/view_line" android:background="@color/skin_color_book_detail_catalog_line_light" android:layout_width="match_parent" android:layout_height="0.5dp" app:layout_constraintBottom_toBottomOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <FrameLayout android:id="@id/layout_container" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </LinearLayout>
+        <View android:id="@id/dark_mask" android:background="@drawable/fqbase_bg_bottom_dialog_dark_mask" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+</com.dragon.read.widget.swipeback.SwipeBackLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="190.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0sp" android:textColor="@color/polaris_black" android:gravity="center" android:id="@id/redpacket_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/polaris_redpacket_title" android:includeFontPadding="false" android:layout_centerHorizontal="true" android:lineSpacingExtra="4.0dp" />
+    <TextView android:textSize="18.0sp" android:textColor="@color/polaris_black" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/polaris_acquire_new_user_reward" android:includeFontPadding="false" android:layout_below="@id/redpacket_title" android:layout_centerHorizontal="true" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/redpacket_money_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="58.0dp" android:layout_alignTop="@id/redpacket_title" android:layout_centerHorizontal="true">
+        <TextView android:textSize="60.0sp" android:textColor="@color/polaris_color_redpacket_red" android:id="@id/redpacket_money_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/polaris_color_redpacket_red" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/polaris_yuan" />
+    </LinearLayout>
+    <TextView android:textSize="13.0sp" android:textColor="#999999" android:id="@id/redpacket_remark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="@string/polaris_redpacket_remark" android:layout_below="@id/redpacket_money_layout" android:layout_centerHorizontal="true" />
+</RelativeLayout>

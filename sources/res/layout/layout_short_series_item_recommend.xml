@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.component.shortvideo.impl.shortserieslayer.progressbarlayer.ExpandSeekBarDragFrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.component.shortvideo.impl.v2.view.holder.RoundFrameLayout android:layout_gravity="center|top" android:id="@id/sim_video_view" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="@dimen/video_single_holder_bottom_margin" app:container_radius="@dimen/short_series_player_corner_radius" />
+    <View android:id="@id/status_bar_place_holder" android:background="@color/black" android:layout_width="match_parent" android:layout_height="0.0dp" />
+    <TextView android:gravity="end" android:layout_gravity="end|top" android:id="@id/series_record_number" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="58.0dp" android:includeFontPadding="false" android:alpha="0.0" android:layout_marginEnd="16.0dp" style="@style/short_video_record_number" />
+    <com.dragon.read.component.shortvideo.impl.shortserieslayer.speed.VideoGestureDetectLayout android:id="@id/gesture_detect" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="70.0dp" android:layout_marginBottom="@dimen/touch_view_margin_bottom_height" />
+    <RelativeLayout android:id="@id/series_controller_content" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/series_controller_content_new" android:background="@color/transparent" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <RelativeLayout android:id="@id/series_single_content" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:layout_gravity="end|top" android:id="@id/default_mute_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="144.0dp" android:layout_marginEnd="16.0dp" />
+</com.dragon.read.component.shortvideo.impl.shortserieslayer.progressbarlayer.ExpandSeekBarDragFrameLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionRelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.ScaleBookCover android:id="@id/book_cover" android:layout_width="80.0dp" android:layout_height="120.0dp" app:audio_width="36.0dp" app:baseScale="@integer/screen_default_scale_size" app:roundedCornerRadius="4.0dp" app:shadow_width="4.0dp" />
+    <com.bytedance.article.common.impression.ImpressionRelativeLayout android:id="@id/text_area" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="8.0dp" android:layout_toEndOf="@id/book_cover">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/color_FF000000" android:ellipsize="end" android:id="@id/book_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11.0dp" android:maxLines="2" android:includeFontPadding="false" android:lineSpacingExtra="4.0dp" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/color_FFFA6725" android:ellipsize="end" android:id="@id/score" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:singleLine="true" android:includeFontPadding="false" android:layout_below="@id/book_name" />
+    </com.bytedance.article.common.impression.ImpressionRelativeLayout>
+</com.bytedance.article.common.impression.ImpressionRelativeLayout>

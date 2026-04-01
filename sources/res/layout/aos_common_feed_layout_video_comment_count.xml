@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/comment_view_layout" android:focusable="true" android:clickable="true" android:clipChildren="false" android:layout_width="60.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/comment_container" android:background="@drawable/aos_common_feed_bg_feed_button" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:importantForAccessibility="no">
+        <ImageView android:layout_gravity="center" android:id="@id/comment_image" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/aos_legacy_ic_home_comment" />
+    </FrameLayout>
+    <TextView android:textSize="13.0sp" android:textColor="@color/aos_white" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tv_comment_count" android:paddingBottom="9.0dp" android:focusable="false" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" />
+</LinearLayout>

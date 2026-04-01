@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.skeletonnew.SkeletonCell android:background="@color/skin_color_bg_card_ff_light" android:paddingTop="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:id="@id/cell_name" android:layout_width="64.0dp" android:layout_height="12.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:layout_width="40.0dp" android:layout_height="12.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/cell_name" />
+            <LinearLayout android:orientation="vertical" android:id="@id/content" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/cell_name">
+                <include android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" layout="@layout/layout_skeleton_item_book_68_horizontal" />
+                <include android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" layout="@layout/layout_skeleton_item_book_68_horizontal" />
+                <include android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" layout="@layout/layout_skeleton_item_book_68_horizontal" />
+                <include android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" layout="@layout/layout_skeleton_item_book_68_horizontal" />
+                <include android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" layout="@layout/layout_skeleton_item_book_68_horizontal" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.dragon.read.widget.skeletonnew.SkeletonCell>
+</FrameLayout>

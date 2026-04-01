@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="horizontal" android:layout_width="158.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="center_vertical" android:id="@id/entrance_icon_iv" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="16.0dp" android:layout_marginBottom="16.0dp" android:layout_marginStart="16.0dp" app:skinTintColor="@color/skin_tint_color_CCFFFFFF" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_16" android:textColor="@color/skin_color_black_light" android:layout_gravity="center_vertical" android:id="@id/entrance_name_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="46.0dp" />
+    <View android:layout_gravity="center|bottom" android:id="@id/divider_v" android:background="@color/skin_color_gray_08_light" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+</FrameLayout>

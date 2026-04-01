@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.skeletonnew.SkeletonCell android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.03">
+        <include android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/layout_skeleton_item_shortplay" />
+        <Space android:layout_width="6.0dp" android:layout_height="1.0dp" />
+        <include android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/layout_skeleton_item_shortplay" />
+        <Space android:layout_width="6.0dp" android:layout_height="1.0dp" />
+        <include android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/layout_skeleton_item_shortplay" />
+    </LinearLayout>
+</com.dragon.read.widget.skeletonnew.SkeletonCell>

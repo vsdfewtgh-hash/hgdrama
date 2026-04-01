@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/divider_view" android:background="@color/skin_color_gray_03_light" android:layout_width="match_parent" android:layout_height="8.0dp" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/skin_color_black_light" android:id="@id/tv_all_reply" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="2.0dp" android:layout_marginStart="@dimen/fqbase_social_margin_horizontal" style="@style/fqbase_BoldText" />
+    <ViewStub android:id="@id/comment_publish_stub" android:layout="@layout/layout_ugc_story_details_comment_publish" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <include android:id="@id/loading_status" android:layout_width="match_parent" android:layout_height="110.0dp" android:layout_marginTop="12.0dp" layout="@layout/layout_ugc_story_loading_view" />
+</LinearLayout>

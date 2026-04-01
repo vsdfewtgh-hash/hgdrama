@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.community.common.ui.recyclerview.CSSRecyclerView android:id="@id/rv" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/color_black" android:gravity="center" android:id="@id/tv_cancel" android:layout_width="match_parent" android:layout_height="60.0dp" android:text="@string/dialog_negative" />
+</merge>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/bg_container" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.read.widget.swipeback.SwipeBackLayout android:id="@id/comic_detail_catalog_swipeBackLayout" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" app:isEdgeSwipeOnly="false" app:track_edge="top" app:useDefaultListener="false">
+        <com.dragon.read.component.comic.impl.comic.ui.widget.catalog.ComicCatalogPanelDelegate android:orientation="vertical" android:id="@id/comic_catalog_panel" android:focusable="true" android:visibility="visible" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" app:parentScene="detail" />
+    </com.dragon.read.widget.swipeback.SwipeBackLayout>
+</FrameLayout>

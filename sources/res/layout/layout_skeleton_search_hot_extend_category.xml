@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/skeleton_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="64.0dp" android:layout_height="12.0dp" />
+            <Space android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_weight="1.0" />
+            <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="64.0dp" android:layout_height="12.0dp" />
+            <Space android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_weight="1.0" />
+            <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="64.0dp" android:layout_height="12.0dp" />
+            <Space android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_weight="1.0" />
+            <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="64.0dp" android:layout_height="12.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/skeleton_book_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+            <include android:gravity="center" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/layout_skeleton_book_w114" />
+            <Space android:background="@color/transparent" android:layout_width="8.0dp" android:layout_height="0.0dp" />
+            <include android:gravity="center" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/layout_skeleton_book_w114" />
+            <Space android:background="@color/transparent" android:layout_width="8.0dp" android:layout_height="0.0dp" />
+            <include android:gravity="center" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/layout_skeleton_book_w114" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/skeleton_book_content_02" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+            <include android:gravity="center" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/layout_skeleton_book_w114" />
+            <Space android:background="@color/transparent" android:layout_width="8.0dp" android:layout_height="0.0dp" />
+            <include android:gravity="center" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/layout_skeleton_book_w114" />
+            <Space android:background="@color/transparent" android:layout_width="8.0dp" android:layout_height="0.0dp" />
+            <include android:gravity="center" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/layout_skeleton_book_w114" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

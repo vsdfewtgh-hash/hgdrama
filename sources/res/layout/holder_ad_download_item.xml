@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/content_layout" android:background="@drawable/skin_bg_ad_download_item_light" android:layout_width="180.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/app_icon_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="8.0dp" app:cardCornerRadius="8.0dp" app:cardElevation="0.0dp">
+        <com.dragon.read.base.basescale.ScaleLayout android:layout_width="40.0dp" android:layout_height="40.0dp">
+            <com.facebook.drawee.view.SimpleDraweeView android:id="@id/app_icon" android:layout_width="match_parent" android:layout_height="match_parent" app:skinDarkMask="@color/skin_dark_mask_default" />
+        </com.dragon.read.base.basescale.ScaleLayout>
+        <com.dragon.read.base.basescale.ScaleLayout android:layout_width="40.0dp" android:layout_height="40.0dp">
+            <View android:id="@id/download_mask" android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.3" />
+        </com.dragon.read.base.basescale.ScaleLayout>
+        <com.dragon.read.base.basescale.ScaleLayout android:layout_gravity="center" android:layout_width="20.0dp" android:layout_height="20.0dp">
+            <com.dragon.read.widget.DownloadStatusView android:id="@id/btn_download" android:layout_width="match_parent" android:layout_height="match_parent" app:download_icon_downloading="@drawable/fqbase_icon_downloading_status" app:download_icon_paused="@drawable/fqbase_icon_paused_status" app:download_icon_size="4.0dp" app:download_progress="50" app:download_progress_background_color="#b3ffffff" app:download_progress_color="@color/white" app:download_progress_stroke_width="1.5dp" app:download_status="1" />
+        </com.dragon.read.base.basescale.ScaleLayout>
+    </androidx.cardview.widget.CardView>
+    <com.dragon.read.base.basescale.ScaleImageView android:id="@id/delete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fqbase_icon_close" android:layout_centerVertical="true" android:contentDescription="@string/app_name" android:layout_marginEnd="5.0dp" android:layout_alignParentEnd="true" app:skinTintColor="@color/skin_color_gray_40_dark" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_color_black_light" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:layout_alignTop="@id/app_icon_layout" android:layout_toStartOf="@id/delete" android:layout_toEndOf="@id/app_icon_layout" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/skin_color_gray_40_light" android:id="@id/status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:layout_alignBottom="@id/app_icon_layout" android:layout_toEndOf="@id/app_icon_layout" />
+</RelativeLayout>

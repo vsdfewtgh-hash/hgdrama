@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/selector_line_container" android:tag="layout/holder_selector_line_0" android:background="@color/white" android:layout_width="match_parent" android:layout_height="48.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/selector_line_rv" android:layout_width="match_parent" android:layout_height="28.0dp" android:layout_marginTop="10.0dp" />
+</FrameLayout>

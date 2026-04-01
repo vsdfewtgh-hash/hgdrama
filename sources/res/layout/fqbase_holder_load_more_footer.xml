@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/done_layout" android:paddingTop="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="32.0dp">
+        <View android:layout_gravity="center" android:id="@id/left_arrow" android:background="@color/skin_color_gray_40_light" android:layout_width="12.0dp" android:layout_height="0.5dp" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/pad_fit_text_size_12" android:textColor="@color/skin_color_gray_40_light" android:gravity="center" android:id="@id/load_done_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/all_content_has_shown" android:includeFontPadding="false" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp" />
+        <View android:layout_gravity="center" android:id="@id/right_arrow" android:background="@color/skin_color_gray_40_light" android:layout_width="12.0dp" android:layout_height="0.5dp" />
+    </LinearLayout>
+</FrameLayout>

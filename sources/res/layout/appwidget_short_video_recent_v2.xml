@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/root" android:layout_width="144.0dp" android:layout_height="144.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_series" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/image_app_widget_short_video_recent_v2_preview" />
+</RelativeLayout>

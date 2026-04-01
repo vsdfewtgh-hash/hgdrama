@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/root_view" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.community.impl.publish.ai.ParaCommentWithAIPublishTitle android:id="@id/title_bar" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="12.0dp" android:layout_marginBottom="12.0dp" app:layout_constraintBottom_toTopOf="@id/noval_content" app:layout_constraintTop_toBottomOf="@id/title_bar">
+        <LinearLayout android:layout_gravity="top" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <FrameLayout android:layout_gravity="center_horizontal" android:layout_width="114.0dp" android:layout_height="160.0dp">
+                <com.facebook.drawee.view.SimpleDraweeView android:id="@id/img_pic" android:layout_width="match_parent" android:layout_height="match_parent" app:roundBottomLeft="true" app:roundBottomRight="true" app:roundTopLeft="true" app:roundTopRight="true" app:roundedCornerRadius="8.0dp" />
+                <com.dragon.community.common.ui.scale.CSSScaleImageView android:layout_gravity="center" android:id="@id/img_play" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="24.0dp" />
+            </FrameLayout>
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+                <EditText android:textSize="15.0sp" android:id="@id/edt_content" android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="40.0dp" android:lineSpacingExtra="8.0dp" android:inputType="textMultiLine" />
+                <TextView android:textSize="16.0sp" android:id="@id/tv_hint" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:lineSpacingExtra="8.0dp" />
+            </FrameLayout>
+        </LinearLayout>
+    </ScrollView>
+    <TextView android:textSize="12.0sp" android:textColor="@color/color_gray_30_white" android:ellipsize="end" android:id="@id/noval_content" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="14.0dp" android:maxLines="1" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" app:layout_constraintBottom_toTopOf="@id/bottom_editor_toolbar" />
+    <com.dragon.community.impl.publish.ai.ParaCommentSimpleBottomEditorToolBar android:id="@id/bottom_editor_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

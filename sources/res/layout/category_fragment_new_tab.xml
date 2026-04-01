@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@color/skin_color_bg_f6_light" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_category_list" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+    <HorizontalScrollView android:layout_gravity="top" android:id="@id/sv_tag_button" android:background="@color/skin_color_bg_f6_light" android:paddingTop="20.0dp" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RadioGroup android:orientation="horizontal" android:id="@id/rg_tag_button" android:paddingBottom="22.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </HorizontalScrollView>
+    <androidx.core.widget.NestedScrollView android:id="@id/layout_error_scroll_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.dragon.read.widget.CommonErrorView android:id="@id/layout_error" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </androidx.core.widget.NestedScrollView>
+</FrameLayout>

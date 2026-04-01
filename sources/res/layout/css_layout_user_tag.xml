@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.community.common.ui.scale.CSSScaleSimpleDraweeView android:id="@id/tag_image" android:layout_width="match_parent" android:layout_height="match_parent" app:actualImageScaleType="fitXY" />
+    <com.dragon.community.common.ui.scale.CSSScaleTextView android:ellipsize="end" android:gravity="center" android:id="@id/tag_text" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:singleLine="true" android:includeFontPadding="false" />
+</merge>

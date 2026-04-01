@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingEnd="16.0dp" android:layout_marginStart="56.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/start_line" android:layout_width="24.0dp" android:layout_height="0.5dp" />
+    <com.dragon.community.common.ui.scale.CSSScaleTextView android:textSize="12.0sp" android:textColor="@color/color_gray_40_white" android:gravity="center" android:id="@id/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginBottom="12.0dp" android:text="@string/has_hidden_invisible_comment" android:includeFontPadding="false" android:layout_marginStart="8.0dp" />
+    <View android:id="@id/end_line" android:layout_width="24.0dp" android:layout_height="0.5dp" android:layout_marginStart="8.0dp" />
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/cover_container" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.dragon.read.multigenre.MultiGenreBookCover android:id="@id/multi_genre_cover" android:layout_width="match_parent" android:layout_height="match_parent" app:placeholderImage="@drawable/skin_loading_book_cover_book_mall_light" app:placeholderImageScaleType="fitXY" app:roundedCornerRadius="@dimen/book_mall_video_auto_play_item_corner_radius" app:roundingBorderColor="@color/skin_color_0F000000_light" app:roundingBorderWidth="0.5dp" />
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/frame_view" android:layout_width="match_parent" android:layout_height="match_parent" app:roundedCornerRadius="@dimen/book_mall_video_auto_play_item_corner_radius" app:roundingBorderColor="@color/skin_color_0F000000_light" app:roundingBorderWidth="0.5dp" />
+    </FrameLayout>
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/dark_cover_if_playing" android:layout_width="match_parent" android:layout_height="match_parent" app:placeholderImage="@color/skin_dark_mask_default" app:roundedCornerRadius="@dimen/book_mall_video_auto_play_item_corner_radius" />
+</FrameLayout>

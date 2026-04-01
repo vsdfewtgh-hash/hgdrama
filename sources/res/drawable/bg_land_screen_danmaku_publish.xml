@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/video_danmaku_land_publish_entrance_button_radius" />
+    <gradient android:startColor="@color/color_FF9233" android:endColor="@color/color_FF7E0D" android:angle="315.0" />
+    <padding android:left="12.0dp" android:top="4.0dp" android:right="12.0dp" android:bottom="4.0dp" />
+</shape>

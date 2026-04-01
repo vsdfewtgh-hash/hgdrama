@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/questionnaire_item_container" android:layout_width="66.0dp" android:layout_height="66.0dp">
+        <ImageView android:id="@id/questionnaire_option_image" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/questionnaire_lottie" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:id="@id/questionnaire_option_image_end" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+    <com.dragon.community.common.ui.scale.CSSScaleTextView android:textSize="?questionnaireOptionTextSize" android:textColor="@color/color_gray_40_white" android:ellipsize="end" android:gravity="center" android:id="@id/questionnaire_option_text" android:layout_width="66.0dp" android:layout_height="24.0dp" android:text="" android:maxLines="1" />
+</LinearLayout>

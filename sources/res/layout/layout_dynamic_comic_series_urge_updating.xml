@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/immersive_white" android:id="@id/status_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" android:includeFontPadding="false" />
+    <com.dragon.read.widget.glimmer.RoundedView android:id="@id/divider_v" android:background="@color/immersive_white" android:layout_width="2.0dp" android:layout_height="2.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" app:rounded_view_half_of_height="true" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/immersive_white" android:id="@id/count_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+</merge>

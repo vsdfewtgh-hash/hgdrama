@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="match_parent" android:elevation="0.0dp" app:cardCornerRadius="8.0dp" app:cardElevation="0.0dp">
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/vp_pic" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <FrameLayout android:layout_gravity="bottom" android:id="@id/select_view" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.dragon.community.common.ui.recyclerview.CSSRecyclerView android:id="@id/recycler_view_result_ai_image_tab" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:layout_marginStart="10.0dp" android:layout_marginEnd="108.0dp" />
+        </FrameLayout>
+    </androidx.cardview.widget.CardView>
+</merge>

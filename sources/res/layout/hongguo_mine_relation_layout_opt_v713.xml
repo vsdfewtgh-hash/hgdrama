@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_follow" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleTextView android:theme="@style/BoldText" android:textSize="@dimen/fqbase_sp_16" android:textColor="@color/skin_color_skeleton_item_light" android:gravity="center" android:id="@id/tv_follow_count" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/skin_66000000_99FFFFFF_light" android:gravity="center" android:id="@id/tv_follow_suffix" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/follow" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_fans" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/fqbase_dp_24">
+        <com.dragon.read.base.basescale.ScaleTextView android:theme="@style/BoldText" android:textSize="@dimen/fqbase_sp_16" android:textColor="@color/skin_color_skeleton_item_light" android:gravity="center" android:id="@id/tv_fans_count" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/skin_66000000_99FFFFFF_light" android:gravity="center" android:id="@id/tv_fans_suffix" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fans" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_receive_likes" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/fqbase_dp_24">
+        <com.dragon.read.base.basescale.ScaleTextView android:theme="@style/BoldText" android:textSize="@dimen/fqbase_sp_16" android:textColor="@color/skin_color_skeleton_item_light" android:gravity="center" android:id="@id/tv_receive_likes_count" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/skin_66000000_99FFFFFF_light" android:gravity="center" android:id="@id/tv_receive_likes_suffix" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/receive_likes" />
+    </LinearLayout>
+</LinearLayout>

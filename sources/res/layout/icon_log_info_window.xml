@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/ad_log_transparent" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/log_icon" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/corner_oval_float_bg" />
+</RelativeLayout>

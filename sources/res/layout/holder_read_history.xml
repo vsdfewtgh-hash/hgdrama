@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/skin_bg_new_book_mall_cell_light" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="14.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" app:skinTintBgColor="@color/skin_tint_color_1C1C1C" app:skinTintBgMode="@integer/skin_tint_change"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/cell_header" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/layout_cell_header_scale" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="@dimen/fqbase_dp_20" android:paddingStart="@dimen/fqbase_dp_16" android:paddingEnd="@dimen/fqbase_dp_16">
+        <include android:id="@id/first_book_info" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/item_book_cover_name_with_score" />
+        <include android:id="@id/second_book_info" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/item_book_cover_name_with_score" />
+        <include android:id="@id/thrid_book_info" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/item_book_cover_name_with_score" />
+        <include android:id="@id/fourth_book_info" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/item_book_cover_name_with_score" />
+    </LinearLayout>
+</LinearLayout>

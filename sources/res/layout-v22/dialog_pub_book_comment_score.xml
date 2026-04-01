@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/layout_container" android:background="@drawable/bg_dialog_book_comment" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.ScaleBookCover android:id="@id/book_cover" android:layout_width="44.0dp" android:layout_height="66.0dp" android:layout_marginTop="24.0dp" android:layout_marginBottom="-8.0dp" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/color_black_white" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/book_comment_guide_dialog_title" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+        <TextView android:textSize="9.0sp" android:gravity="center" android:id="@id/tv_tag" android:paddingLeft="4.0dp" android:paddingRight="4.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginTop="1.0dp" android:layout_marginBottom="1.0dp" android:layout_marginEnd="6.0dp" android:layout_marginVertical="1.0dp" android:paddingHorizontal="4.0dp" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/color_gray_40_white" android:id="@id/tv_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:id="@id/iv_tips" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginTop="1.0dp" android:src="@drawable/css_global_info24" android:layout_marginStart="2.0dp" />
+    </LinearLayout>
+    <com.dragon.community.common.ui.book.CSSStarView android:id="@id/star_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" app:enableClick="true" app:starHeight="36.0dp" app:starMargin="20.0dp" app:starWidth="36.0dp" />
+    <View android:id="@id/view_line" android:background="@color/color_gray_08_white" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="33.0dp" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/color_black_white" android:gravity="center" android:id="@id/tv_cancel" android:layout_width="match_parent" android:layout_height="50.0dp" android:text="@string/cancel" />
+</LinearLayout>

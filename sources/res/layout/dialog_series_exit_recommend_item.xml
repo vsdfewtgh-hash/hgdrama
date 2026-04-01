@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="90.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.multigenre.MultiGenreBookCover android:id="@id/dialog_item_cover" android:layout_width="match_parent" android:layout_height="126.0dp" app:roundedCornerRadius="8.0dp" app:roundingBorderColor="@color/skin_color_1A000000_light" app:roundingBorderWidth="0.0dp" />
+    <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/item_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:maxLines="1" />
+    <TextView android:textSize="10.0sp" android:textColor="@color/skin_color_gray_40_light" android:ellipsize="end" android:id="@id/item_desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" />
+</LinearLayout>

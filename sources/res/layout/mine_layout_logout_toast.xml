@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/mine_shape_logout_toast" android:paddingLeft="34.0dp" android:paddingTop="21.0dp" android:paddingRight="34.0dp" android:paddingBottom="21.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.8"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/mine_icon_logout_toast" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/colorPrimary" android:gravity="center_horizontal" android:id="@id/tv_toast_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mine_toast_logout_success" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:id="@id/text_title_report_type" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="@id/select_image_report_type" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/select_image_report_type" />
+    <ImageView android:id="@id/select_image_report_type" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginTop="21.0dp" android:layout_marginBottom="21.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ViewStub android:id="@id/edit_stub" android:layout="@layout/css_video_report_reason_edit_text" android:layout_width="match_parent" android:layout_height="140.0dp" android:layout_marginBottom="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

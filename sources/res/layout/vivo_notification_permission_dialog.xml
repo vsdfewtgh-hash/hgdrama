@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/custom_container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="vertical" android:id="@id/button_pannel" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:gravity="center" android:layout_gravity="center" android:id="@id/notification_allow" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="允许" style="@style/VivoPermissionGrantButton" />
+        <View android:layout_width="match_parent" android:layout_height="@dimen/vivo_permission_dialog_divider_height" />
+        <Button android:layout_gravity="center" android:id="@id/notification_prohibit" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="禁止" style="@style/VivoPermissionGrantButton" />
+        <View android:layout_width="match_parent" android:layout_height="@dimen/vivo_permission_dialog_divider_height" />
+        <Button android:gravity="center" android:layout_gravity="center" android:id="@id/notification_detail_setting" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="更多设置" style="@style/VivoPermissionGrantButton" />
+        <Space android:layout_width="match_parent" android:layout_height="16.0dp" />
+    </LinearLayout>
+</LinearLayout>

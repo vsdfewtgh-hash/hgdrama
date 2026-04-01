@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/progress_layout" android:layout_width="match_parent" android:layout_height="58.0dp" android:paddingStart="20.0dp" android:paddingEnd="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:id="@id/previous_one" android:paddingTop="15.0dp" android:paddingBottom="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pre_chapter" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+    <TextView android:textSize="14.0sp" android:id="@id/next_one" android:paddingTop="15.0dp" android:paddingBottom="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/next_chapter" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    <com.dragon.read.story.impl.feeds.widget.seeker.StoryDoubleSeekBar android:id="@id/seek_bar" android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxHeight="24.0dp" android:progressDrawable="@drawable/fqreader_bg_seekbar" android:minHeight="24.0dp" android:thumb="@drawable/fqbase_process_white" android:thumbOffset="11.0dp" android:layout_centerVertical="true" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" android:layout_toStartOf="@id/next_one" android:layout_toEndOf="@id/previous_one" android:splitTrack="false" />
+</RelativeLayout>

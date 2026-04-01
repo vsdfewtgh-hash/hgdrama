@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="359.0dp" android:width="314.0dp" android:viewportWidth="314.0" android:viewportHeight="359.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="#dd4d3d" android:pathData="M0,108.889C0,104.16 2.778,99.872 7.094,97.938L151.609,33.191C154.722,31.797 158.28,31.793 161.396,33.18L306.88,97.947C311.21,99.874 314,104.17 314,108.909V307C314,313.627 308.627,319 302,319H12C5.373,319 0,313.627 0,307V108.889Z" android:fillType="evenOdd" />
+    <path android:fillColor="#fdf2e1" android:pathData="M12,12C12,5.373 17.373,0 24,0H290C296.627,0 302,5.373 302,12V176C302,182.627 296.627,188 290,188H24C17.373,188 12,182.627 12,176V12Z" />
+    <path android:fillColor="#00000000" android:pathData="M286,8C290.418,8 294,11.582 294,16V172C294,176.418 290.418,180 286,180H28C23.582,180 20,176.418 20,172V16C20,11.582 23.582,8 28,8H286Z" android:strokeColor="@drawable/$fqbase_lucky_red_packet_result_bg_long__0" android:strokeWidth="0.5" android:strokeAlpha="0.5" android:fillAlpha="0.5" />
+    <group>
+        <clip-path android:pathData="M0,135h314v224h-314z" />
+        <path android:fillColor="#f45e4d" android:pathData="M314,151C268.492,168.401 214.672,178.461 157,178.461C99.328,178.461 45.508,168.401 0,151V346.997C0,353.626 5.373,359 12,359H302C308.627,359 314,353.626 314,346.997V151Z" />
+        <group>
+            <clip-path android:pathData="M314,151C268.492,168.401 214.672,178.461 157,178.461C99.328,178.461 45.508,168.401 0,151V346.997C0,353.626 5.373,359 12,359H302C308.627,359 314,353.626 314,346.997V151Z" />
+            <path android:fillColor="#00000000" android:pathData="M12.5,127.5H301.5V334.512C296.099,334.765 291.765,339.099 291.512,344.5H22.488C22.235,339.099 17.901,334.765 12.5,334.512V127.5Z" android:strokeColor="#ffffff" android:strokeWidth="1.0" android:strokeAlpha="0.3" android:fillAlpha="0.3" />
+        </group>
+    </group>
+</vector>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.drawee.view.SimpleDraweeView android:layout_width="match_parent" android:layout_height="match_parent" app:actualImageScaleType="fitXY" app:placeholderImage="@drawable/fqbase_bg_loading_banner_ad_v" app:placeholderImageScaleType="centerCrop" app:roundedCornerRadius="6.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

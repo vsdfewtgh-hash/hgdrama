@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.community.common.ui.scale.CSSScaleFrameLayout android:id="@id/avatar_frame_layout" android:clipChildren="false" android:clipToPadding="false" android:layout_width="36.0dp" android:layout_height="36.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.community.common.ui.scale.CSSScaleSimpleDraweeView android:id="@id/img_avatar" android:layout_width="36.0dp" android:layout_height="36.0dp" app:placeholderImageScaleType="fitXY" app:roundAsCircle="true" app:roundingBorderPadding="0.5dp" app:roundingBorderWidth="0.5dp" />
+        <com.dragon.community.common.ui.scale.CSSScaleSimpleDraweeView android:layout_gravity="center" android:id="@id/img_avatar_decoration" android:visibility="gone" android:layout_width="48.0dp" android:layout_height="48.0dp" app:placeholderImageScaleType="fitXY" app:roundAsCircle="true" />
+    </com.dragon.community.common.ui.scale.CSSScaleFrameLayout>
+    <com.dragon.community.common.ui.scale.CSSScaleImageView android:layout_gravity="center" android:id="@id/icon_attach" android:visibility="gone" android:layout_width="12.0dp" android:layout_height="12.0dp" app:layout_constraintBottom_toBottomOf="@id/avatar_frame_layout" app:layout_constraintEnd_toEndOf="@id/avatar_frame_layout" />
+</merge>

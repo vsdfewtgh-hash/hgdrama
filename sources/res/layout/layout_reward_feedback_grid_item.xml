@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dp" android:textColor="@color/reward_feedback_title_color" android:ellipsize="end" android:gravity="center" android:id="@id/tv_feedback_item" android:background="@drawable/reward_feedback_report_text_selected" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="虚假欺诈" android:maxLines="1" />
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/video_cover_layout" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintDimensionRatio="H,98:139" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/layout_result_short_video" />
+    <FrameLayout android:orientation="vertical" android:id="@id/subscribe_layout" android:layout_width="match_parent" android:layout_height="48.0dp" app:layout_constraintBottom_toBottomOf="@id/video_cover_layout">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/pad_fit_text_size_12" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:layout_gravity="bottom" android:id="@id/tv_subscribe" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="@string/video_subscribe" android:maxLines="1" android:layout_marginStart="@dimen/pad_fit_item_divider_8" android:layout_marginEnd="@dimen/pad_fit_item_divider_8" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="@id/video_cover_layout" app:layout_constraintRight_toRightOf="@id/video_cover_layout" app:layout_constraintTop_toBottomOf="@id/video_cover_layout">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/pad_fit_text_size_14" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/video_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:maxLines="2" android:lineSpacingExtra="3.0dp" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/pad_fit_text_size_12" android:textColor="@color/skin_color_gray_40_light" android:ellipsize="end" android:id="@id/item_sub_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/pad_fit_item_divider_4" android:maxLines="1" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

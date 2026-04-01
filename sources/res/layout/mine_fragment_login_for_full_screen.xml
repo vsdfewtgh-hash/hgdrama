@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/login_fragment_root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.component.biz.impl.mine.login.FullScreenVideoView android:id="@id/login_background_video" android:background="@color/skin_color_total_white_and_black_light" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/login_full_screen_skeleton" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+    <LinearLayout android:orientation="vertical" android:id="@id/login_full_screen_content_container" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/iv_back" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="57.0dp" android:src="@drawable/icon_close24" android:layout_marginStart="16.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:skinTintColor="@color/skin_tint_color_FFFFFF" />
+            <TextView android:theme="@style/fqbase_BoldText" android:textSize="30.0sp" android:textColor="@color/skin_color_login3_text_light" android:id="@id/tv_welcome" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="69.0dp" android:text="@string/full_screen_video_login_page_title" android:lineSpacingExtra="10.0dp" android:layout_marginStart="63.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/iv_back" />
+            <ImageView android:id="@id/iv_login_app_icon" android:visibility="gone" android:layout_width="300.0dp" android:layout_height="200.0dp" android:layout_marginTop="135.0dp" android:src="@drawable/icon_login_app_icon" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <FrameLayout android:id="@id/fl_login_content_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </LinearLayout>
+</FrameLayout>

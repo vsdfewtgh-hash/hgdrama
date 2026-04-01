@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:background="@drawable/minigame_bdp_bg_slide_hint" android:layout_width="167.0dp" android:layout_height="80.0dp" style="@style/mgl_i_popup_toast_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:id="@id/bdp_loading_progress" android:visibility="visible" android:layout_width="26.0dp" android:layout_height="26.0dp" android:layout_marginBottom="3.0dp" android:indeterminateOnly="true" android:indeterminateDrawable="@drawable/minigame_bdp_loading_progress" style="?android:progressBarStyleSmall" />
+    <TextView android:ellipsize="end" android:id="@id/bdp_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bdp_trying_loading" android:includeFontPadding="false" style="@style/mgl_i_theme_popup_toast_text" />
+</LinearLayout>

@@ -1,0 +1,25 @@
+p {
+    font-size: 0.696em !important; /* 16/23 */
+    theme-color: "color1#1" !important;
+    margin-bottom: 16px !important;
+    margin-left: 16px !important;
+    margin-right: 16px !important;
+    line-height: 26px !important;
+}
+
+h1 {
+    font-weight: bold !important;
+    font-size: 0.783em !important;  /* 18/23 */
+    theme-color: "color1#1" !important;
+    margin-bottom: 12px !important;
+    margin-left: 16px !important;
+    margin-right: 16px !important;
+}
+
+*[data-type="series_card_id"] {
+    margin-bottom:8px !important;
+}
+
+a {
+    theme-color: "color4#1"
+}

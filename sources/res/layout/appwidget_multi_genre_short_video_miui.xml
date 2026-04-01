@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/background" android:background="@drawable/bg_app_widget_multi_genre_short_video_right_angle" android:paddingTop="14.0dp" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="14.0dp" android:paddingEnd="14.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/iv_app_icon_log" android:layout_width="wrap_content" android:layout_height="0.0dp" android:src="@drawable/appwidget_multi_genre_short_video_app_logo" android:adjustViewBounds="true" android:layout_weight="16.0" />
+        <TextView android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_weight="10.0" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="90.0">
+            <TextView android:textSize="14.0dp" android:textColor="@color/appwidget_default_text_color" android:id="@id/tv_no_information" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_widget_no_information" android:layout_centerInParent="true" android:fontFamily="mipro-medium" />
+            <LinearLayout android:id="@id/ly_short_video_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true">
+                <RelativeLayout android:id="@id/ry_short_video_1" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                    <ImageView android:id="@id/iv_short_video_1" android:layout_width="wrap_content" android:layout_height="match_parent" android:adjustViewBounds="true" android:layout_centerHorizontal="true" />
+                    <TextView android:textSize="10.0dp" android:textColor="@color/transparent" android:ellipsize="end" android:id="@id/tv_short_video_1" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:lines="1" android:fontFamily="mipro-bold" />
+                </RelativeLayout>
+                <RelativeLayout android:id="@id/ry_short_video_2" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginStart="8.0dp">
+                    <ImageView android:id="@id/iv_short_video_2" android:layout_width="wrap_content" android:layout_height="match_parent" android:adjustViewBounds="true" android:layout_centerHorizontal="true" />
+                    <TextView android:textSize="10.0dp" android:textColor="@color/color_transparent" android:ellipsize="end" android:id="@id/tv_short_video_2" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:lines="1" android:fontFamily="mipro-bold" />
+                </RelativeLayout>
+                <RelativeLayout android:id="@id/ry_short_video_3" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginStart="8.0dp">
+                    <ImageView android:id="@id/iv_short_video_3" android:layout_width="wrap_content" android:layout_height="match_parent" android:adjustViewBounds="true" android:layout_centerHorizontal="true" />
+                    <TextView android:textSize="10.0dp" android:textColor="@color/transparent" android:ellipsize="end" android:id="@id/tv_short_video_3" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:lines="1" android:fontFamily="mipro-bold" />
+                </RelativeLayout>
+                <RelativeLayout android:id="@id/ry_short_video_4" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginStart="8.0dp">
+                    <ImageView android:id="@id/iv_short_video_4" android:layout_width="wrap_content" android:layout_height="match_parent" android:adjustViewBounds="true" android:layout_centerHorizontal="true" />
+                    <TextView android:textSize="10.0dp" android:textColor="@color/transparent" android:ellipsize="end" android:id="@id/tv_short_video_4" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:lines="1" android:fontFamily="mipro-bold" />
+                </RelativeLayout>
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</RelativeLayout>

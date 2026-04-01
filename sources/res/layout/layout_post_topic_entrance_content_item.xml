@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/topic_entrance_container" android:background="@drawable/fqbase_bg_rectangle_radius_4" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:skinTintBgColor="@color/skin_color_gold_brand_10_dark" app:skinTintBgLightColor="@color/skin_color_gold_brand_10_light">
+        <TextView android:textSize="12.0dp" android:textColor="@color/skin_color_gold_brand_light" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/topic_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="6.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/icon_arrow" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:id="@id/icon_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/global_next10" android:layout_marginEnd="4.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:skinTintColor="@color/skin_color_gold_brand_dark" app:skinTintLightColor="@color/skin_color_gold_brand_light" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/fl_empty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="120.0dp">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="16.0sp" android:textColor="#66000000" android:layout_gravity="center" android:id="@id/tv_empty" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_16" android:textColor="@color/color_FF000000" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bookshelf" android:layout_marginStart="20.0dp" style="@style/BoldText" />
+    <FrameLayout android:orientation="horizontal" android:id="@id/ll_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+        <com.dragon.read.widget.NestRecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.5dp" android:layout_marginStart="2.0dp" android:layout_marginEnd="2.0dp" />
+        <ImageView android:layout_gravity="start" android:id="@id/iv_left_mirror" android:layout_width="20.0dp" android:layout_height="126.0dp" android:src="@drawable/fqbase_shadow_new_topic" android:rotation="180.0" />
+        <ImageView android:layout_gravity="end" android:id="@id/iv_right_mirror" android:layout_width="20.0dp" android:layout_height="126.0dp" android:src="@drawable/fqbase_shadow_new_topic" />
+    </FrameLayout>
+    <View android:id="@id/divider_old" android:background="@color/color_000000_10" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="20.0dp" />
+    <View android:id="@id/divider_new" android:background="@color/color_00000003" android:visibility="gone" android:layout_width="match_parent" android:layout_height="8.0dp" android:layout_marginTop="20.0dp" />
+</LinearLayout>

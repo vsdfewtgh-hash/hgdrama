@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/sdv_book_cover" android:layout_width="36.0dp" android:layout_height="36.0dp" android:layout_marginBottom="2.0dp" android:layout_marginEnd="2.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:roundAsCircle="true" />
+    <com.dragon.read.base.skin.SkinMaskView android:id="@id/smv_book_cover_mask" android:layout_width="36.0dp" android:layout_height="36.0dp" app:layout_constraintBottom_toBottomOf="@id/sdv_book_cover" app:layout_constraintEnd_toEndOf="@id/sdv_book_cover" app:layout_constraintStart_toStartOf="@id/sdv_book_cover" app:layout_constraintTop_toTopOf="@id/sdv_book_cover" app:radius="18.0dp" app:skin_mask_color="@color/color_000000_20" />
+    <ImageView android:id="@id/iv_book_rank" android:layout_width="20.0dp" android:layout_height="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+    <ImageView android:id="@id/iv_book_rank_mask" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/icon_book_sell_rank_dark_mask" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

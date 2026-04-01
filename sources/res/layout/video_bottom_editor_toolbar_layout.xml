@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/bookcard_btn_panel" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="44.0dp" android:layout_height="@dimen/video_bottom_editor_height" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" android:layout_marginStart="6.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:id="@id/add_bookcard_btn" android:layout_width="24.0dp" android:layout_height="wrap_content" android:src="@drawable/icon_add_book_card" app:skinTintColor="@color/color_FFFFFF_80" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/video_btn_panel" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="44.0dp" android:layout_height="@dimen/video_bottom_editor_height" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" app:layout_constraintLeft_toRightOf="@id/bookcard_btn_panel" app:layout_constraintTop_toTopOf="parent" app:layout_goneMarginStart="6.0dp">
+        <ImageView android:id="@id/video_btn" android:layout_width="24.0dp" android:layout_height="wrap_content" android:src="@drawable/icon_add_video" app:skinTintColor="@color/color_FFFFFF_80" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/emoji_btn_panel" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="44.0dp" android:layout_height="@dimen/video_bottom_editor_height" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" app:layout_constraintBottom_toTopOf="@id/emoji_panel" app:layout_constraintLeft_toRightOf="@id/video_btn_panel" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:id="@id/emoji_btn" android:layout_width="24.0dp" android:layout_height="wrap_content" android:src="@drawable/icon_add_emoji" app:skinTintColor="@color/color_FFFFFF_80" />
+    </FrameLayout>
+    <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:gravity="center_vertical" android:id="@id/text_count" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/video_bottom_editor_height" android:layout_marginEnd="2.0dp" app:layout_constraintEnd_toStartOf="@id/arrow_down_btn_panel" />
+    <FrameLayout android:id="@id/arrow_down_btn_panel" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="44.0dp" android:layout_height="@dimen/video_bottom_editor_height" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:id="@id/arrow_down_btn" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/fqbase_icon_video_publish_down_arrow" />
+    </FrameLayout>
+    <com.dragon.read.social.emoji.EmojiPanel android:id="@id/emoji_panel" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/emoji_btn_panel" />
+</androidx.constraintlayout.widget.ConstraintLayout>

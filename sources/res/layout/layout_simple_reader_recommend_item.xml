@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionFrameLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.dragon.read.widget.bookcover.CommonBookCover android:id="@id/layout_book_cover" android:layout_width="64.0dp" android:layout_height="90.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" app:roundedCornerRadius="2.0dp" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="12.0dp">
+            <RelativeLayout android:id="@id/simple_recommend_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+                <TextView android:textSize="16.0sp" android:textColor="@color/black" android:ellipsize="end" android:id="@id/tv_book_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_centerVertical="true" android:layout_marginEnd="70.0dp" android:layout_alignParentStart="true" />
+                <TextView android:textSize="16.0sp" android:textColor="@color/color_FA6725" android:id="@id/tv_score" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <TextView android:textSize="12.0sp" android:textColor="@color/black_a_40" android:ellipsize="end" android:id="@id/tv_abstract" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:maxLines="2" android:layout_below="@id/simple_recommend_title" android:layout_centerVertical="true" />
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_below="@id/tv_abstract">
+                <LinearLayout android:id="@id/hot_tag_layout" android:background="@color/color_fef0e8" android:paddingLeft="4.0dp" android:paddingTop="2.0dp" android:paddingRight="4.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dp">
+                    <ImageView android:layout_gravity="center_vertical" android:layout_width="6.0dp" android:layout_height="8.0dp" android:layout_marginRight="2.0dp" android:src="@drawable/hot_fire" />
+                    <TextView android:textSize="10.0sp" android:textColor="@color/color_FA6725" android:layout_gravity="center_vertical" android:id="@id/tv_hot_tag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+                </LinearLayout>
+                <TextView android:textSize="10.0sp" android:textColor="@color/color_9F8952" android:id="@id/tv_tag_1" android:background="@color/color_F7F4EF" android:paddingLeft="4.0dp" android:paddingTop="2.0dp" android:paddingRight="4.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dp" android:maxLines="1" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/color_9E7352" android:id="@id/tv_tag_2" android:background="@color/color_F8F4F1" android:paddingLeft="4.0dp" android:paddingTop="2.0dp" android:paddingRight="4.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dp" android:maxLines="1" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/color_949494" android:id="@id/tv_info" android:background="@color/color_F7F7F7" android:paddingLeft="4.0dp" android:paddingTop="2.0dp" android:paddingRight="4.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+            </LinearLayout>
+        </RelativeLayout>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</com.bytedance.article.common.impression.ImpressionFrameLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.blurview.BlurView android:id="@id/back_blur_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.read.social.ui.ShadowViewGroup android:layout_width="wrap_content" android:layout_height="wrap_content" app:shadowWidth="8.0dp">
+            <ImageView android:background="@drawable/skin_bg_title_bar_button_light" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/icon_global_back24" android:scaleType="center" app:skinTintColor="@color/skin_color_black_dark" />
+        </com.dragon.read.social.ui.ShadowViewGroup>
+    </com.dragon.read.widget.blurview.BlurView>
+    <com.dragon.read.widget.blurview.BlurView android:id="@id/write_story_blur_view" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/more_blur_view" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.read.social.ui.ShadowViewGroup android:layout_width="wrap_content" android:layout_height="wrap_content" app:shadowWidth="8.0dp">
+            <ImageView android:background="@drawable/skin_bg_title_bar_button_light" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/reader_menu_comment24" android:scaleType="center" app:skinTintColor="@color/skin_color_black_dark" />
+        </com.dragon.read.social.ui.ShadowViewGroup>
+    </com.dragon.read.widget.blurview.BlurView>
+    <com.dragon.read.widget.blurview.BlurView android:id="@id/more_blur_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="6.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.read.social.ui.ShadowViewGroup android:layout_width="wrap_content" android:layout_height="wrap_content" app:shadowWidth="8.0dp">
+            <ImageView android:background="@drawable/skin_bg_title_bar_button_light" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/global_more24" android:scaleType="center" app:skinTintColor="@color/skin_color_black_dark" />
+        </com.dragon.read.social.ui.ShadowViewGroup>
+    </com.dragon.read.widget.blurview.BlurView>
+</androidx.constraintlayout.widget.ConstraintLayout>

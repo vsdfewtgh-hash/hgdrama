@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_more_catalog_btn_layout" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="-64.0dp">
+        <View android:background="@drawable/shape_audio_detail_page_catalog_shadow" android:layout_width="match_parent" android:layout_height="64.0dp" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center_horizontal" android:id="@id/ll_more_btn_bg" android:background="@drawable/shape_audio_detail_more_catalog_btn_bg" android:layout_width="108.0dp" android:layout_height="30.0dp" android:layout_marginTop="9.0dp" android:nestedScrollingEnabled="true">
+            <TextView android:theme="@style/fqbase_BoldText" android:textSize="12.0sp" android:textColor="@color/color_000000_40" android:id="@id/ll_more_catalog_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/audio_detail_more_catalog_btn" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/iv_more_catalog_btn_icon" app:layout_constraintHorizontal_chainStyle="packed" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <ImageView android:id="@id/iv_more_catalog_btn_icon" android:layout_width="11.0dp" android:layout_height="11.0dp" android:src="@drawable/icon_audio_detail_catalog_more_btn" android:layout_marginStart="2.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/ll_more_catalog_btn" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/cl_rec_book_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="25.0dp">
+        <TextView android:theme="@style/fqbase_BoldText" android:textSize="17.0sp" android:textColor="@color/color_000000" android:id="@id/tv_guess_you_like" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/guess_you_like" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_recommend" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" app:layout_constraintTop_toBottomOf="@id/tv_guess_you_like" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <TextView android:textSize="12.0sp" android:textColor="@color/color_000000_30" android:id="@id/tv_copyright_info" android:paddingBottom="118.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="25.0dp" android:lineSpacingExtra="8.0dp" app:layout_constraintTop_toBottomOf="@id/rv_recommend" />
+</LinearLayout>

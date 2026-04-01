@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingBottom="29.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_simple_avatar" android:layout_width="@dimen/fqbase_dp_68" android:layout_height="@dimen/fqbase_dp_68" android:layout_marginTop="8.0dp" android:src="@null" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:placeholderImage="@null" app:placeholderImageScaleType="fitXY" app:roundAsCircle="true" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:id="@id/tv_simple_user_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/fqbase_dp_12" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/iv_simple_avatar" />
+</androidx.constraintlayout.widget.ConstraintLayout>

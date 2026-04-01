@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/vp_pic" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <ImageView android:id="@id/bottom_mask" android:background="@drawable/shape_bg_shadow_pic_pager" android:layout_width="match_parent" android:layout_height="59.0dp" android:layout_alignBottom="@id/vp_pic" />
+    <com.dragon.community.common.pictext.indicator.NumberIndicator android:textSize="12.0sp" android:id="@id/number_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:layout_above="@id/max_dot_indicator" android:layout_alignEnd="@id/max_dot_indicator" />
+    <com.dragon.community.common.pictext.indicator.SectionIndicator android:id="@id/max_dot_indicator" android:layout_width="match_parent" android:layout_height="10.0dp" android:layout_marginBottom="8.0dp" android:layout_alignBottom="@id/vp_pic" android:layout_centerHorizontal="true" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+</merge>

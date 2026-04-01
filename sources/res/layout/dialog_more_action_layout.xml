@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_more_panel" android:background="@drawable/fqbase_bg_share_panel_dialog" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:skinTintBgColor="@color/skin_color_bg_fa_dark">
+        <com.dragon.read.widget.dialog.MoreActionRecyclerView android:id="@id/rv_show_icon" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:layout_marginBottom="24.0dp" />
+        <View android:id="@id/line" android:background="@color/skin_color_gray_08_light" android:layout_width="match_parent" android:layout_height="0.5dp" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/tv_cancel" android:layout_width="match_parent" android:layout_height="54.0dp" android:text="@string/dialog_negative" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

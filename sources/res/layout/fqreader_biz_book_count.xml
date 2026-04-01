@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/read_status_left" android:layout_width="wrap_content" android:layout_height="25.0dp" android:layout_marginRight="8.0dp" />
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="bottom" android:id="@id/book_count_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fqreader_achievement_book_count_left" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="36.0sp" android:textColor="@color/color_F1C584" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/book_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="-3.0dp" android:layout_marginTop="-2.0dp" android:minWidth="20.0dp" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/book_count_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="-18.0dp" android:src="@drawable/fqreader_achievement_book_count_right" />
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/read_status_right" android:layout_width="wrap_content" android:layout_height="25.0dp" android:layout_marginLeft="8.0dp" android:src="@drawable/fqreader_achievement_share_img2" />
+</merge>

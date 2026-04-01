@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/community_fragment_abs_list_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.social.ui.SocialRecyclerView android:id="@id/recycler_view" android:paddingBottom="60.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="10.0dp" app:is_has_animation="true" />
+    <com.dragon.read.widget.CommonErrorView android:id="@id/layout_empty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.read.widget.DragonLoadingFrameLayout android:id="@id/loading_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

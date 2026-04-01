@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/selector_group" android:layout_width="match_parent" android:layout_height="wrap_content" app:skinTintBgColor="@color/skin_color_bg_dialog_ff_dark"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="center_vertical" android:id="@id/iv_icon" android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/icon_booklist_add_dialog" android:layout_marginStart="16.0dp" app:skinTintColor="@color/skin_tint_color_CCFFFFFF" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/tv_book_list_name" android:paddingTop="14.0dp" android:paddingBottom="14.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="12.0dp" />
+    <FrameLayout android:layout_gravity="center_vertical" android:id="@id/right_area" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="16.0dp">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:layout_gravity="center_vertical" android:id="@id/tv_book_list_tips" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:layout_gravity="end|center" android:id="@id/check_box" android:visibility="gone" android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@null" />
+    </FrameLayout>
+</LinearLayout>

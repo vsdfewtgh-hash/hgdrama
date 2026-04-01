@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.widget.ScaleBookCover android:id="@id/book_cover" android:layout_width="44.0dp" android:layout_height="66.0dp" app:audio_width="30.0dp" app:needSpecialScale="true" app:shadow_width="4.0dp" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/tv_book_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:layout_marginStart="8.0dp" android:layout_toEndOf="@id/book_cover" />
+        <com.dragon.read.widget.tag.TagLayout android:gravity="center_vertical" android:id="@id/book_tags" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_below="@id/tv_book_name" android:layout_marginStart="@dimen/fqbase_dp_8" android:layout_toEndOf="@id/book_cover" />
+    </RelativeLayout>
+</com.bytedance.article.common.impression.ImpressionFrameLayout>

@@ -1,0 +1,12 @@
+{
+  "funtouchPlugVersion": "1.0",
+  "package": "com.dragon.read",
+  "elements": [
+    {
+      "fun": {
+        "name": "multi-landscape",
+        "enable": "false"
+      }
+    }
+  ]
+}

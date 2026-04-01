@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/content_view" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/dialog_content" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_arrow" android:layout_width="11.0dp" android:layout_height="6.0dp" android:src="@drawable/fqbase_pull_black_dialog_arrow" android:translationY="1.0dp" android:layout_marginStart="72.0dp" app:skinTintColor="@color/skin_color_bg_dialog_ff_dark" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/container" android:background="@drawable/fqbase_bg_pull_black_dialog" android:paddingLeft="@dimen/fqbase_dp_16" android:paddingRight="@dimen/fqbase_dp_16" android:paddingBottom="20.0dp" android:layout_width="296.0dp" android:layout_height="wrap_content" app:skinTintBgColor="@color/skin_color_bg_dialog_ff_dark">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <LinearLayout android:gravity="center_vertical" android:id="@id/jump_entrance" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/recycler_view">
+                <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_70_light" android:id="@id/entrance_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/icon_arrow_black_16" app:skinTintColor="@color/skin_color_gray_70_dark" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/ec_center_entrance_container" android:background="@drawable/business_shop_button_bright" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/ec_center_entrance_anim" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginLeft="16.0dp" android:layout_marginTop="6.0dp" android:layout_marginRight="6.0dp" />
+        <ImageView android:id="@id/ec_center_entrance_default_img" android:background="@drawable/ec_center_icon_default" android:visibility="visible" android:layout_width="28.0dp" android:layout_height="28.0dp" android:layout_marginLeft="12.0dp" android:layout_marginTop="6.0dp" android:layout_marginRight="2.0dp" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/color_FFFFFF" android:id="@id/ec_center_entrance_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:layout_marginRight="24.0dp" android:text="@string/ec_center_earn_coin" />
+    </LinearLayout>
+</FrameLayout>

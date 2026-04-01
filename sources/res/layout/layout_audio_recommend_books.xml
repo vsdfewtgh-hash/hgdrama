@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/fqbase_bg_rectangle_radius_16" android:layout_width="match_parent" android:layout_height="match_parent" android:minHeight="454.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:orientation="horizontal" android:id="@id/audio_recommend_header" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <FrameLayout android:id="@id/audio_recommend_book_close" android:layout_width="64.0dp" android:layout_height="64.0dp">
+            <ImageView android:layout_gravity="center" android:background="@drawable/audio_recommend_close" android:layout_width="14.0dp" android:layout_height="14.0dp" />
+        </FrameLayout>
+        <TextView android:textSize="@dimen/fqbase_sp_16" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:id="@id/audio_recommend_dialog_title" android:layout_width="match_parent" android:layout_height="64.0dp" android:text="@string/audio_recommend_book_title" />
+    </FrameLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/audio_recycler_view" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/audio_recommend_header" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+    <View android:id="@id/dark_mask" android:background="@drawable/fqbase_bg_bottom_dialog_dark_mask" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</RelativeLayout>

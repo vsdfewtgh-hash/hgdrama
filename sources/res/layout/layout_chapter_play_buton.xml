@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="32.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/ll_btn_play" android:layout_width="wrap_content" android:layout_height="30.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+        <ImageView android:id="@id/iv_play" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/ic_play_icon_from_title" android:layout_marginEnd="2.0dp" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/reader_global_text_40_black" android:id="@id/tv_play" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/listen_from_this_chapter" />
+    </LinearLayout>
+</FrameLayout>

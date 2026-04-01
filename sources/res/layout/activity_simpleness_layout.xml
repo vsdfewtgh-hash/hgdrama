@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.reader.simplenesseader.widget.SimpleReaderLayout android:id="@id/simple_reader_pager" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <View android:layout_gravity="end" android:id="@id/simple_reader_scroll_bar" android:background="@drawable/bg_simple_reader_scroll_bar" android:visibility="invisible" android:layout_width="4.0dp" android:layout_height="44.0dp" android:layout_marginTop="44.0dp" android:layout_marginEnd="3.0dp" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/lock_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="44.0dp" android:minHeight="160.0dp">
+        <View android:id="@id/gradient_view" android:layout_width="match_parent" android:layout_height="124.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <LinearLayout android:gravity="center|bottom" android:orientation="horizontal" android:background="@color/skin_color_bg_ff_light" android:layout_width="match_parent" android:layout_height="98.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent">
+            <LinearLayout android:id="@id/lock_group_first" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="51.0dp">
+                <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_short_story_D7A461_light" android:id="@id/lock_tv_first" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <ImageView android:layout_gravity="center_vertical" android:background="@drawable/icon_simple_reader_skip" android:layout_width="4.0dp" android:layout_height="7.0dp" android:layout_marginStart="4.0dp" app:skinTintBgColor="@color/skin_tint_color_CCD7A461" app:skinTintBgMode="@integer/skin_tint_change" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/lock_group_second" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="51.0dp" android:layout_marginStart="28.0dp">
+                <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_short_story_D7A461_light" android:id="@id/lock_tv_second" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <View android:layout_gravity="center_vertical" android:background="@drawable/icon_simple_reader_skip" android:layout_width="4.0dp" android:layout_height="7.0dp" android:layout_marginStart="4.0dp" app:skinTintBgColor="@color/skin_tint_color_CCD7A461" app:skinTintBgMode="@integer/skin_tint_change" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/hint_layout" android:background="@color/skin_color_bg_ff_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="44.0dp">
+        <LinearLayout android:gravity="center" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/hint_layout_content" android:background="@drawable/skin_linear_gradient_black_up_down_light" android:layout_width="match_parent" android:layout_height="44.0dp">
+            <View android:id="@id/arrow_view" android:background="@drawable/fqbase_grey_up_arrow" android:layout_width="16.0dp" android:layout_height="16.0dp" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/color_999999" android:id="@id/hint_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bottom_hint" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.dragon.read.widget.DragonLoadingFrameLayout android:layout_gravity="center" android:id="@id/simple_reader_loading" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="vertical" android:id="@id/simple_error_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.dragon.read.widget.CommonErrorView android:id="@id/reader_status" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </LinearLayout>
+</FrameLayout>

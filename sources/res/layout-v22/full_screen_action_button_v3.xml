@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/full_screen_icon_background_v3" android:paddingLeft="16.0dp" android:paddingTop="8.0dp" android:paddingRight="16.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp" android:paddingVertical="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleImageView android:layout_gravity="center_vertical" android:id="@id/left_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/full_screen_icon" android:scaleType="fitXY" />
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/desc_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:text="@string/series_full_watch" />
+</LinearLayout>

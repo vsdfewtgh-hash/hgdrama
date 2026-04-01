@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_arrow" android:layout_width="11.0dp" android:layout_height="5.0dp" android:src="@drawable/fqreader_icon_catalog_highlight_arrow" android:layout_marginStart="16.0dp" />
+    <com.dragon.read.reader.ui.ReaderScaleTextView android:textSize="12.0sp" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_highlight" android:background="@drawable/fqbase_bg_rectangle_radius_6" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:includeFontPadding="false" android:lineSpacingExtra="4.0dp" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" />
+</LinearLayout>

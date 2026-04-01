@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/layout_coordinator" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.google.android.material.appbar.AppBarLayout android:id="@id/layout_app_bar" android:fadingEdge="none" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp" app:layout_behavior=".widget.behavior.CommonAppBarLayoutBehavior">
+            <com.google.android.material.appbar.CollapsingToolbarLayout android:orientation="vertical" android:id="@id/layout_collapsing_toolbar" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_scrollFlags="scroll|exitUntilCollapsed">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <include android:id="@id/layout_audio_detail_content" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" layout="@layout/layout_audio_detail_content" />
+                    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:id="@id/tab_layout_parent" android:background="@drawable/fqbase_bg_detail_top_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="-16.0dp" app:skinTintBgColor="@color/skin_color_bg_f6_dark">
+                        <com.dragon.read.widget.tab.SlidingTabLayout android:id="@id/layout_audio_detail_sliding_tab" android:paddingTop="18.0dp" android:layout_width="wrap_content" android:layout_height="58.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" app:tab_margin_start="24.0dp" app:tl_indicator_color="@color/skin_color_black_light" app:tl_indicator_height="2.0dp" app:tl_indicator_isTranslation="true" app:tl_indicator_width="16.0dp" app:tl_tab_divider="24.0dp" app:tl_tab_height="32.0dp" app:tl_textBold="true" app:tl_textSelectColor="@color/skin_color_black_light" app:tl_textUnselectColor="@color/skin_color_gray_40_light" app:tl_textsize="17.0sp" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/color_66000000" android:id="@id/tv_chapter_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="28.0dp" android:layout_marginStart="2.0dp" app:layout_constraintLeft_toRightOf="@id/layout_audio_detail_sliding_tab" app:layout_constraintTop_toTopOf="parent" />
+                        <View android:background="@color/skin_color_gray_10_light" android:layout_width="0.0dp" android:layout_height="0.5dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </LinearLayout>
+                <com.dragon.read.widget.BookDetailTitleBarB android:id="@id/ctb_book_detail_title" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" app:btb_rightText="@string/add_bookshelf" app:btb_titleText="标题" app:layout_collapseMode="pin" app:layout_constraintTop_toTopOf="parent" />
+            </com.google.android.material.appbar.CollapsingToolbarLayout>
+        </com.google.android.material.appbar.AppBarLayout>
+        <com.dragon.read.widget.ScrollViewPager android:id="@id/view_pager" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <FrameLayout android:id="@id/layout_status" android:background="@color/white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:skinTintBgColor="@color/skin_color_bg_ff_dark">
+        <com.dragon.read.widget.DragonLoadingFrameLayout android:layout_gravity="center" android:id="@id/layout_loading" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.dragon.read.widget.CommonErrorView android:id="@id/layout_error" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:id="@id/back" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginLeft="20.0dp" android:layout_marginTop="11.0dp" android:src="@null" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

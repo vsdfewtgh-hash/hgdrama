@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/tone_tab_layout_frame" android:tag="layout/dialog_tone_tab_layout_0" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.RecyclerView android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/tone_tab_layout_ai" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <androidx.recyclerview.widget.RecyclerView android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/tone_tab_layout_voice" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

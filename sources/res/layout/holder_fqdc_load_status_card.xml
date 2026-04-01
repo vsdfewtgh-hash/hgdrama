@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center" android:orientation="vertical" android:tag="layout/holder_fqdc_load_status_card_0" android:layout_width="match_parent" android:layout_height="match_parent" android:minHeight="400.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="400.0dp">
+        <com.dragon.read.widget.DragonLoadingFrameLayout android:id="@id/loading_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.dragon.read.widget.CommonErrorView android:id="@id/error_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="32.0dp" />
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,222 @@
+[
+  {
+    "enableSoLink": true,
+    "pluginType": 2,
+    "_comment": "抖音IM插件",
+    "pluginName": "lib_plugin_plugin-awemeim",
+    "minVersionCode": 7111700,
+    "internalAsSo": true,
+    "packageName": "com.dragon.read.plugin.awemeim",
+    "extraPackages": [
+      "com.bytedance.im.sugar.input",
+      "com.ss.android.ugc.aweme.im",
+      "com.aweme.im.saas.impl"
+    ],
+    "soLinkConfig": [
+      {
+        "soLinkPackageName": "com.phoenix.read",
+        "soLinkSupportSoNames": [
+          "ByteVC1_dec",
+          "bytehook",
+          "c++_shared",
+          "npth_dl",
+          "npth_unw",
+          "profiler",
+          "shadowhook",
+          "sscronet",
+          "ttcrypto",
+          "yuv"
+        ]
+      }
+    ],
+    "maxVersionCode": 7111799
+  },
+  {
+    "pluginType": 2,
+    "_comment": "抖音视频SDK插件",
+    "pluginName": "lib_plugin_plugin-awemevideo.so",
+    "minVersionCode": 7071700,
+    "internalAsSo": true,
+    "packageName": "com.dragon.read.plugin.awemevideo",
+    "maxVersionCode": 7071799
+  },
+  {
+    "pluginType": 2,
+    "_comment": "vmsdk插件",
+    "pluginName": "lib_plugin_plugin-vmsdk.so",
+    "minVersionCode": 7091000,
+    "internalAsSo": true,
+    "packageName": "com.dragon.read.plugin.vmsdk",
+    "maxVersionCode": 7091099
+  },
+  {
+    "pluginType": 2,
+    "_comment": "一键登录能力外置耦合插件(跨版本)",
+    "pluginName": "lib_plugin_plugin-onekey.so",
+    "minVersionCode": 7091000,
+    "internalAsSo": true,
+    "packageName": "com.dragon.read.plugin.onekey",
+    "maxVersionCode": 7091099
+  },
+  {
+    "pluginType": 2,
+    "_comment": "播放器so外置耦合插件(跨版本)",
+    "pluginName": "lib_plugin_plugin-player.so",
+    "minVersionCode": 7071000,
+    "internalAsSo": true,
+    "packageName": "com.dragon.read.plugin.player",
+    "maxVersionCode": 7071099
+  },
+  {
+    "enableSoLink": true,
+    "pluginType": 2,
+    "_comment": "小程序插件",
+    "pluginName": "lib_plugin_plugin-appbrand.so",
+    "minVersionCode": 7131700,
+    "standalone": false,
+    "internalAsSo": true,
+    "packageName": "com.dragon.read.plugin.appbrand",
+    "soLinkConfig": [
+      {
+        "soLinkPackageName": "com.phoenix.read",
+        "soLinkSupportSoNames": [
+          "c++_shared",
+          "ttboringssl",
+          "ttcrypto",
+          "v8_libfull.cr",
+          "lynxbase",
+          "lynx",
+          "napi",
+          "bytenn",
+          "byteaudio",
+          "bytertc",
+          "effect",
+          "quick",
+          "sscronet",
+          "bdsword",
+          "iesapplogger",
+          "keva",
+          "bytehook",
+          "krypton",
+          "kryptonaurum",
+          "kryptonaudioeffect",
+          "audioeffect",
+          "kryptoneffect",
+          "kryptonogg",
+          "kryptonlive",
+          "bdmpg123",
+          "ttffmpeg"
+        ]
+      }
+    ],
+    "maxVersionCode": 7131799
+  },
+  {
+    "enableSoLink": true,
+    "pluginType": 2,
+    "_comment": "小游戏插件",
+    "pluginName": "lib_plugin_plugin-minigame.so",
+    "minVersionCode": 7091000,
+    "standalone": false,
+    "internalAsSo": true,
+    "packageName": "com.dragon.read.plugin.minigame",
+    "extraPackages": [
+      "com.byted.mgl",
+      "com.minigame.miniapp",
+      "com.minigame.miniapphost",
+      "com.unity3d.player"
+    ],
+    "soLinkConfig": [
+      {
+        "soLinkPackageName": "com.phoenix.read",
+        "soLinkSupportSoNames": [
+          "c++_shared",
+          "ttboringssl",
+          "ttcrypto",
+          "v8_libfull.cr",
+          "lynxbase",
+          "lynx",
+          "napi",
+          "krypton",
+          "kryptonaurum",
+          "kryptonaudioeffect",
+          "bytenn",
+          "audioeffect",
+          "iesapplogger",
+          "kryptonogg",
+          "kryptonlive",
+          "bdmpg123",
+          "audioeffect",
+          "sscronet",
+          "ttffmpeg",
+          "keva",
+          "bytehook"
+        ]
+      }
+    ],
+    "maxVersionCode": 7091099
+  },
+  {
+    "pluginType": 2,
+    "_comment": "扫一扫-外置耦合插件(跨版本)",
+    "pluginName": "lib_plugin_plugin-qrscan.so",
+    "minVersionCode": 7091000,
+    "standalone": false,
+    "internalAsSo": true,
+    "packageName": "com.dragon.read.plugin.qrscan",
+    "maxVersionCode": 7091099
+  },
+  {
+    "pluginType": 2,
+    "_comment": "端智能插件",
+    "pluginName": "lib_plugin_plugin-clientai.so",
+    "minVersionCode": 7091000,
+    "standalone": false,
+    "internalAsSo": true,
+    "packageName": "com.dragon.read.plugin.clientai",
+    "maxVersionCode": 7091099
+  },
+  {
+    "pluginType": 2,
+    "_comment": "openLiveSDK-SaaS（抖音直播sdk-saas）",
+    "pluginName": "lib_plugin_plugin-live.so",
+    "minVersionCode": 7131000,
+    "standalone": false,
+    "internalAsSo": true,
+    "packageName": "com.dragon.read.plugin.live",
+    "extraPackages": [
+      "com.dragon.read.plugin.live",
+      "com.bytedance.android.annie",
+      "com.bytedance.android.live.liveinteract"
+    ],
+    "maxVersionCode": 7131099
+  },
+  {
+    "enableSoLink": true,
+    "pluginType": 2,
+    "_comment": "离线tts生成插件",
+    "pluginName": "lib_plugin_plugin-offlinetts.so",
+    "minVersionCode": 7091000,
+    "standalone": false,
+    "internalAsSo": true,
+    "packageName": "com.dragon.read.plugin.offlinetts",
+    "soLinkConfig": [
+      {
+        "soLinkPackageName": "com.phoenix.read",
+        "soLinkSupportSoNames": [
+          "sscronet"
+        ]
+      }
+    ],
+    "maxVersionCode": 7091099
+  },
+  {
+    "pluginType": 2,
+    "_comment": "音效SDK插件",
+    "pluginName": "lib_plugin_plugin-audioeffect.so",
+    "minVersionCode": 7091000,
+    "internalAsSo": true,
+    "packageName": "com.dragon.read.plugin.audioeffect",
+    "maxVersionCode": 7091099
+  }
+]

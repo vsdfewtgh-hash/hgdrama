@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <bitmap android:src="@drawable/skin_splash_background_dark" />
+    </item>
+    <item android:left="@dimen/splash_slogan_left" android:top="@dimen/splash_slogan_top">
+        <bitmap android:gravity="left|top" android:src="@drawable/icon_splash_slogan2_dark" />
+    </item>
+    <item android:left="@dimen/splash_logo_left" android:bottom="@dimen/splash_logo_bottom">
+        <bitmap android:gravity="left|bottom" android:src="@drawable/icon_splash_bottom_area_dark" />
+    </item>
+</layer-list>

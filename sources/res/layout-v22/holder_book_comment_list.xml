@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/header_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_18" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/cell_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/book_comment" android:singleLine="true" android:includeFontPadding="false" android:lineSpacingExtra="6.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/fqbase_BoldText" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/more_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="@id/cell_name" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="@id/cell_name">
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/more" android:includeFontPadding="false" android:layout_marginEnd="4.0dp" />
+            <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="center_vertical" android:layout_width="4.0dp" android:layout_height="7.0dp" android:src="@mipmap/fqbase_icon_arrow_black" app:skinTintColor="@color/skin_tint_color_CCFFFFFF" app:skinTintMode="@integer/skin_tint_change" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.dragon.read.widget.swipecard.FrameLayoutFix android:id="@id/book_comment_list_holder_root" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="0.0dp" android:layout_marginRight="0.0dp" android:layout_marginHorizontal="0.0dp">
+        <include android:layout_gravity="end|center" android:id="@id/layout_flip" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/fqbase_layout_flip_page_end" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.dragon.read.widget.OverScrollLayout android:id="@id/over_scroll_layout" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <androidx.recyclerview.widget.RecyclerView android:layout_gravity="bottom" android:id="@id/over_scroll_rv" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+            </com.dragon.read.widget.OverScrollLayout>
+            <View android:layout_gravity="start|center" android:id="@id/left_shadow_view" android:layout_width="@dimen/book_mall_holder_item_margin_horizontal" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <View android:layout_gravity="end|center" android:id="@id/right_shadow_view" android:layout_width="@dimen/book_mall_holder_item_margin_horizontal" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.dragon.read.widget.swipecard.FrameLayoutFix>
+</LinearLayout>

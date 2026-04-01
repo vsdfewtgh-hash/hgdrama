@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/custom_dialog_fl" android:background="@drawable/openplatform_auth_tip_dialog_bg" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="280.0dp" android:layout_height="wrap_content" android:paddingHorizontal="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="17.0dp" android:textStyle="bold" android:textColor="#161823" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/openplatform_auth_scope_dialog_title" />
+    <TextView android:textSize="14.0dp" android:textColor="#bf161823" android:gravity="center" android:id="@id/content_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/openplatform_auth_scope_manager_hint" />
+    <View android:background="@color/openplatform_divider_color" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="12.0dp" android:layout_marginBottom="12.0dp" android:layout_marginVertical="12.0dp" />
+    <TextView android:textSize="15.0dp" android:textStyle="bold" android:textColor="#161823" android:gravity="center" android:id="@id/auth_scope_tip_click_ok" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:text="@string/openplatform_auth_scope_dialog_ok" android:layout_weight="1.0" />
+</LinearLayout>

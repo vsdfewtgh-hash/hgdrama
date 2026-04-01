@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/layout_popup" android:tag="layout/layout_story_return_progress_0" android:background="@drawable/fqbase_bg_rectangle_radius_24" android:paddingLeft="16.0dp" android:paddingTop="12.0dp" android:paddingRight="16.0dp" android:paddingBottom="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp" android:paddingVertical="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/color_white" android:id="@id/tv_locate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/locate_progress_for_you" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/color_gold_brand" android:id="@id/tv_return" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/read_from_the_beginning" android:layout_marginStart="12.0dp" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_backward" android:layout_width="10.0dp" android:layout_height="10.0dp" android:src="@drawable/global_next10" android:rotation="-90.0" android:layout_marginStart="4.0dp" />
+</LinearLayout>

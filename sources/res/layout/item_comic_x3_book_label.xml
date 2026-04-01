@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionLinearLayout android:orientation="vertical" android:id="@id/root" android:tag="layout/item_comic_x3_book_label_0" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.multigenre.MultiGenreBookCover android:id="@id/comic_cover" android:layout_width="match_parent" android:layout_height="130.0dp" android:scaleType="fitXY" app:placeholderImage="@null" app:placeholderImageScaleType="fitXY" app:roundedCornerRadius="@dimen/comic_x3_book_label_corner_radius" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/comic_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:maxLines="1" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:ellipsize="end" android:id="@id/comic_abstract" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:lines="1" />
+</com.bytedance.article.common.impression.ImpressionLinearLayout>

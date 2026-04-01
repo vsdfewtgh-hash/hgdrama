@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipChildren="false" android:layout_width="58.0dp" android:layout_height="28.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.RoundCornerLinearLayout android:orientation="vertical" android:id="@id/container" android:layout_width="match_parent" android:layout_height="match_parent" app:fqbase_ll_borderWidth="1.0dp" app:fqbase_ll_cornerRadius="6.0dp">
+        <ImageView android:id="@id/iv_custom" android:paddingTop="1.0dp" android:paddingBottom="1.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:src="@drawable/fqreader_add_custom_background" android:layout_weight="1.0" />
+        <TextView android:textSize="8.0sp" android:gravity="center" android:id="@id/tv_custom" android:layout_width="match_parent" android:layout_height="0.0dp" android:includeFontPadding="false" android:layout_weight="1.0" />
+    </com.dragon.read.widget.RoundCornerLinearLayout>
+    <View android:layout_gravity="end|top" android:id="@id/view_red_dot" android:visibility="gone" android:layout_width="6.0dp" android:layout_height="6.0dp" android:layout_marginTop="-2.0dp" android:layout_marginEnd="-1.0dp" />
+</FrameLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/content" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.bytedance.article.common.impression.ImpressionFrameLayout android:id="@id/cover_content" android:layout_width="100.0dp" android:layout_height="200.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/video_cover" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" app:placeholderImage="@null" app:placeholderImageScaleType="fitXY" app:roundedCornerRadius="@dimen/short_series_recommend_corner_radius" />
+        <FrameLayout android:id="@id/extend_view_container" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="@id/video_cover" app:layout_constraintLeft_toLeftOf="@id/video_cover" app:layout_constraintRight_toRightOf="@id/video_cover" app:layout_constraintTop_toTopOf="@id/video_cover" />
+    </com.bytedance.article.common.impression.ImpressionFrameLayout>
+    <FrameLayout android:id="@id/just_watched_mask" android:background="@color/color_gray_70" android:visibility="gone" android:layout_width="100.0dp" android:layout_height="200.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/white" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/just_watched" />
+    </FrameLayout>
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/tv_main_info" android:visibility="visible" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/fqbase_dp_8" android:maxLines="2" app:layout_constraintEnd_toEndOf="@id/cover_content" app:layout_constraintStart_toStartOf="@id/cover_content" app:layout_constraintTop_toBottomOf="@id/cover_content" />
+</androidx.constraintlayout.widget.ConstraintLayout>

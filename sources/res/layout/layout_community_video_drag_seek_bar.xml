@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.video.view.SSSeekBarFixed android:id="@id/sb_seek_bar" android:paddingBottom="2.0dp" android:layout_width="match_parent" android:layout_height="10.0dp" android:layout_marginTop="20.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" app:background_progress_color_fixed="@color/color_immersive_white_20" app:left_right_round_radius_fixed="3.0dp" app:left_right_round_style_fixed="true" app:progress_height_fixed="4.0dp" app:round_point_style_fixed="false" app:secondary_progress_color_fixed="@color/transparent" app:thumb_color_fixed="@color/transparent" app:track_color_fixed="@color/color_immersive_white" />
+</merge>

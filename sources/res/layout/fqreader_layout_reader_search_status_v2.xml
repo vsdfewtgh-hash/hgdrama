@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.StretchLinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardBackgroundColor="@color/transparent" app:cardCornerRadius="16.0dp" app:cardElevation="0.0dp">
+        <TextView android:textColor="@color/color_F6F6F6" android:gravity="center_vertical" android:id="@id/search_result_indicator" android:background="@color/color_000000" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="32.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" />
+    </androidx.cardview.widget.CardView>
+    <View android:id="@id/divider1" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginTop="16.0dp" />
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/navigation_layout" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/layout_back" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/icon_back" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+            <TextView android:textSize="10.0sp" android:id="@id/text_back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/original_progress" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/layout_search" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/icon_search" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+            <TextView android:textSize="10.0sp" android:id="@id/text_search" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/reader_search_continue" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/layout_previous" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/icon_previous" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+            <TextView android:textSize="10.0sp" android:id="@id/text_previous" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/reader_search_prev" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/layout_next" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/icon_next" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+            <TextView android:textSize="10.0sp" android:id="@id/text_next" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/reader_search_next" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/layout_exit" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/icon_exit" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+            <TextView android:textSize="10.0sp" android:id="@id/text_exit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/stay_current_page" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.appcompat.widget.StretchLinearLayout>

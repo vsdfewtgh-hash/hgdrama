@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.bubblelayout.BubbleLayout android:id="@id/bubble_layout" android:background="@color/transparent" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="wrap_content" android:layout_height="40.0dp" app:bvBackgroundColor="@color/skin_color_common_popup_window_light">
+        <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <com.facebook.drawee.view.SimpleDraweeView android:id="@id/image" android:layout_width="24.0dp" android:layout_height="24.0dp" android:scaleType="fitXY" app:roundedCornerRadius="4.0dp" />
+            <TextView android:textSize="14.0sp" android:textColor="#ffffff" android:id="@id/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" />
+        </LinearLayout>
+    </com.dragon.read.widget.bubblelayout.BubbleLayout>
+</FrameLayout>

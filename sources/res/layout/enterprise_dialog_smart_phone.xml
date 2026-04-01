@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/enterprise_bg_smart_phone_dialog" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="13.0dp" android:textColor="#c0161823" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/enterprise_tv_tip" android:paddingLeft="24.0dp" android:paddingTop="14.0dp" android:paddingRight="24.0dp" android:paddingBottom="14.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="2.0dp" />
+    <View android:id="@id/enterprise_divider_tip" android:background="#1e161823" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <LinearLayout android:orientation="vertical" android:id="@id/enterprise_ll_phone_list" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <View android:background="#0d161823" android:layout_width="match_parent" android:layout_height="8.0dp" />
+    <TextView android:textSize="17.0dp" android:textColor="#ff161823" android:gravity="center" android:id="@id/enterprise_tv_cancel" android:layout_width="match_parent" android:layout_height="56.0dp" android:text="取消" android:lineSpacingExtra="2.0dp" />
+</LinearLayout>

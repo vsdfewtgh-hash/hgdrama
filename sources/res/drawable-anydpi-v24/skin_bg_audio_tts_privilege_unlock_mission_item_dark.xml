@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="64.0dp" android:width="69.0dp" android:viewportWidth="69.0" android:viewportHeight="64.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$skin_bg_audio_tts_privilege_unlock_mission_item_dark__0" android:pathData="M0,6C0,2.686 2.686,0 6,0H63C66.314,0 69,2.686 69,6V58C69,61.314 66.314,64 63,64H6C2.686,64 0,61.314 0,58V6Z" />
+</vector>

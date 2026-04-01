@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.swipeback.SwipeBackLayout android:id="@id/swipeBackLayout" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" app:isEdgeSwipeOnly="false" app:track_edge="top" app:useDefaultListener="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="vertical" android:id="@id/layout_content" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:background="@drawable/fqbase_shape_dialog_bg_light" android:layout_width="match_parent" android:layout_height="match_parent">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="64.0dp">
+                <ImageView android:id="@id/close_icon" android:background="@drawable/fqbase_audio_nav_icon_backup_new" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" android:layout_alignParentStart="true" />
+                <TextView android:textColor="@color/color_FF000000" android:gravity="center" android:id="@id/catalog" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/catalog" android:singleLine="true" android:layout_centerInParent="true" style="@style/audio_page_dialog_title" />
+                <TextView android:textSize="15.0sp" android:textColor="@color/color_FF000000" android:gravity="center" android:id="@id/sort" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_centerVertical="true" android:layout_marginEnd="20.0dp" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <View android:background="@color/color_000000_06" style="@style/HorizontalLine" />
+            <FrameLayout android:id="@id/content_container" android:layout_width="match_parent" android:layout_height="match_parent">
+                <LinearLayout android:orientation="vertical" android:id="@id/content" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="48.0dp">
+                        <TextView android:textSize="15.0sp" android:textColor="@color/color_000000_40" android:id="@id/category_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                    <View android:background="@color/color_000000_08" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginStart="16.0dp" />
+                    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                        <com.dragon.read.widget.recyclerview.ScrollerRecyclerView android:id="@id/catalog_list_view" android:paddingBottom="25.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" app:fastScrollVerticalThumbDrawable="@drawable/selector_scroller_thumb_in_audio_detail" app:fastScrollVerticalTrackDrawable="@drawable/selector_scroller_track" />
+                    </FrameLayout>
+                </LinearLayout>
+                <com.dragon.read.widget.DragonLoadingFrameLayout android:layout_gravity="center" android:id="@id/loading" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </FrameLayout>
+        </LinearLayout>
+        <View android:id="@id/dark_mask" android:background="@drawable/fqbase_bg_bottom_dialog_dark_mask" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </RelativeLayout>
+</com.dragon.read.widget.swipeback.SwipeBackLayout>

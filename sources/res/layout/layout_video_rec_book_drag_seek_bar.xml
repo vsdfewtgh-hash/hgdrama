@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/time_progress_panel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:theme="@style/fqbase_BoldText" android:textSize="18.0sp" android:textColor="@color/white" android:id="@id/tv_current_time" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:theme="@style/fqbase_BoldText" android:textSize="18.0sp" android:textColor="@color/color_FFFFFF_50" android:id="@id/tv_divider" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/video_progress_divider" />
+        <TextView android:theme="@style/fqbase_BoldText" android:textSize="18.0sp" android:textColor="@color/color_FFFFFF_50" android:id="@id/tv_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <com.dragon.read.video.view.SSSeekBarFixed android:layout_gravity="center_vertical" android:id="@id/sb_seek_bar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" app:background_progress_color_fixed="@color/color_FFFFFF_30" app:layout_constraintTop_toBottomOf="@id/time_progress_panel" app:left_right_round_radius_fixed="4.0dp" app:left_right_round_style_fixed="true" app:progress_height_fixed="16.0dp" app:round_point_style_fixed="false" app:secondary_progress_color_fixed="@color/transparent" app:thumb_color_fixed="@color/transparent" app:track_color_fixed="@color/color_FFFFFF_80" />
+</androidx.constraintlayout.widget.ConstraintLayout>

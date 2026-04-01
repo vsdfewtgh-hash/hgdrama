@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.RoundCornerLinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_edit_success_mask" android:background="@color/color_gray_50" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:fqbase_ll_cornerRadius="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/status_item_icon" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/skin_short_series_upload_success_icon_light" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_short_video_publish_status_light" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/status_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/ugc_video_publish_success" android:maxLines="2" />
+</com.dragon.read.widget.RoundCornerLinearLayout>

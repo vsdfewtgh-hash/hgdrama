@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="56.0dp" android:layout_height="56.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:id="@id/icon_image" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/fqreader_icon_robot_enter" android:scaleType="fitXY" />
+</merge>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:background="@color/color_474747" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/bg_header" android:background="@drawable/fqbase_bg_skeleton_forum_head" android:layout_width="match_parent" android:layout_height="240.0dp" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/layout_action_bar" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:id="@id/iv_back" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:src="@drawable/fqbase_icon_nav_back_white" android:layout_marginStart="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ImageView android:id="@id/iv_forum_cover" android:layout_width="62.0dp" android:layout_height="54.0dp" android:layout_marginTop="8.0dp" android:src="@drawable/fqbase_icon_skeleton_forum_cover" android:layout_marginStart="16.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/layout_action_bar" />
+    <com.dragon.read.widget.skeleton.SkeletonFrameLayout android:id="@id/layout_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginStart="8.0dp" android:layout_marginEnd="16.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/iv_forum_cover" app:layout_constraintTop_toBottomOf="@id/layout_action_bar" app:skeleton_baseAlpha="0.0" app:skeleton_highlightAlpha="0.06" app:skeleton_mask="true" app:skeleton_radius="4.0dp" app:skeleton_shimmerEnable="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/layout_action_bar">
+            <View android:id="@id/sk_title_line1" android:background="@drawable/fqbase_bg_skeleton_radius_4_707070" android:layout_width="match_parent" android:layout_height="12.0dp" app:layout_constraintTop_toTopOf="parent" />
+            <View android:id="@id/sk_title_line2" android:background="@drawable/fqbase_bg_skeleton_radius_4_707070" android:layout_width="120.0dp" android:layout_height="12.0dp" android:layout_marginTop="8.0dp" app:layout_constraintTop_toBottomOf="@id/sk_title_line2" />
+        </LinearLayout>
+    </com.dragon.read.widget.skeleton.SkeletonFrameLayout>
+    <com.dragon.read.widget.skeleton.SkeletonFrameLayout android:id="@id/layout_forum_head" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="42.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/iv_forum_cover" app:skeleton_baseAlpha="0.0" app:skeleton_highlightAlpha="0.06" app:skeleton_mask="true" app:skeleton_radius="4.0dp" app:skeleton_shimmerEnable="true">
+        <LinearLayout android:id="@id/layout_tabs" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <View android:id="@id/sk_tab_hot" android:background="@drawable/fqbase_bg_skeleton_radius_4_616161" android:layout_width="40.0dp" android:layout_height="12.0dp" />
+            <View android:id="@id/sk_tab_new" android:background="@drawable/fqbase_bg_skeleton_radius_4_616161" android:layout_width="40.0dp" android:layout_height="12.0dp" android:layout_marginStart="28.0dp" />
+        </LinearLayout>
+    </com.dragon.read.widget.skeleton.SkeletonFrameLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" app:layout_constraintTop_toBottomOf="@id/layout_forum_head">
+        <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/layout_skeleton_book_forum_card" />
+        <View android:background="@color/color_FFFFFF_03" android:layout_width="match_parent" android:layout_height="8.0dp" />
+        <include android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" layout="@layout/layout_skeleton_book_forum_card" />
+        <View android:background="@color/color_FFFFFF_03" android:layout_width="match_parent" android:layout_height="8.0dp" />
+        <include android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" layout="@layout/layout_skeleton_book_forum_card" />
+        <View android:background="@color/color_FFFFFF_03" android:layout_width="match_parent" android:layout_height="8.0dp" />
+        <include android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" layout="@layout/layout_skeleton_book_forum_card" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

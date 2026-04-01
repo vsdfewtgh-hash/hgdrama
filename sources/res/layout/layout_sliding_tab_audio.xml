@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="16.0sp" android:textColor="@color/skin_color_black_light" android:id="@id/tab_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    <Space android:id="@id/anim_space" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_marginTop="16.0dp" android:layout_marginEnd="32.0dp" app:layout_constraintEnd_toEndOf="@id/tab_text" app:layout_constraintTop_toBottomOf="@id/tab_text" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/lottie_anim" android:visibility="gone" android:layout_width="50.0dp" android:layout_height="50.0dp" app:layout_constraintBottom_toBottomOf="@id/anim_space" app:layout_constraintStart_toEndOf="@id/anim_space" />
+</androidx.constraintlayout.widget.ConstraintLayout>

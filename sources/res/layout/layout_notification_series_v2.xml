@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="118.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/app_logo" android:layout_width="80.0dp" android:layout_height="16.0dp" android:layout_marginTop="12.0dp" android:src="@drawable/short_series_notication_app_logo_light" android:layout_marginStart="17.0dp" />
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+        <ImageView android:id="@id/cover" android:layout_width="44.0dp" android:layout_height="62.0dp" android:src="@null" android:scaleType="fitXY" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="8.0dp" android:layout_marginEnd="100.0dp" android:layout_toEndOf="@id/cover">
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ff262626" android:ellipsize="end" android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" />
+            <TextView android:textSize="12.0sp" android:textColor="#66000000" android:id="@id/sub_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:singleLine="true" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/play_layout" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" android:layout_alignParentEnd="true">
+            <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:id="@id/play_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

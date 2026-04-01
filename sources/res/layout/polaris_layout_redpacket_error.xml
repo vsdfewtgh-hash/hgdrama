@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="200.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0sp" android:textColor="@color/polaris_black" android:id="@id/redpacket_error_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="80.0dp" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="14.0sp" android:textColor="#999999" android:id="@id/redpacket_error_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/polaris_redpacket_goto_cash" android:layout_below="@id/redpacket_error_title" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="14.0sp" android:textColor="#2a90d7" android:id="@id/redpacket_error_retry" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/polaris_redpacket_retry" android:layout_below="@id/redpacket_error_title" android:layout_centerHorizontal="true" />
+</RelativeLayout>

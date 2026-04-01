@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/radio_extend_text_parent" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="13.0sp" android:ellipsize="end" android:id="@id/radio_extend_text_content" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="2.5dp" />
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textColor="@color/color_FFFFFF" android:gravity="center" android:id="@id/tv_expand" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/expand_more" android:layout_alignBottom="@id/radio_extend_text_content" android:layout_alignEnd="@id/radio_extend_text_content" />
+</RelativeLayout>

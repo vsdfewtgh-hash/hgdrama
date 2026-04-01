@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:background="@drawable/skin_shape_dialog_change_avatar_ways_light" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.interceptenablestatus.InterceptEnableStatusTextView android:textSize="16.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/tv_change_date" android:layout_width="match_parent" android:layout_height="60.0dp" android:text="@string/change_birthday_edit_date" />
+    <View android:background="@color/skin_color_gray_08_light" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <com.dragon.read.widget.interceptenablestatus.InterceptEnableStatusTextView android:textSize="16.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/tv_no_select" android:layout_width="match_parent" android:layout_height="60.0dp" android:text="@string/no_select" />
+    <View android:background="@color/skin_color_gray_08_light" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <com.dragon.read.widget.interceptenablestatus.InterceptEnableStatusTextView android:textSize="16.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/tv_change_avatar_cancel" android:layout_width="match_parent" android:layout_height="60.0dp" android:text="@string/cancel" />
+</LinearLayout>

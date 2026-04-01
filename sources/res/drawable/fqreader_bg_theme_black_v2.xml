@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <stroke android:width="1.0dp" android:color="@color/color_FF8A8A8A" />
+                    <solid android:color="@color/reader_black_theme_bg_v525" />
+                    <size android:height="28.0dp" android:width="58.0dp" />
+                    <corners android:radius="16.0dp" />
+                </shape>
+            </item>
+            <item android:gravity="center" android:drawable="@drawable/fqreader_icon_theme_moon_v2" />
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/reader_black_theme_bg" />
+                    <size android:height="28.0dp" android:width="58.0dp" />
+                    <corners android:radius="16.0dp" />
+                </shape>
+            </item>
+            <item android:gravity="center" android:drawable="@drawable/fqreader_icon_theme_moon_v2" />
+        </layer-list>
+    </item>
+</selector>

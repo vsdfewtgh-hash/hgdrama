@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="271.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/rl_container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="271.0dp" android:layout_height="339.0dp">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_image" android:layout_width="271.0dp" android:layout_height="339.0dp" android:layout_centerInParent="true" app:actualImageScaleType="fitCenter" app:roundedCornerRadius="6.0dp" app:skinDarkMask="@color/skin_dark_mask_default" />
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/animation_view" android:visibility="invisible" android:layout_width="271.0dp" android:layout_height="339.0dp" android:adjustViewBounds="true" android:layout_centerInParent="true" app:lottie_autoPlay="false" app:lottie_scale="1.0" />
+    </RelativeLayout>
+    <ImageView android:id="@id/iv_close" android:background="@drawable/skin_dialog_close_icon_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/cl_common_dialog_layout" />
+</LinearLayout>

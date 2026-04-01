@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ffffff" android:paddingLeft="24.0dp" android:paddingTop="22.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="17.0dp" android:textColor="#222222" android:ellipsize="end" android:id="@id/bd_open_tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="24.0dp" android:text="@string/bd_open_network_error_title" android:singleLine="true" />
+    <TextView android:textSize="15.0dp" android:textColor="#999999" android:id="@id/bd_open_tv_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:layout_marginRight="24.0dp" android:layout_marginBottom="24.0dp" android:text="@string/bd_open_network_error_tips" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8.0dp">
+        <Space android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:textSize="15.0dp" android:textColor="#2a90d7" android:gravity="center" android:id="@id/bd_open_tv_confirm" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="wrap_content" android:layout_height="36.0dp" android:text="@string/bd_open_network_error_confirm" />
+    </LinearLayout>
+</LinearLayout>

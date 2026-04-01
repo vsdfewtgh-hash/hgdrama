@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.swipeback.SwipeBackLayout android:id="@id/swipe_back_container" android:layout_width="match_parent" android:layout_height="match_parent" app:isEdgeSwipeOnly="false" app:isSideSlipPullDownEnabled="true" app:track_edge="top"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root_view" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_share_panel" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent">
+            <FrameLayout android:orientation="vertical" android:id="@id/view_list_container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <View android:id="@id/cancel_line" android:background="@color/skin_color_gray_10_light" android:layout_width="match_parent" android:layout_height="0.5dp" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/tv_cancel" android:layout_width="match_parent" android:layout_height="54.0dp" android:text="@string/dialog_negative" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.dragon.read.widget.swipeback.SwipeBackLayout>

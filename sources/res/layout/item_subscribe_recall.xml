@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/content" android:layout_width="match_parent" android:layout_height="60.0dp" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.read.multigenre.MultiGenreBookCover android:id="@id/series_cover" android:layout_width="42.0dp" android:layout_height="60.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/skin_color_orange_brand_light" android:gravity="center" android:id="@id/toggle" android:background="@drawable/skin_subscribe_toggle_bg_light" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="播放" android:drawablePadding="2.0dp" android:drawableStart="@drawable/skin_video_play_icon_light" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <LinearLayout android:gravity="start" android:orientation="vertical" android:id="@id/title_layout" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginStart="8.0dp" android:layout_marginEnd="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/toggle" app:layout_constraintStart_toEndOf="@id/series_cover" app:layout_constraintTop_toTopOf="parent">
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+            <com.dragon.read.widget.tag.TagLayout android:ellipsize="end" android:gravity="center_vertical" android:id="@id/sub_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:maxLines="1" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout android:id="@id/divider" android:layout_width="match_parent" android:layout_height="24.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/content">
+        <View android:id="@id/divider_line" android:background="@color/skin_color_gray_03_light" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="11.5dp" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

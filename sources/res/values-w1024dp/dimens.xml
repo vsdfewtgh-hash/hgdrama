@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="pad_fit_item_divider_1">2.0dp</dimen>
+    <dimen name="pad_fit_item_divider_10">12.0dp</dimen>
+    <dimen name="pad_fit_item_divider_11">14.0dp</dimen>
+    <dimen name="pad_fit_item_divider_12">15.0dp</dimen>
+    <dimen name="pad_fit_item_divider_13">16.0dp</dimen>
+    <dimen name="pad_fit_item_divider_14">17.0dp</dimen>
+    <dimen name="pad_fit_item_divider_15">18.0dp</dimen>
+    <dimen name="pad_fit_item_divider_16">20.0dp</dimen>
+    <dimen name="pad_fit_item_divider_18">22.0dp</dimen>
+    <dimen name="pad_fit_item_divider_2">3.0dp</dimen>
+    <dimen name="pad_fit_item_divider_20">24.0dp</dimen>
+    <dimen name="pad_fit_item_divider_22">27.0dp</dimen>
+    <dimen name="pad_fit_item_divider_24">29.0dp</dimen>
+    <dimen name="pad_fit_item_divider_25">30.0dp</dimen>
+    <dimen name="pad_fit_item_divider_29">35.0dp</dimen>
+    <dimen name="pad_fit_item_divider_3">4.0dp</dimen>
+    <dimen name="pad_fit_item_divider_32">39.0dp</dimen>
+    <dimen name="pad_fit_item_divider_36">44.0dp</dimen>
+    <dimen name="pad_fit_item_divider_4">5.0dp</dimen>
+    <dimen name="pad_fit_item_divider_5">6.0dp</dimen>
+    <dimen name="pad_fit_item_divider_6">8.0dp</dimen>
+    <dimen name="pad_fit_item_divider_60">72.0dp</dimen>
+    <dimen name="pad_fit_item_divider_8">10.0dp</dimen>
+    <dimen name="pad_fit_margin_side_12">24.0dp</dimen>
+    <dimen name="pad_fit_margin_side_16">32.0dp</dimen>
+    <dimen name="pad_fit_margin_side_18">36.0dp</dimen>
+    <dimen name="pad_fit_margin_side_24">48.0dp</dimen>
+    <dimen name="pad_fit_margin_side_4">8.0dp</dimen>
+    <dimen name="pad_fit_margin_side_8">16.0dp</dimen>
+</resources>

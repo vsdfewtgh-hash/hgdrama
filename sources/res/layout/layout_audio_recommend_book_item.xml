@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/audio_recommend_book_item" android:layout_width="match_parent" android:layout_height="102.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.ScaleBookCover android:id="@id/audio_recommend_book_cover" android:layout_width="68.0dp" android:layout_height="102.0dp" app:disableScale="true" app:shadow_width="6.0dp" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="12.0dp" android:layout_toEndOf="@id/audio_recommend_book_cover">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="16.0sp" android:textColor="@color/color_FA6725" android:id="@id/audio_recommend_tv_book_score" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:layout_alignParentTop="true" android:layout_alignParentEnd="true" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="16.0sp" android:textColor="@color/color_000000" android:ellipsize="end" android:id="@id/audio_recommend_tv_book_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_alignParentTop="true" android:layout_marginEnd="16.0dp" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/color_000000_40" android:ellipsize="end" android:id="@id/audio_recommend_tv_book_des" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:maxLines="2" android:layout_below="@id/audio_recommend_tv_book_name" android:lineSpacingExtra="2.0dp" />
+        <com.dragon.read.widget.tag.TagLayout android:textSize="12.0sp" android:textColor="@color/color_000000_40" android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/audio_recommend_tv_book_sub_info" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_below="@id/audio_recommend_tv_book_des" />
+    </RelativeLayout>
+</RelativeLayout>

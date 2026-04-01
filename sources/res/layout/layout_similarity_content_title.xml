@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:theme="@style/BoldText" android:textSize="18.0sp" android:textColor="@color/white" android:id="@id/left_prefix" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/similarity_title_left_prefix" />
+    <TextView android:theme="@style/BoldText" android:textSize="18.0sp" android:textColor="@color/white" android:ellipsize="end" android:id="@id/title_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="120.0dp" android:text="@string/similarity_title_right_prefix" android:maxLines="1" />
+    <TextView android:theme="@style/BoldText" android:textSize="18.0sp" android:textColor="@color/white" android:id="@id/right_prefix" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/similarity_title_right_prefix" />
+</LinearLayout>

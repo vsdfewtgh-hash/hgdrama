@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/fqbase_bg_rectangle_radius_16" android:layout_width="match_parent" android:layout_height="194.0dp" android:layout_marginBottom="14.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/fqbase_sp_16" android:textStyle="bold" android:textColor="@color/color_303030" android:gravity="center" android:id="@id/simple_dialog_title" android:layout_width="match_parent" android:layout_height="64.0dp" android:text="@string/audio_recommend_title" />
+    <View android:id="@id/simple_dialog_title_line" android:background="@color/color_E8E8E8" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_below="@id/simple_dialog_title" />
+    <RelativeLayout android:orientation="horizontal" android:id="@id/simple_dialog_title_ll" android:layout_width="match_parent" android:layout_height="56.0dp" android:layout_below="@id/simple_dialog_title_line">
+        <TextView android:textSize="14.0sp" android:textColor="@color/black" android:layout_gravity="center" android:id="@id/audio_recommend_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/audio_recommend_books_list_content_title" android:layout_centerVertical="true" android:layout_marginStart="20.0dp" />
+        <com.dragon.read.widget.SwitchButton android:id="@id/audio_recommend_switch_button" android:layout_width="50.0dp" android:layout_height="32.0dp" android:layout_centerVertical="true" android:layout_marginEnd="20.0dp" android:layout_alignParentEnd="true" app:sb_background_height="6.0dp" app:sb_checked_color="@color/color_FA6725" app:sb_uncheck_color="@color/color_E3E3E4" />
+    </RelativeLayout>
+    <View android:id="@id/simple_dialog_sb_font_line" android:background="@color/color_E8E8E8" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_below="@id/simple_dialog_title_ll" />
+    <TextView android:textSize="@dimen/fqbase_sp_16" android:textColor="@color/color_303030" android:gravity="center" android:id="@id/simple_dialog_dismiss" android:layout_width="match_parent" android:layout_height="50.0dp" android:text="@string/close" android:layout_below="@id/simple_dialog_sb_font_line" />
+    <View android:id="@id/dark_mask" android:background="@drawable/fqbase_bg_bottom_dialog_dark_mask" android:visibility="gone" android:layout_width="match_parent" android:layout_height="194.0dp" />
+</RelativeLayout>

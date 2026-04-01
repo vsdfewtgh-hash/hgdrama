@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_screen_shot" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_bottom_layout" android:background="@color/color_F6F6F6" android:layout_width="0.0dp" android:layout_height="90.0dp" app:layout_constraintBottom_toBottomOf="@id/iv_screen_shot" app:layout_constraintEnd_toEndOf="@id/iv_screen_shot" app:layout_constraintStart_toStartOf="@id/iv_screen_shot">
+        <ImageView android:id="@id/iv_screen_shot_logo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:src="@drawable/icon_screen_shot_app_logo_day" android:layout_marginStart="24.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/color_000000_40" android:id="@id/tv_share_qrcode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/scan_see_more_datail" app:layout_constraintStart_toStartOf="@id/iv_screen_shot_logo" app:layout_constraintTop_toBottomOf="@id/iv_screen_shot_logo" />
+        <ImageView android:id="@id/iv_share_qrcode" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginEnd="24.0dp" app:layout_constraintBottom_toBottomOf="@id/tv_share_qrcode" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/iv_screen_shot_logo" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

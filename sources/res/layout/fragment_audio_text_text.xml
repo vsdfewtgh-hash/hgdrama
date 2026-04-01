@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/fl_content_layout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/fl_reader_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center|top" android:orientation="horizontal" android:id="@id/ll_back_to_playing_pos_btn" android:background="@drawable/shape_back_to_playing_pos_btn_bg" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="180.0dp" android:paddingStart="17.0dp" android:paddingEnd="17.0dp">
+        <ImageView android:id="@id/iv_back_to_playing_pos_icon" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/icon_back_to_playing_pos" android:layout_marginEnd="4.0dp" />
+        <TextView android:theme="@style/fqbase_BoldText" android:textSize="14.0sp" android:textColor="@color/color_FFFFFF" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/audio_to_text_back_to_playing_pos" />
+    </LinearLayout>
+    <FrameLayout android:layout_gravity="end" android:id="@id/fl_scroll_bar_layout" android:layout_width="wrap_content" android:layout_height="match_parent">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_scroll_bar" android:padding="8.0dp" android:layout_width="32.0dp" android:layout_height="56.0dp" android:src="@drawable/icon_audio_text_scroll_bar" />
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipChildren="false" android:layout_width="48.0dp" android:layout_height="54.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="bottom" android:id="@id/view_bg" android:background="@drawable/fqreader_icon_para_window_item_select_bg_light" android:layout_width="56.0dp" android:layout_height="50.0dp" android:alpha="0.0" android:layout_marginStart="-4.0dp" />
+    <TextView android:textSize="10.0sp" android:textColor="@color/color_white" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_item" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:drawablePadding="2.0dp" />
+</FrameLayout>

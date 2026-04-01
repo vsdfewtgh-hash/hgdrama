@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.base.basescale.SkinItemScaleLayout android:layout_width="wrap_content" android:layout_height="175.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.bytedance.article.common.impression.ImpressionConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.dragon.read.widget.ScaleBookCover android:id="@id/book_cover_1" android:layout_width="56.0dp" android:layout_height="84.0dp" app:audio_width="30.0dp" app:shadow_width="4.0dp" />
+        <com.dragon.read.widget.ScaleBookCover android:id="@id/book_cover_2" android:layout_width="56.0dp" android:layout_height="84.0dp" android:layout_marginBottom="1.0dp" app:audio_width="30.0dp" app:layout_constraintBottom_toBottomOf="parent" app:shadow_width="4.0dp" />
+    </com.bytedance.article.common.impression.ImpressionConstraintLayout>
+</com.dragon.read.base.basescale.SkinItemScaleLayout>

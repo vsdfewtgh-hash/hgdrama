@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.FixRecyclerView android:id="@id/recycler_view" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/left_shadow" android:layout_width="16.0dp" android:layout_height="0.0dp" android:src="@drawable/fqbase_shadow_left" android:scaleType="fitXY" app:layout_constraintBottom_toBottomOf="@id/recycler_view" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/recycler_view" app:skinTintColor="@color/skin_color_08000000_2_dark" app:skinTintMode="@integer/skin_tint_change" />
+    <ImageView android:id="@id/right_shadow" android:layout_width="16.0dp" android:layout_height="0.0dp" android:src="@drawable/fqbase_shadow_left" android:scaleType="fitXY" android:rotation="180.0" app:layout_constraintBottom_toBottomOf="@id/recycler_view" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/recycler_view" app:skinTintColor="@color/skin_color_08000000_2_dark" app:skinTintMode="@integer/skin_tint_change" />
+</androidx.constraintlayout.widget.ConstraintLayout>

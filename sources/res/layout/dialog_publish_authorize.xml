@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/root" android:background="@drawable/skin_bg_common_dialog_light" android:layout_width="296.0dp" android:layout_height="400.0dp" android:paddingStart="20.0dp" android:paddingEnd="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:theme="@style/fqbase_BoldText" android:textSize="18.0sp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/dialog_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" android:text="@string/short_story_publish_agreement" android:maxLines="1" android:includeFontPadding="false" android:lineSpacingExtra="5.0dp" />
+        <ScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="16.0dp" android:overScrollMode="never">
+            <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_70_light" android:textColorLink="@color/skin_color_gray_70_light" android:id="@id/dialog_message" android:paddingBottom="138.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:includeFontPadding="false" />
+        </ScrollView>
+    </LinearLayout>
+    <View android:layout_gravity="bottom" android:id="@id/shadow" android:background="@drawable/skin_dialog_linear_gradient_light" android:layout_width="match_parent" android:layout_height="20.0dp" android:layout_marginBottom="118.0dp" />
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:background="@color/skin_color_bg_dialog_ff_light" android:layout_width="match_parent" android:layout_height="118.0dp">
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+            <com.dragon.read.widget.interceptenablestatus.InterceptEnableStatusTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/skin_color_gray_40_light" android:gravity="center" android:id="@id/disagree" android:background="@drawable/skin_bg_gray3_36_light" android:layout_width="103.0dp" android:layout_height="36.0dp" android:text="@string/not_agree" />
+            <com.dragon.read.widget.interceptenablestatus.InterceptEnableStatusTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/skin_color_white_light" android:gravity="center" android:id="@id/agree" android:background="@drawable/skin_bg_orange_36_light" android:layout_width="103.0dp" android:layout_height="36.0dp" android:text="@string/agree" android:layout_marginStart="20.0dp" />
+        </LinearLayout>
+        <CheckBox android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:layout_gravity="center_horizontal" android:id="@id/cb_keep_choose" android:background="@null" android:paddingLeft="4.0dp" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="32.0dp" android:checked="true" android:button="@drawable/skin_selector_check_state_dialog_light" android:text="@string/always_keep_above_choices" android:includeFontPadding="false" />
+    </LinearLayout>
+</FrameLayout>

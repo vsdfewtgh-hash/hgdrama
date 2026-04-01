@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/tab_floor" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:textSize="12.0dp" android:textColor="@color/skin_color_gray_40_light" android:gravity="center_vertical" android:layout_gravity="end" android:id="@id/privacy_entrance" android:background="@drawable/bg_bookshelf_set_privacy_gradient" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="30.0dp" android:text="@string/set_privacy" android:drawablePadding="2.0dp" android:drawableStart="@drawable/skin_icon_privacy_disable_light" android:paddingStart="20.0dp" app:skinTintBgColor="@color/skin_color_bg_ff_dark" app:skinTintBgLightColor="@color/skin_color_bg_ff_light" />
+    </FrameLayout>
+    <LinearLayout android:layout_gravity="end|bottom" android:orientation="horizontal" android:id="@id/bookshelf_privacy_switch" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="20.0dp">
+        <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_black_light" android:layout_gravity="center" android:id="@id/bookshelf_privacy_switch_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hide_bookshelf" />
+        <com.dragon.read.widget.SwitchButtonV2 android:layout_gravity="center" android:id="@id/bookshelf_privacy_switch_checkbox" android:layout_width="20.0dp" android:layout_height="10.0dp" android:checked="false" android:layout_marginStart="6.0dp" android:layout_marginEnd="10.0dp" app:sb_checked_color="@color/color_FA6725" app:sb_uncheck_color="@color/color_CCCCCC" />
+    </LinearLayout>
+</merge>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/open_video_editor" android:background="@drawable/selector_add_rec_book_video" android:layout_width="84.0dp" android:layout_height="24.0dp" android:layout_marginEnd="64.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/iv_more" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_video_rec_book_more" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" app:layout_constraintBottom_toBottomOf="@id/open_video_editor" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/open_video_editor" app:layout_constraintTop_toTopOf="@id/open_video_editor" />
+</androidx.constraintlayout.widget.ConstraintLayout>

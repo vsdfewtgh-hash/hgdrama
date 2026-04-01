@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/comic_reader_menu_settings_resolution_container" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:gravity="center" android:layout_gravity="center" android:id="@id/comic_reader_menu_settings_resolution_p480" android:background="@drawable/bg_comic_read_model_radius_normal_24" android:layout_width="wrap_content" android:layout_height="42.0dp" android:layout_weight="1.0">
+        <TextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/color_303030" android:gravity="center" android:id="@id/resolution_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/comic_resolution_p480" android:includeFontPadding="false" android:layout_centerVertical="true" android:layout_marginStart="6.0dp" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:layout_gravity="center" android:id="@id/comic_reader_menu_settings_resolution_pOri" android:background="@drawable/bg_comic_read_model_radius_normal_24" android:layout_width="wrap_content" android:layout_height="42.0dp" android:layout_weight="1.0" android:layout_marginStart="12.0dp">
+        <TextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/color_303030" android:gravity="center" android:id="@id/resolution_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/comic_resolution_pOri" android:includeFontPadding="false" android:layout_centerVertical="true" android:layout_marginStart="6.0dp" />
+    </RelativeLayout>
+</LinearLayout>

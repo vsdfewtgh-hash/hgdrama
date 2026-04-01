@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionLinearLayout android:orientation="horizontal" android:background="@drawable/shape_corner_radius_20dp_07000000" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:skinTintBgColor="@color/skin_color_FFFFFF_dark"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_color_black_light" android:layout_gravity="center_vertical" android:id="@id/title_tv" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+    <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="center_vertical" android:id="@id/more_iv" android:visibility="gone" android:layout_width="4.0dp" android:layout_height="7.0dp" android:layout_marginStart="8.0dp" app:skinDarkMask="@color/skin_dark_mask_default" />
+</com.bytedance.article.common.impression.ImpressionLinearLayout>

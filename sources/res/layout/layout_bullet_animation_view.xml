@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:tag="layout/layout_bullet_animation_view_0" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/bullet_container" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="68.0dp" android:layout_alignParentTop="true" />
+    <com.dragon.read.widget.animationview.DragonAlphaAnimationView android:id="@id/alpha_anim_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+</RelativeLayout>

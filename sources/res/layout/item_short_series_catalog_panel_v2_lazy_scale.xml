@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleFrameLayout android:layout_width="@dimen/dp_12" android:layout_height="@dimen/dp_12" android:layout_marginTop="4.0dp" android:layout_marginEnd="4.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/animator" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:lottie_autoPlay="false" app:lottie_fileName="video_playing_orange.json" app:lottie_loop="true" />
+    </com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleFrameLayout>
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/animator_bottom" android:visibility="gone" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginBottom="4.0dp" android:layout_marginStart="4.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:lottie_autoPlay="false" app:lottie_fileName="video_playing_orange.json" app:lottie_loop="true" />
+</merge>

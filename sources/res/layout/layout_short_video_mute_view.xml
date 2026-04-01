@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/bg_short_video_mute_view" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/mute_lottie" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp" app:lottie_fileName="series_cancel_mute.json" />
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleImageView android:id="@id/mute_iv" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/icon16_audio_mute" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" />
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="12.0sp" android:textColor="#ffffff" android:layout_gravity="center_vertical" android:id="@id/mute_button_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/short_video_cancel_mute" android:maxLines="1" android:includeFontPadding="false" android:paddingEnd="8.0dp" android:layout_marginStart="32.0dp" />
+</FrameLayout>

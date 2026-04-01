@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/text_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="24.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="12.0sp" android:id="@id/add_bookshelf" android:paddingLeft="8.0dp" android:paddingTop="4.0dp" android:paddingRight="8.0dp" android:paddingBottom="4.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/add_bookshelf" android:paddingHorizontal="8.0dp" android:paddingVertical="4.0dp" />
+        <View android:layout_gravity="center_vertical" android:id="@id/divider" android:background="#000000" android:visibility="gone" android:layout_width="1.0dp" android:layout_height="16.0dp" />
+        <TextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/reader_global_text_40_white" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_listen" android:paddingLeft="8.0dp" android:paddingTop="4.0dp" android:paddingRight="8.0dp" android:paddingBottom="4.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/listen" android:paddingHorizontal="8.0dp" android:paddingVertical="4.0dp" />
+        <TextView android:textSize="12.0sp" android:layout_gravity="center_vertical" android:id="@id/tv_listen_new" android:background="@drawable/fqbase_bg_rectangle_radius_14" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/listen" android:drawablePadding="2.0dp" android:drawableStart="@drawable/fqreader_icon_listen" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" />
+    </LinearLayout>
+</merge>

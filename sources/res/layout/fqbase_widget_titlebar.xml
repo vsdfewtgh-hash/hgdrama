@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/sp_17" android:textColor="@color/skin_fqhybrid_color_black_light" android:gravity="center_vertical" android:layout_gravity="left|center" android:id="@id/fqhybrid_title_bar_left" android:paddingLeft="20.0dp" android:paddingTop="11.0dp" android:paddingRight="20.0dp" android:paddingBottom="11.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/sp_17" android:textColor="@color/skin_fqhybrid_color_black_light" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/fqhybrid_title_bar_title" android:paddingTop="11.0dp" android:paddingBottom="11.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="75.0dp" android:layout_marginRight="75.0dp" android:maxLines="1" style="@style/hybridBoldText" />
+        <FrameLayout android:layout_gravity="right|center" android:id="@id/rightBtnRoot" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="15.0dp">
+            <ImageView android:id="@id/rightImg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <TextView android:textSize="@dimen/sp_12" android:textColor="@color/skin_fqhybrid_color_black_light" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/fqhybrid_title_bar_right" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </FrameLayout>
+    </FrameLayout>
+    <View android:id="@id/fqhybrid_title_bar_shadow" android:background="@drawable/fqhybrid_outline" android:visibility="gone" android:layout_width="match_parent" android:layout_height="53.0dp" />
+</FrameLayout>

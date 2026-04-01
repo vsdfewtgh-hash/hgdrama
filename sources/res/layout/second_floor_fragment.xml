@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/second_floor_top_view" android:layout_width="match_parent" android:layout_height="264.0dp" />
+    <FrameLayout android:id="@id/second_floor_content_container" android:layout_width="match_parent" android:layout_height="match_parent" android:pivotX="50.0%" android:pivotY="50.0%" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center|bottom" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_up_swipe" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/ec_color_black_161823_30" android:id="@id/second_floor_bottom_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/string_up_swipe" android:layout_marginStart="2.0dp" />
+    </LinearLayout>
+</FrameLayout>

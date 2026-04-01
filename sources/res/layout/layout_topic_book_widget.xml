@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/book_cover" android:layout_width="match_parent" android:layout_height="0.0dp" app:fadeDuration="0" app:layout_constraintDimensionRatio="W,17:12" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:placeholderImage="@null" app:placeholderImageScaleType="centerCrop" app:roundedCornerRadius="6.0dp" />
+    <com.dragon.read.base.skin.SkinMaskView android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="@id/book_cover" app:layout_constraintLeft_toLeftOf="@id/book_cover" app:layout_constraintRight_toRightOf="@id/book_cover" app:layout_constraintTop_toTopOf="@id/book_cover" app:radius="6.0dp" app:skin_mask_color="@color/color_66000000" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/book_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:maxLines="1" app:layout_constraintTop_toBottomOf="@id/book_cover" />
+</androidx.constraintlayout.widget.ConstraintLayout>

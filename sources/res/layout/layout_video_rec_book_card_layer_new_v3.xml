@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_card_root_layout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/book_card_bg" android:layout_width="match_parent" android:layout_height="match_parent" app:actualImageScaleType="fitXY" app:placeholderImage="@drawable/bg_video_recommend_book_card_r8_item" app:placeholderImageScaleType="fitXY" app:roundedCornerRadius="8.0dp" />
+    <FrameLayout android:id="@id/layout_book_card_container" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/img_sweep_light" android:visibility="gone" android:layout_width="101.0dp" android:layout_height="101.0dp" android:src="@drawable/bg_ugc_video_book_card_sweep_light" />
+        <com.dragon.read.social.videorecommendbook.CustomHorizontallyScrollRecyclerView android:id="@id/book_card_recycler_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.dragon.read.widget.SlidingPageDot android:layout_gravity="center|bottom" android:id="@id/sliding_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

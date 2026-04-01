@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/triangle_top" android:background="@drawable/icon_triangle_black_top" android:visibility="gone" android:layout_width="15.0dp" android:layout_height="8.0dp" android:layout_marginStart="6.0dp" app:layout_constraintStart_toStartOf="@id/layout_dialog" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:id="@id/layout_dialog" android:background="@drawable/fqbase_bg_rectangle_radius_6" android:clipChildren="false" android:layout_width="92.0dp" android:layout_height="36.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/triangle_top">
+        <TextView android:textSize="12.0sp" android:textColor="@color/color_FFFFFF" android:gravity="center" android:id="@id/collect_emoticon" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <View android:id="@id/surface" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View android:id="@id/triangle_bottom" android:background="@drawable/icon_triangle_black_bottom" android:visibility="gone" android:layout_width="15.0dp" android:layout_height="8.0dp" android:layout_marginStart="6.0dp" app:layout_constraintStart_toStartOf="@id/layout_dialog" app:layout_constraintTop_toBottomOf="@id/layout_dialog" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center" android:id="@id/dlg_root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:scrollbars="none" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <LinearLayout android:orientation="vertical" android:id="@id/dlg_wrapper" android:background="@drawable/user_agreement_round_corner_bg" android:scrollbars="none" android:layout_width="272.0dp" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/title_container_rl" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="19.0dp" android:textColor="@color/color_222222" android:id="@id/tv_yz_user_agreement_title" android:paddingTop="28.0dp" android:paddingBottom="20.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/default_user_agreement_title" android:includeFontPadding="false" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+                <ImageView android:id="@id/btn_yz_close" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="8.0dp" android:src="@drawable/yz_center_welcome_dlg_close" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp">
+                <com.bytedance.ug.sdk.yz.view.CoordinateTextView android:textSize="14.0dp" android:textColor="#505050" android:id="@id/tv_yz_user_agreement_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/default_user_agreement_content" android:maxLines="11" android:lineSpacingExtra="6.0dp" />
+                <View android:background="@drawable/user_agreement_content_mask" android:layout_width="match_parent" android:layout_height="38.0dp" android:layout_alignBottom="@id/tv_yz_user_agreement_content" />
+            </RelativeLayout>
+            <CheckBox android:textColor="#707070" android:id="@id/remind" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp" android:checked="true" android:text="@string/ss_no_longer_remind" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/yz_privacy_layout" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp">
+                <TextView android:textSize="13.0dp" android:textColor="@color/color_505050" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/privacy_hint" />
+                <TextView android:textSize="13.0dp" android:textColor="@color/color_0E408C" android:id="@id/tv_yz_privacy_detail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="@string/privacy_policy" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="12.0dp" android:textColor="@color/color_CACACA" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_yz_disagree" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ss_label_disagree" />
+                <TextView android:textSize="16.0dp" android:textColor="#f9f9f9" android:gravity="center" android:id="@id/tv_yz_agree" android:background="@drawable/user_agreement_dialog_ok_btn_v2" android:layout_width="match_parent" android:layout_height="44.0dp" android:text="@string/ss_label_agree" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

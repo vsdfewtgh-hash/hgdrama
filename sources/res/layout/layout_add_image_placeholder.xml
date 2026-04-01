@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout fresco:layout_width="wrap_content" fresco:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fresco="http://schemas.android.com/apk/res/android">
+    <ImageView fresco:id="@id/close" fresco:layout_width="102.0dp" fresco:layout_height="102.0dp" fresco:src="@drawable/skin_bg_image_selector_placeholder_light" />
+</FrameLayout>

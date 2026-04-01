@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.base.basescale.ScaleLayout android:id="@id/sl_drawable_container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="40.0dp" android:layout_height="40.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_drawable_icon_view" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="2.0dp" />
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_drawable_icon_mask_view" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="2.0dp" />
+</com.dragon.read.base.basescale.ScaleLayout>

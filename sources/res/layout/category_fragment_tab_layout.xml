@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.dragon.read.base.basescale.ScaleLayout android:layout_width="76.0dp" android:layout_height="match_parent">
+            <View android:layout_gravity="end" android:id="@id/divider" android:background="@color/skin_color_gray_03_light" android:layout_width="0.5dp" android:layout_height="match_parent" android:layout_marginTop="12.0dp" android:layout_marginEnd="0.75dp" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/left_recycler" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </com.dragon.read.base.basescale.ScaleLayout>
+        <FrameLayout android:id="@id/holder_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </LinearLayout>
+    <androidx.core.widget.NestedScrollView android:id="@id/layout_error_scroll_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.dragon.read.widget.CommonErrorView android:id="@id/layout_error" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </androidx.core.widget.NestedScrollView>
+</FrameLayout>

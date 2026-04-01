@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:id="@id/dlg_root" android:background="@color/user_agreement_dialog_bg_cover_30" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/dlg_wrapper" android:background="@drawable/yz_user_agreement_dialog_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="14.0sp" android:textColor="@color/user_agreement_dialog_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="23.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="23.0dp" android:text="@string/network_permission_dialog_message" android:maxLines="7" android:lineSpacingMultiplier="1.1" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="8.0dp" android:layout_marginBottom="6.0dp">
+            <TextView android:textSize="16.0sp" android:textColor="@color/user_agreement_dialog_cancel" android:gravity="center" android:layout_gravity="center" android:id="@id/cancel_btn" android:background="@drawable/yz_dialog_btn_bg" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/cancel_network" android:layout_weight="1.0" />
+            <View android:background="#d9d8d9" android:layout_width="1.0dp" android:layout_height="30.0dp" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/user_agreement_dialog_ok" android:gravity="center" android:layout_gravity="center" android:id="@id/ok_btn" android:background="@drawable/yz_dialog_btn_bg" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/allow_network" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

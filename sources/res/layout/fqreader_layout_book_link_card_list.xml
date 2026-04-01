@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/color_000000_50" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.widget.ClickableRecyclerView android:layout_gravity="center_horizontal" android:id="@id/recyclerView" android:fadingEdge="vertical" android:fadingEdgeLength="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="64.0dp" android:overScrollMode="ifContentScrolls" android:requiresFadingEdge="vertical" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" />
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="bottom" android:id="@id/shader" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/fqreader_ic_book_link_card_list_shader" android:scaleType="fitXY" />
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center|bottom" android:id="@id/closeBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="44.0dp" android:src="@drawable/fqreader_ic_book_link_card_list_close_white" />
+</FrameLayout>

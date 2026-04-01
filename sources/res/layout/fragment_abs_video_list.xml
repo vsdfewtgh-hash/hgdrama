@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/container_layout" android:tag="layout/fragment_abs_video_list_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.InterceptFrameLayout android:id="@id/intercept_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <FrameLayout android:id="@id/header_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:alpha="0.9999">
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="18.0sp" android:textColor="@color/skin_color_black_light" android:gravity="bottom" android:id="@id/header_tv" android:background="@color/color_FFFFFF" android:paddingTop="19.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="20.0dp" app:skinTintBgColor="@color/skin_color_bg_f6_dark" style="@style/fqbase_BoldText" />
+        </FrameLayout>
+    </com.dragon.read.widget.InterceptFrameLayout>
+    <com.dragon.read.component.shortvideo.impl.profile.justsaw.JustSawView android:id="@id/just_saw_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="38.0dp" android:layout_marginEnd="6.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+    <com.dragon.read.widget.CommonErrorView android:id="@id/layout_empty" android:background="@color/skin_color_bg_ff_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.read.widget.DragonLoadingFrameLayout android:id="@id/profile_loading_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:loading_margin_top="217.0dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

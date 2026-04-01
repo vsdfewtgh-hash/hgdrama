@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/fragment_container" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:gravity="center_vertical" android:id="@id/title_chapter_info" android:layout_width="match_parent" android:layout_height="48.0dp">
+        <com.dragon.read.reader.ui.ReaderScaleTextView android:textSize="12.0sp" android:textColor="@color/reader_white_theme_text_color" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/title_total_chapters" android:layout_width="0.0dp" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="16.0dp" android:layout_marginEnd="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/right_content_layout" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/right_content_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <LinearLayout android:orientation="horizontal" android:id="@id/catalog_mode_layout" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="24.0dp">
+                <com.dragon.read.reader.ui.ReaderScaleTextView android:textSize="12.0sp" android:textColor="@color/color_303030" android:id="@id/title_tv_mode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="2.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/title_iv_mode" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/fqbase_icon_catalog_volume_close" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/volume_layout" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="24.0dp">
+                <com.dragon.read.reader.ui.ReaderScaleTextView android:textSize="12.0sp" android:textColor="@color/color_303030" android:id="@id/title_tv_volume" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/book_volume" android:layout_marginEnd="2.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/title_iv_volume" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/fqbase_icon_catalog_volume_close" />
+            </LinearLayout>
+            <com.dragon.read.reader.ui.ReaderScaleTextView android:textSize="12.0sp" android:textColor="@color/color_303030" android:id="@id/title_tv_chapter_sort" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/descending" android:layout_marginEnd="14.0dp" />
+        </LinearLayout>
+        <View android:id="@id/divider_line" android:background="@color/black" android:layout_width="match_parent" android:layout_height="0.5dp" app:layout_constraintBottom_toBottomOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

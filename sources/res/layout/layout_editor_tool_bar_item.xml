@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/divide_line" android:visibility="gone" android:layout_width="1.0dp" android:layout_height="wrap_content" android:layout_marginRight="16.0dp" android:src="@drawable/skin_text_etit_menu_divider_light" />
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/tool_bar_icon" android:layout_width="32.0dp" android:layout_height="32.0dp" app:actualImageScaleType="fitXY" />
+</merge>

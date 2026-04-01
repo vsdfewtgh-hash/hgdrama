@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/content_layout" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/triangle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6.0dp" app:layout_constraintStart_toStartOf="@id/layout_dialog" app:layout_constraintTop_toTopOf="parent">
+        <View android:id="@id/triangle_bg" android:layout_width="11.0dp" android:layout_height="5.0dp" />
+        <View android:background="@drawable/icon_triangle_black" android:layout_width="11.0dp" android:layout_height="5.0dp" android:alpha="0.35" />
+    </FrameLayout>
+    <View android:id="@id/theme_bg" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="@id/layout_dialog" app:layout_constraintEnd_toEndOf="@id/layout_dialog" app:layout_constraintStart_toStartOf="@id/layout_dialog" app:layout_constraintTop_toTopOf="@id/layout_dialog" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:id="@id/layout_dialog" android:background="@drawable/bg_danmaku_action_dialog" android:clipChildren="false" android:layout_width="137.0dp" android:layout_height="38.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/triangle">
+        <com.dragon.read.social.ui.DiggView android:id="@id/danmaku_like" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginStart="10.0dp" app:icon_size="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/divider" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:normal_color="@color/color_FFFFFF" app:show_zero_type="1" app:text_size="12.0dp" />
+        <View android:id="@id/divider" android:background="@color/color_FFFFFF_20" android:layout_width="0.5dp" android:layout_height="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/color_FFFFFF" android:gravity="center_vertical" android:id="@id/danmaku_action" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="4.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/divider" app:layout_constraintTop_toTopOf="parent" />
+        <View android:id="@id/surface" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

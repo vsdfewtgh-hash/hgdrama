@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/fqbase_bg_error_type" android:paddingLeft="12.0dp" android:paddingTop="7.0dp" android:paddingRight="12.0dp" android:paddingBottom="7.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="12.0dp" android:paddingVertical="7.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/color_1B1B1B" android:ellipsize="end" android:gravity="center" android:id="@id/text_title_top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:text="选项头" android:maxLines="1" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/color_gray_70" android:ellipsize="end" android:gravity="center" android:id="@id/text_title_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="选项内容" android:maxLines="1" />
+</LinearLayout>

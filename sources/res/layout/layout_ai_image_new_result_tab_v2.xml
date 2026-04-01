@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="48.0dp" android:layout_height="67.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/ai_image_result_tab" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" app:placeholderImage="@null" app:placeholderImageScaleType="centerCrop" app:roundedCornerRadius="5.0dp" />
+    <View android:id="@id/image_stroke" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

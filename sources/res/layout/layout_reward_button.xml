@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="50.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:layout_gravity="center_horizontal" android:id="@id/view_stub_reward_short_button" android:layout="@layout/layout_reward_short_button" android:layout_width="match_parent" android:layout_height="50.0dp" />
+    <ViewStub android:id="@id/view_stub_reward_long_button" android:layout="@layout/layout_reward_long_button" android:layout_width="match_parent" android:layout_height="50.0dp" />
+    <ViewStub android:id="@id/view_stub_surprise_long_button" android:layout="@layout/layout_surprise_long_button" android:layout_width="match_parent" android:layout_height="50.0dp" />
+    <ViewStub android:id="@id/view_stub_reward_rectangle" android:layout="@layout/layout_reward_rectangle" android:layout_width="110.0dp" android:layout_height="50.0dp" />
+    <ViewStub android:id="@id/view_stub_reward_circle" android:layout="@layout/layout_reward_circle" android:layout_width="50.0dp" android:layout_height="50.0dp" />
+    <ViewStub android:layout_gravity="center_horizontal" android:id="@id/view_stub_reward_middle_button" android:layout="@layout/layout_reward_middle_button" android:layout_width="match_parent" android:layout_height="50.0dp" />
+</merge>

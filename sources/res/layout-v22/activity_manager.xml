@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/skin_color_bg_ff_light" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.CommonTitleBar android:id="@id/title_bar" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="44.0dp" app:ctb_leftIcon="@null" app:ctb_paddingHorizontal="16.0dp" app:ctb_titleText="@string/manager" app:enableScale="false" />
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.dragon.read.plugin.im.recycler.IMRecyclerView android:id="@id/member_recycler_view" android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:nestedScrollingEnabled="false" />
+            <View android:background="@color/skin_color_gray_03_light" android:layout_width="match_parent" android:layout_height="8.0dp" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_70_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/manager_permission" android:layout_marginStart="16.0dp" style="@style/BoldText" />
+            <com.dragon.read.plugin.im.view.PointTextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="12.0dp" android:layout_marginRight="16.0dp" android:layout_marginHorizontal="16.0dp" app:text="@string/edit_avatar" />
+            <com.dragon.read.plugin.im.view.PointTextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="12.0dp" android:layout_marginRight="16.0dp" android:layout_marginHorizontal="16.0dp" app:text="@string/add_and_remove_robot" />
+            <com.dragon.read.plugin.im.view.PointTextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="16.0dp" android:layout_marginHorizontal="16.0dp" app:text="@string/remove_member" />
+            <com.dragon.read.plugin.im.view.PointTextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="16.0dp" android:layout_marginHorizontal="16.0dp" app:text="@string/silent_member" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

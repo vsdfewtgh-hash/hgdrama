@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.community.common.ui.interactive.InteractiveAnimView android:id="@id/digg_view" android:layout_width="wrap_content" android:layout_height="wrap_content" app:countMarginStart="2.0dp" app:countShowPosition="@integer/count_position_right" app:countTextSize="12.0sp" app:interactiveIconSize="28.0dp" />
+    <com.dragon.community.common.ui.interactive.InteractiveStaticView android:id="@id/comment_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" app:stateCountMarginStart="2.0dp" app:stateCountShowPosition="@integer/count_position_right" app:stateCountTextSize="12.0sp" app:stateIconSize="28.0dp" />
+    <com.dragon.community.common.ui.interactive.InteractiveStaticView android:id="@id/reward_view" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="4.0dp" android:paddingEnd="4.0dp" android:layout_marginStart="8.0dp" app:stateCountMarginStart="2.0dp" app:stateCountShowPosition="@integer/count_position_right" app:stateCountTextSize="12.0sp" app:stateIconSize="28.0dp" />
+</LinearLayout>

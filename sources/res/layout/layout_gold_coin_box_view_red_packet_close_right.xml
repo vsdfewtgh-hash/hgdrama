@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/close_container" android:layout_width="24.0dp" android:layout_height="wrap_content">
+        <ImageView android:id="@id/close_iv_red_packet_close" android:paddingTop="5.0dp" android:paddingBottom="12.0dp" android:layout_width="24.0dp" android:layout_height="29.0dp" android:src="@drawable/gold_coin_box_red_packet_close" android:paddingStart="6.0dp" android:paddingEnd="6.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/close_red_packet_container" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/close_iv_red_packet_close">
+            <ImageView android:id="@id/bg_red_packet" android:layout_width="24.0dp" android:layout_height="48.0dp" android:layout_marginTop="9.0dp" android:src="@drawable/bg_gold_box_close_right" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="@id/iv_red_packet" />
+            <ImageView android:id="@id/iv_red_packet" android:layout_width="18.0dp" android:layout_height="19.0dp" android:src="@drawable/iv_gold_box_close_redpacket_right" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/color_FA6725" android:gravity="center" android:id="@id/tv_red_packet" android:layout_width="14.0dp" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" android:text="@string/polaris" app:layout_constraintBottom_toBottomOf="@id/bg_red_packet" app:layout_constraintEnd_toEndOf="@id/bg_red_packet" app:layout_constraintStart_toStartOf="@id/bg_red_packet" app:layout_constraintTop_toBottomOf="@id/iv_red_packet" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

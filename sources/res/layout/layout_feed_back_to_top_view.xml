@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/card_view" android:layout_width="106.0dp" android:layout_height="36.0dp" app:cardBackgroundColor="@color/skin_color_bg_card_ff_light"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/fqbase_sp_14" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:layout_gravity="end|center" android:id="@id/back_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bookshelf_feed_back_to_top" android:layout_marginEnd="34.0dp" />
+    <ImageView android:layout_gravity="center" android:id="@id/back_iv" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/icon_back_to_top_arrow" android:scaleType="fitXY" android:layout_marginStart="29.0dp" app:skinTintColor="@color/skin_color_black_dark" />
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fqreader_status_item_view_0" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp">
+        <TextView android:textSize="12.0sp" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fqreader_biz_minus" />
+        <ImageView android:id="@id/tips_image" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@null" android:layout_marginStart="4.0dp" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp">
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:id="@id/content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fqreader_biz_minus" android:layout_marginEnd="2.0dp" />
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:id="@id/unit" android:paddingTop="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fqreader_biz_minus" />
+    </LinearLayout>
+    <TextView android:textSize="12.0sp" android:ellipsize="none" android:id="@id/sub_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fqreader_biz_minus" android:singleLine="true" />
+</LinearLayout>

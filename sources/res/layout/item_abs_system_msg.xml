@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="56.0dp" android:paddingEnd="56.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.blurview.BlurView android:layout_gravity="center_horizontal" android:id="@id/time_blur_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" app:blurOverlayColor="@color/color_333333_30">
+        <TextView android:textSize="12.0sp" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/time_text" android:paddingLeft="8.0dp" android:paddingTop="4.0dp" android:paddingRight="8.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+    </com.dragon.read.widget.blurview.BlurView>
+    <FrameLayout android:id="@id/msg_container_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" />
+</LinearLayout>

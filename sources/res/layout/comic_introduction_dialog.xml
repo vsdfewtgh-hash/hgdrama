@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/comicIntroductionDialog" android:background="@color/transparent" android:layout_width="312.0dp" android:layout_height="514.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/fqbase_bg_common_dialog" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="16.0sp" android:textColor="@color/black" android:gravity="center|top" android:id="@id/comicIntroductionDialogTitle" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" android:text="@string/comic_introduction_title" style="@style/fqbase_BoldText" />
+        <ScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="350.0dp" android:layout_marginTop="12.0dp" android:layout_marginBottom="14.0dp">
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/color_000000_70" android:gravity="start|center" android:id="@id/introductionDialogContent" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/comic_introduction_title" android:isScrollContainer="true" android:layout_marginStart="28.0dp" android:layout_marginEnd="28.0dp" style="@style/normalText" />
+        </ScrollView>
+    </LinearLayout>
+    <ImageButton android:layout_gravity="center" android:id="@id/introductionDialogClose" android:background="@drawable/comic_introduction_close" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginTop="24.0dp" />
+</LinearLayout>

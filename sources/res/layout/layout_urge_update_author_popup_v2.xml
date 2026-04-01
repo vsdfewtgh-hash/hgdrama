@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="70.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/layout_card" android:background="@drawable/fqbase_bg_rectangle_radius_8" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="70.0dp">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/layout_content" android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.cardview.widget.CardView android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardBackgroundColor="@color/transparent" app:cardCornerRadius="8.0dp" app:cardElevation="0.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <ImageView android:id="@id/img_decoration" android:layout_width="38.0dp" android:layout_height="60.0dp" android:src="@drawable/img_urge_update_author_popup_decoration" android:translationY="-6.5dp" />
+            </androidx.cardview.widget.CardView>
+            <com.facebook.drawee.view.SimpleDraweeView android:id="@id/img_avatar" android:layout_width="44.0dp" android:layout_height="44.0dp" android:layout_marginStart="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:roundAsCircle="true" app:roundingBorderColor="@color/color_000000_06" app:roundingBorderPadding="0.5dp" app:roundingBorderWidth="0.5dp" />
+            <TextView android:textSize="12.0sp" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:singleLine="true" android:layout_marginStart="8.0dp" android:layout_marginEnd="16.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/img_avatar" app:layout_constraintTop_toTopOf="parent" />
+            <TextView android:textSize="14.0sp" android:ellipsize="end" android:id="@id/tv_response" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:singleLine="true" android:layout_marginEnd="16.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="@id/tv_name" app:layout_constraintTop_toBottomOf="@id/tv_name" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <ImageView android:layout_gravity="bottom" android:id="@id/iv_arrow" android:visibility="gone" android:layout_width="11.0dp" android:layout_height="6.0dp" android:layout_marginBottom="-6.0dp" android:src="@drawable/ic_urge_tip_arrow" />
+    </FrameLayout>
+</merge>

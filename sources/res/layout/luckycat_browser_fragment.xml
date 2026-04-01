@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:id="@id/ss_htmlprogessbar" android:visibility="visible" android:layout_width="match_parent" android:layout_height="2.0dp" android:max="100" android:indeterminateOnly="false" android:progressDrawable="@drawable/polaris_progress_bar" android:layout_alignParentTop="true" />
+</RelativeLayout>

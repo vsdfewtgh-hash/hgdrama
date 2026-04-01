@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/icon_publish_work_entrance_background" />
+    <item android:drawable="@drawable/icon_publish_work_entrance_foreground" />
+</layer-list>

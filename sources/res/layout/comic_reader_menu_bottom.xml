@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="bottom" android:orientation="horizontal" android:id="@id/comicNavTab" android:background="@color/transparent" android:paddingTop="5.0dp" android:layout_width="match_parent" android:layout_height="49.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/comicCatalogParent" android:background="@color/transparent" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginBottom="2.0dp" android:layout_weight="1.0">
+        <ImageView android:layout_gravity="center" android:id="@id/comicCatalogIcon" android:background="@drawable/icon_headlines_n_v2" android:layout_width="24.0dp" android:layout_height="24.0dp" android:contentDescription="@string/catalog" />
+        <TextView android:textSize="@dimen/fqbase_sp_10" android:textColor="@color/black" android:gravity="center" android:layout_gravity="center" android:id="@id/comicCatalogText" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/catalog" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/comicDayModeParent" android:background="@color/transparent" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginBottom="2.0dp" android:layout_weight="1.0">
+        <ImageView android:layout_gravity="center" android:id="@id/comicDayModeIcon" android:background="@drawable/fqbase_icon_moon_black_v2" android:layout_width="24.0dp" android:layout_height="24.0dp" />
+        <TextView android:textSize="@dimen/fqbase_sp_10" android:textColor="@color/black" android:layout_gravity="center" android:id="@id/comicDayModeText" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/comic_night" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/comicSettingParent" android:background="@color/transparent" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginBottom="2.0dp" android:layout_weight="1.0">
+        <ImageView android:layout_gravity="center" android:id="@id/comicSettingIcon" android:background="@drawable/comic_icon_settings_n_v2" android:layout_width="24.0dp" android:layout_height="24.0dp" android:contentDescription="@string/setting" />
+        <TextView android:textSize="@dimen/fqbase_sp_10" android:textColor="@color/black" android:gravity="center" android:layout_gravity="center" android:id="@id/comicSettingText" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="50.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:layout_gravity="center" android:id="@id/loading_view" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" android:indeterminateOnly="true" android:indeterminateDrawable="@drawable/skin_progressbar_light" android:indeterminateBehavior="repeat" />
+    <TextView android:textSize="12.0dp" android:textColor="@color/color_000000" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_reply_more" android:layout_width="wrap_content" android:layout_height="match_parent" android:drawablePadding="5.0dp" style="@style/fqbase_BoldText" />
+</FrameLayout>

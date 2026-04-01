@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/chase_notification_divider" android:layout_width="1.0dp" android:layout_height="8.0dp" />
+    <TextView android:textSize="@dimen/fqbase_sp_12" android:id="@id/chase_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:layout_marginBottom="2.0dp" android:text="@string/updates_notification" android:includeFontPadding="false" android:layout_marginStart="8.0dp" />
+    <com.dragon.read.widget.SwitchButtonV2 android:id="@id/chase_btn" android:layout_width="20.0dp" android:layout_height="11.0dp" android:layout_marginStart="4.0dp" />
+</merge>

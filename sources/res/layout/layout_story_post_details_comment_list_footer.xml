@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root_view" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/layout_bottom_publish" android:visibility="gone" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="@dimen/layout_bottom_publish_height" app:layout_constraintStart_toStartOf="parent">
+        <ImageView android:id="@id/img_more_footer" android:padding="2.0dp" android:visibility="gone" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/global_more24" android:scaleType="fitCenter" android:layout_marginEnd="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:skinTintColor="@color/skin_color_black_dark" />
+        <com.dragon.read.social.ui.InteractiveButton android:id="@id/interactive_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="12.0dp" app:interactiveButtonStyle="0" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/img_more_footer" app:layout_constraintTop_toTopOf="parent" app:layout_goneMarginEnd="16.0dp" />
+        <com.dragon.read.social.ui.CommentPublishView android:id="@id/comment_publish_view" android:layout_width="0.0dp" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/interactive_button" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ViewStub android:id="@id/layout_bottom_ugc_story_stub" android:visibility="gone" android:layout="@layout/layout_ugc_story_details_bottom" android:layout_width="match_parent" android:layout_height="@dimen/layout_bottom_publish_height" />
+    <Space android:id="@id/layout_bottom_publish_space" android:layout_width="match_parent" android:layout_height="@dimen/post_bottom_publish_space_height" />
+</LinearLayout>

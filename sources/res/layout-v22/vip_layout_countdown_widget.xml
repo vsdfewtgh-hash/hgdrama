@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/hour" android:background="@drawable/vip_shape_countdown_widget_bg" android:layout_width="18.0dp" android:layout_height="18.0dp">
+        <TextView android:textSize="11.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/tv_hour" android:layout_width="18.0dp" android:layout_height="17.0dp" style="@style/fqbase_BoldText" />
+    </FrameLayout>
+    <TextView android:textSize="11.0sp" android:textColor="@color/black" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:layout_marginRight="2.0dp" android:layout_marginBottom="1.0dp" android:text="@string/vip_colon" android:layout_marginHorizontal="2.0dp" />
+    <FrameLayout android:id="@id/minute" android:background="@drawable/vip_shape_countdown_widget_bg" android:layout_width="18.0dp" android:layout_height="18.0dp">
+        <TextView android:textSize="11.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/tv_minute" android:layout_width="18.0dp" android:layout_height="17.0dp" style="@style/fqbase_BoldText" />
+    </FrameLayout>
+    <TextView android:textSize="11.0sp" android:textColor="@color/black" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:layout_marginRight="2.0dp" android:layout_marginBottom="1.0dp" android:text="@string/vip_colon" android:layout_marginHorizontal="2.0dp" />
+    <FrameLayout android:id="@id/second" android:background="@drawable/vip_shape_countdown_widget_bg" android:layout_width="18.0dp" android:layout_height="18.0dp">
+        <TextView android:textSize="11.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/tv_second" android:layout_width="18.0dp" android:layout_height="17.0dp" style="@style/fqbase_BoldText" />
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.ScaleBookCover android:layout_gravity="bottom" android:id="@id/cover3" android:layout_width="52.0dp" android:layout_height="78.0dp" android:layout_marginBottom="1.0dp" android:layout_marginStart="36.0dp" app:roundedCornerRadius="4.0dp" app:shadow_width="5.0dp" />
+    <com.dragon.read.widget.ScaleBookCover android:layout_gravity="bottom" android:id="@id/cover2" android:layout_width="58.0dp" android:layout_height="87.0dp" android:layout_marginStart="18.0dp" app:roundedCornerRadius="4.0dp" app:shadow_width="6.0dp" />
+    <com.dragon.read.widget.ScaleBookCover android:id="@id/cover1" android:layout_width="64.0dp" android:layout_height="96.0dp" app:roundedCornerRadius="4.0dp" app:shadow_width="6.0dp">
+        <TextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/color_FFFFFF" android:gravity="start|bottom" android:layout_gravity="bottom" android:id="@id/card_book_score" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="36.0dp" android:layout_marginBottom="6.0dp" android:paddingStart="4.0dp" />
+    </com.dragon.read.widget.ScaleBookCover>
+</FrameLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.bubblelayout.BubbleLayout android:id="@id/bubble_layout" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="14.0dp" app:bvBackgroundColor="@color/skin_color_bg_dialog_ff_light" app:bvCornerRadius="4.0dp" app:maskColor="@color/skin_dark_mask_default" app:triangleGravity="top" app:triangleHeight="9.0dp" app:trianglePaddingPercent="0.88" app:triangleWidth="14.0dp">
+        <com.dragon.read.pages.bookshelf.PopupMenuItem android:id="@id/btn_privacy_set" android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" app:menu_icon="@drawable/skin_icon_privacy_black_light" app:menu_icon_height="18.0dp" app:menu_icon_width="18.0dp" app:menu_text="@string/privacy_settings" />
+    </com.dragon.read.widget.bubblelayout.BubbleLayout>
+</LinearLayout>

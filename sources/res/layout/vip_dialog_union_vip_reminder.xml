@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:id="@id/fl_vip_reminder_bg" android:background="@drawable/fqbase_bg_rectangle_radius_8_white" android:layout_width="280.0dp" android:layout_height="323.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_vip_reminder_header_bg" android:layout_width="match_parent" android:layout_height="140.0dp" android:src="@drawable/vip_reminder_dialog_top_header_default" android:scaleType="fitXY" />
+    <ImageView android:layout_gravity="end|top" android:id="@id/close" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginTop="12.0dp" android:src="@drawable/icon_close_white" android:scaleType="fitXY" android:layout_marginEnd="12.0dp" />
+    <TextView android:textSize="18.0sp" android:textColor="@color/skin_color_black_light" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="164.0dp" android:text="@string/reminder_note_title" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_000000_70_light" android:layout_gravity="center_horizontal" android:id="@id/tv_vip_reminder_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="200.0dp" android:text="@string/reminder_note_desc" android:layout_marginStart="28.0dp" android:layout_marginEnd="28.0dp" />
+    <View android:layout_gravity="bottom" android:background="@color/skin_color_gray_08_light" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginBottom="54.0dp" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/skin_color_FA6725_light" android:layout_gravity="center|bottom" android:id="@id/button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="@string/look_now" />
+</FrameLayout>

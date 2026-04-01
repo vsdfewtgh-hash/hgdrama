@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/bg_short_series_catalog_layer" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="40.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleImageView android:id="@id/left_iv" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/short_series_end_recommend_fire" />
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/content_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/related_hot_series" />
+    <Space android:id="@id/empty_space" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleImageView android:id="@id/more_series_arrow" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/single_next" />
+</LinearLayout>

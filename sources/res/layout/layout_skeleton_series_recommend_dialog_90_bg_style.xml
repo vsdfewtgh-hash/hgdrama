@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="162.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.component.shortvideo.impl.seriesdetail.recommend.SkeletonExtendView android:id="@id/view1" android:background="@drawable/skin_bg_skeleton_radius_8_gray_03_light" android:layout_width="90.0dp" android:layout_height="126.0dp" app:largeWidth="true" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.dragon.read.component.shortvideo.impl.seriesdetail.recommend.SkeletonExtendView android:id="@id/view2" android:background="@drawable/skin_bg_skeleton_radius_4_gray_03_light" android:layout_width="90.0dp" android:layout_height="12.0dp" android:layout_marginTop="8.0dp" app:largeWidth="true" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/view1" />
+    <com.dragon.read.component.shortvideo.impl.seriesdetail.recommend.SkeletonExtendView android:background="@drawable/skin_bg_skeleton_radius_4_gray_03_light" android:layout_width="45.0dp" android:layout_height="12.0dp" android:layout_marginTop="4.0dp" app:largeWidth="true" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/view2" />
+</androidx.constraintlayout.widget.ConstraintLayout>

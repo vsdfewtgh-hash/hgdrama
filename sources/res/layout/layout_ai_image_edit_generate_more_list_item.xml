@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="90.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/color_gray_10" android:layout_width="0.5dp" android:layout_height="36.0dp" android:layout_marginEnd="12.0dp" />
+    <FrameLayout android:id="@id/edit_image_generate_more_card" android:layout_width="64.0dp" android:layout_height="90.0dp">
+        <com.dragon.community.common.ui.scale.CSSScaleTextView android:textSize="12.0sp" android:gravity="center" android:layout_gravity="center" android:id="@id/edit_image_generate_more" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/edit_image_generate_more" />
+    </FrameLayout>
+</LinearLayout>

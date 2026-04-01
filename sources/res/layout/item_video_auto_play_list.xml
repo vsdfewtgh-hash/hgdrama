@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionConstraintLayout android:orientation="vertical" android:id="@id/root" android:tag="layout/item_video_auto_play_list_0" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/video_view_container" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardCornerRadius="@dimen/book_mall_video_auto_play_item_corner_radius" app:cardElevation="0.0dp">
+        <com.dragon.read.novelvideo.SimpleVideoView android:id="@id/video_view" android:layout_width="@dimen/book_mall_video_auto_play_item_width" android:layout_height="@dimen/book_mall_video_auto_play_item_height" />
+        <FrameLayout android:id="@id/video_view_cover_container" android:layout_width="@dimen/book_mall_video_auto_play_item_width" android:layout_height="@dimen/book_mall_video_auto_play_item_height" />
+        <View android:layout_gravity="center" android:id="@id/video_view_middle_line" android:background="@color/white" android:visibility="gone" android:layout_width="@dimen/book_mall_video_auto_play_item_width" android:layout_height="2.0dp" />
+    </androidx.cardview.widget.CardView>
+    <View android:id="@id/video_view_calc" android:layout_width="@dimen/book_mall_video_auto_play_item_width" android:layout_height="@dimen/book_mall_video_auto_play_item_height" app:layout_constraintBottom_toBottomOf="@id/video_view_container" app:layout_constraintEnd_toEndOf="@id/video_view_container" app:layout_constraintStart_toStartOf="@id/video_view_container" app:layout_constraintTop_toTopOf="@id/video_view_container" />
+    <LinearLayout android:orientation="vertical" android:id="@id/tv_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="17.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/video_view_container">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_FF000000_light" android:ellipsize="end" android:id="@id/title_tv" android:layout_width="80.0dp" android:layout_height="wrap_content" android:maxLines="1" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:ellipsize="end" android:id="@id/sub_title_tv" android:layout_width="80.0dp" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:lines="1" />
+    </LinearLayout>
+</com.bytedance.article.common.impression.ImpressionConstraintLayout>

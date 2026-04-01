@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.component.biz.impl.ui.EcSkinFrameLayout android:id="@id/fl_skin_container" android:tag="layout/holder_book_ecom_product_area_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_container" android:background="@drawable/skin_bg_card_radius_8_light" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="16.0dp" android:layout_marginHorizontal="16.0dp">
+            <com.dragon.read.base.basescale.ScaleSimpleDraweeView android:id="@id/iv_card_title" android:layout_width="wrap_content" android:layout_height="14.0dp" />
+            <com.dragon.read.widget.RoundedTextView android:textSize="9.0sp" android:textColor="@color/skin_ec_style_new_color_light" android:id="@id/tv_card_desc" android:background="@color/skin_ec_style_new_color_10_light" android:paddingLeft="4.0dp" android:paddingTop="2.0dp" android:paddingRight="4.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dp" android:paddingHorizontal="4.0dp" android:paddingVertical="2.0dp" app:roundedRadius="2.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" android:layout_marginVertical="8.0dp">
+            <FrameLayout android:orientation="vertical" android:id="@id/fl_item_left" android:layout_width="66.0dp" android:layout_height="wrap_content">
+                <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="start" android:id="@id/iv_item_icon_left" android:layout_width="62.0dp" android:layout_height="62.0dp" android:layout_marginStart="4.0dp" app:placeholderImage="@null" app:placeholderImageScaleType="fitXY" app:roundedCornerRadius="6.0dp" />
+                <com.dragon.read.widget.RoundedTextView android:textSize="8.0sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:layout_gravity="start|bottom" android:id="@id/tv_item_desc_left" android:background="@color/skin_ec_style_new_color_light" android:paddingLeft="4.0dp" android:paddingRight="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="14.0dp" android:maxLines="1" android:paddingHorizontal="4.0dp" app:isDisableScale="true" app:roundedRadius="2.0dp" />
+            </FrameLayout>
+            <FrameLayout android:orientation="vertical" android:id="@id/fl_item_right" android:layout_width="66.0dp" android:layout_height="wrap_content">
+                <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="start" android:id="@id/iv_item_icon_right" android:layout_width="62.0dp" android:layout_height="62.0dp" android:layout_marginStart="4.0dp" app:placeholderImage="@null" app:placeholderImageScaleType="fitXY" app:roundedCornerRadius="6.0dp" />
+                <com.dragon.read.widget.RoundedTextView android:textSize="8.0sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:layout_gravity="start|bottom" android:id="@id/tv_item_desc_right" android:background="@color/skin_ec_style_new_color_light" android:paddingLeft="4.0dp" android:paddingRight="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="14.0dp" android:maxLines="1" android:paddingHorizontal="4.0dp" app:isDisableScale="true" app:roundedRadius="2.0dp" />
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+</com.dragon.read.component.biz.impl.ui.EcSkinFrameLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_width="match_parent" android:layout_height="150.0dp" android:src="@drawable/aboutme_img_logo" />
+    <TextView android:textSize="20.0sp" android:textStyle="bold" android:gravity="center" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/teen_mode_introduce" />
+    <TextView android:paddingLeft="25.0dp" android:paddingRight="25.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/teen_mode_content" android:singleLine="false" />
+    <Button android:textSize="18.0sp" android:textColor="@color/colorPrimary" android:gravity="center" android:id="@id/setting_password" android:background="@drawable/fqbase_shape_login_button_bg" android:paddingTop="11.0dp" android:paddingBottom="11.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:layout_marginTop="40.0dp" android:layout_marginRight="40.0dp" android:text="@string/open_teen_mode" />
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/book_cover_style_base_layout" android:background="@null" android:paddingBottom="11.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/book_cover_style_radius_layout" android:clipChildren="false" android:clipToPadding="false" android:layout_width="0.0dp" android:layout_height="match_parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintWidth_percent="@dimen/bookshelf_new_cover_left_percent">
+        <FrameLayout android:id="@id/book_cover_style_content_layout" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/left_shadow" android:layout_width="match_parent" android:layout_height="match_parent" app:placeholderImage="@drawable/fqbase_bookshelf_cover_shadow_left" app:placeholderImageScaleType="fitXY" />
+        <View android:id="@id/select_shadow" android:background="@drawable/fqbase_bg_bookshelf_item_shadow" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.3" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

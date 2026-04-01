@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/divider_line" android:background="@drawable/skin_divide_audio_detail_catalog_light" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <TextView android:textSize="13.0dp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/volume_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="8.0dp" android:maxLines="2" android:includeFontPadding="true" android:layout_marginStart="20.0dp" />
+</LinearLayout>

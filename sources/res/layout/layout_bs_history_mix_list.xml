@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/mix_history_root_view" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/history_empty_layout" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_color_gray_40_light" android:id="@id/error_text_notification" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="80.0dp" android:text="@string/bookshelf_no_book" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/import_book_from_device_btn" android:background="@drawable/skin_bg_drawable_gray_button_light" android:visibility="gone" android:layout_width="103.0dp" android:layout_height="36.0dp" android:layout_marginTop="20.0dp" android:text="@string/load_local_book" android:layout_marginEnd="16.0dp" />
+            <com.dragon.read.widget.brandbutton.BrandTextButton android:textSize="14.0sp" android:textColor="@color/skin_color_white_light" android:gravity="center" android:id="@id/go_book_mall_btn" android:layout_width="103.0dp" android:layout_height="36.0dp" android:layout_marginTop="20.0dp" android:text="@string/go_to_bookstore_for_book" app:brandStyleType="@integer/fqbase_brand_pure" app:buttonCornerRadius="20.0dp" app:buttonScaled="true" app:x2c_textColor="@color/skin_color_white_light" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:background="@color/skin_color_gray_06_light" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="80.0dp" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:id="@id/tv_recent_read" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recent_read_books" />
+        <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="end|center" android:id="@id/btn_close" android:layout_width="32.0dp" android:layout_height="12.0dp" android:src="@drawable/history_close" android:scaleType="fitXY" android:paddingStart="20.0dp" app:skinTintColor="@color/skin_color_gray_30_dark" app:skinTintLightColor="@color/skin_color_gray_40_light" />
+    </FrameLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_recent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/tv_go_history" android:paddingTop="12.0dp" android:paddingBottom="30.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_40_light" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/go_history_read_more" />
+        <ImageView android:layout_width="6.0dp" android:layout_height="11.0dp" android:src="@drawable/icon_bs_next" android:layout_marginStart="4.0dp" app:skinTintColor="@color/skin_color_gray_40_dark" app:skinTintLightColor="@color/skin_color_gray_40_light" />
+    </LinearLayout>
+</LinearLayout>

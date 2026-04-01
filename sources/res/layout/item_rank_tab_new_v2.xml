@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.brandbutton.BrandContainerLayout android:paddingLeft="14.0dp" android:paddingRight="14.0dp" android:layout_width="wrap_content" android:layout_height="30.0dp" app:brandStyleType="@integer/fqbase_brand_gradient" app:unselectedColor="@color/skin_color_gray_03_light"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="end|center" android:id="@id/bg_audio" android:layout_width="36.0dp" android:layout_height="30.0dp" android:src="@drawable/fqbase_bg_rank_category_all" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:layout_gravity="center" android:id="@id/name_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</com.dragon.read.widget.brandbutton.BrandContainerLayout>

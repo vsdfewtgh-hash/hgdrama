@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="30.0dp" android:width="58.0dp" android:viewportWidth="58.0" android:viewportHeight="30.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M0 0H58V30H0V0Z" />
+        <group android:pivotX="29.0" android:pivotY="15.0" android:scaleX="2.0" android:scaleY="16.604" android:translateX="0.03" android:translateY="-3.651">
+            <path android:fillColor="@drawable/$skin_widget_tag_filter_right_shadow_2_light__0" android:pathData="M0 0V30H58V0" />
+        </group>
+    </group>
+</vector>

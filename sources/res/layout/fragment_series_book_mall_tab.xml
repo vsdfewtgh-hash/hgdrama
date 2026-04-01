@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.component.shortvideo.impl.v2.widget.PullToRefreshDetectLayout android:id="@id/root_view" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.component.shortvideo.impl.v2.SingleViewPager2Container android:id="@id/view_pager_container" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.viewpager2.widget.ViewPager2 android:orientation="vertical" android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:layout_gravity="left|bottom" android:id="@id/left_clip_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/left_clip" />
+        <ImageView android:layout_gravity="right|bottom" android:id="@id/right_clip_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/right_clip" />
+        <View android:id="@id/mask_view" android:background="@drawable/series_book_mall_top_mask" android:layout_width="match_parent" android:layout_height="108.0dp" />
+        <RelativeLayout android:id="@id/load_layout" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ViewStub android:id="@id/animation_container" android:layout="@layout/view_stub_animation_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/refresh_layout" android:layout_width="wrap_content" android:layout_height="22.0dp">
+            <TextView android:theme="@style/fqbase_BoldText" android:textSize="16.0sp" android:textColor="@color/color_white" android:id="@id/refresh_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pull_to_refresh_content" />
+            <com.airbnb.lottie.LottieAnimationView android:id="@id/refresh_icon" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginStart="8.0dp" />
+        </LinearLayout>
+    </com.dragon.read.component.shortvideo.impl.v2.SingleViewPager2Container>
+</com.dragon.read.component.shortvideo.impl.v2.widget.PullToRefreshDetectLayout>

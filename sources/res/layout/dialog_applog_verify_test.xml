@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <CheckBox android:id="@id/force_filter" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="强制过滤DemandId" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp">
+        <TextView android:textSize="16.0sp" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="用户:" />
+        <TextView android:textSize="16.0sp" android:id="@id/nameText" android:padding="5.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="user1" android:layout_weight="1.0" />
+        <EditText android:textSize="16.0sp" android:id="@id/nameEdit" android:padding="5.0dp" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:textSize="16.0sp" android:id="@id/nameModify" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="修改" />
+        <TextView android:textSize="16.0sp" android:id="@id/nameConfirm" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="确认" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/appplog_verify_recycler_view" android:visibility="visible" android:layout_width="match_parent" android:layout_height="300.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" />
+    <Button android:id="@id/btn_clear" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="清理数据" />
+</LinearLayout>

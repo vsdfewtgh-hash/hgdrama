@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="@string/special_parent_one_four" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.recyclerview.ScrollerRecyclerView android:id="@id/rv_note" android:layout_width="match_parent" android:layout_height="match_parent" app:fastScrollVerticalThumbDrawable="@drawable/fqreader_selector_scroller_thumb" app:fastScrollVerticalTrackDrawable="@drawable/fqreader_selector_scroller_track" />
+    <com.dragon.read.reader.bookmark.person.view.NoteErrorView android:id="@id/empty_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.read.widget.DragonLoadingFrameLayout android:id="@id/loading_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

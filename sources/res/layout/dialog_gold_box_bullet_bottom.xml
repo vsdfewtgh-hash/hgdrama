@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.RoundCornerFrameLayout android:id="@id/rl_root" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" app:fqbase_topLeftRadius="16.0dp" app:fqbase_topRightRadius="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/fl_container" android:background="@color/color_F6F6F6" android:layout_width="match_parent" android:layout_height="match_parent" />
+</com.dragon.read.widget.RoundCornerFrameLayout>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/background" android:background="@drawable/bg_app_widget_welfare_task_right_angle" android:paddingTop="14.0dp" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="14.0dp" android:paddingEnd="14.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/iv_app_logo" android:layout_width="wrap_content" android:layout_height="0.0dp" android:src="@drawable/icon_app_widget_welfare_task_logo" android:adjustViewBounds="true" android:layout_weight="14.0" />
+        <TextView android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_weight="8.0" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="94.0">
+            <RelativeLayout android:id="@id/ry_widget_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_centerHorizontal="true">
+                <TextView android:textSize="14.0dp" android:textColor="@color/color_FFFFFF_70" android:id="@id/tv_no_information" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_widget_no_information" android:layout_centerInParent="true" android:fontFamily="mipro-medium" />
+                <RelativeLayout android:id="@id/ry_not_login" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <RelativeLayout android:gravity="center" android:layout_gravity="center_vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <ImageView android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/image_app_widget_welfare_task_ball" android:adjustViewBounds="true" />
+                        <TextView android:textSize="13.0dp" android:textColor="@color/appwidget_welfare_task_login_text" android:id="@id/tv_not_login" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_widget_welfare_task_login_and_earn" android:layout_centerInParent="true" android:fontFamily="mipro-bold" />
+                    </RelativeLayout>
+                </RelativeLayout>
+                <RelativeLayout android:id="@id/ry_one_ball_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <RelativeLayout android:layout_gravity="center_vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <ImageView android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/image_app_widget_welfare_task_ball" android:adjustViewBounds="true" />
+                        <LinearLayout android:orientation="vertical" android:id="@id/one_ball_task_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                            <LinearLayout android:orientation="horizontal" android:id="@id/ly_one_ball_task_1_top" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_one_ball_task_1_reward" android:padding="2.0dp" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+                                <TextView android:textSize="16.0dp" android:textColor="@color/appwidget_welfare_task_text" android:layout_gravity="center_vertical" android:id="@id/tv_one_ball_task_1_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="mipro-bold" />
+                                <TextView android:textSize="13.0dp" android:textColor="@color/appwidget_welfare_task_text" android:layout_gravity="center_vertical" android:id="@id/tv_one_ball_task_1_title_v2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="mipro-bold" />
+                            </LinearLayout>
+                            <TextView android:textSize="12.0dp" android:textColor="@color/appwidget_welfare_task_text" android:layout_gravity="center_horizontal" android:id="@id/tv_one_ball_task_1_sub_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:fontFamily="mipro-medium" />
+                            <TextView android:textSize="14.0dp" android:textColor="@color/appwidget_welfare_task_text" android:layout_gravity="center" android:id="@id/tv_one_ball_task_1_center_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="mipro-bold" />
+                        </LinearLayout>
+                    </RelativeLayout>
+                </RelativeLayout>
+                <RelativeLayout android:id="@id/ry_two_ball_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                        <RelativeLayout android:id="@id/ry_two_ball_task_1_container" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="16.0">
+                            <ImageView android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/image_app_widget_welfare_task_ball" android:adjustViewBounds="true" />
+                            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                                <LinearLayout android:orientation="horizontal" android:id="@id/ly_two_ball_task_1_top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                                    <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_two_ball_task_1_reward" android:visibility="gone" android:layout_width="14.0dp" android:layout_height="14.0dp" />
+                                    <TextView android:textSize="14.0dp" android:textColor="@color/appwidget_welfare_task_text" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_two_ball_task_1_title" android:layout_width="wrap_content" android:layout_height="20.0dp" android:fontFamily="mipro-demibold" android:layout_marginStart="2.0dp" />
+                                    <TextView android:textSize="10.0dp" android:textColor="@color/appwidget_welfare_task_text" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/tv_two_ball_task_1_title_v2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:fontFamily="mipro-semibold" android:textFontWeight="600" />
+                                </LinearLayout>
+                                <TextView android:textSize="9.0dp" android:textColor="@color/appwidget_welfare_task_text" android:id="@id/tv_two_ball_task_1_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:layout_below="@id/ly_two_ball_task_1_top" android:layout_centerInParent="true" android:fontFamily="mipro-demibold" />
+                                <TextView android:textSize="14.0dp" android:textColor="@color/appwidget_welfare_task_text" android:id="@id/tv_two_ball_task_1_center_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:fontFamily="mipro-demibold" android:textFontWeight="600" />
+                            </RelativeLayout>
+                        </RelativeLayout>
+                        <TextView android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="13.0" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                        <TextView android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="15.0" />
+                        <RelativeLayout android:layout_gravity="end|bottom" android:id="@id/ry_two_ball_task_2_container" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="14.0">
+                            <ImageView android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/image_app_widget_welfare_task_ball" android:adjustViewBounds="true" />
+                            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                                <LinearLayout android:orientation="horizontal" android:id="@id/ly_two_ball_task_2_top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                                    <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_two_ball_task_2_reward" android:padding="1.0dp" android:visibility="gone" android:layout_width="14.0dp" android:layout_height="14.0dp" android:fontFamily="mipro-medium" />
+                                    <TextView android:textSize="14.0dp" android:textColor="@color/appwidget_welfare_task_text" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_two_ball_task_2_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="20.0dp" android:fontFamily="mipro-demibold" android:layout_marginStart="2.0dp" />
+                                    <TextView android:textSize="10.0dp" android:textColor="@color/appwidget_welfare_task_text" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/tv_two_ball_task_2_title_v2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:fontFamily="mipro-semibold" android:textFontWeight="600" />
+                                </LinearLayout>
+                                <TextView android:textSize="9.0dp" android:textColor="@color/appwidget_welfare_task_text" android:id="@id/tv_two_ball_task_2_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:layout_below="@id/ly_two_ball_task_2_top" android:layout_centerHorizontal="true" android:fontFamily="mipro-demibold" />
+                                <TextView android:textSize="14.0dp" android:textColor="@color/appwidget_welfare_task_text" android:id="@id/tv_two_ball_task_2_center_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:fontFamily="mipro-demibold" android:textFontWeight="600" />
+                            </RelativeLayout>
+                        </RelativeLayout>
+                    </LinearLayout>
+                </RelativeLayout>
+            </RelativeLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</RelativeLayout>

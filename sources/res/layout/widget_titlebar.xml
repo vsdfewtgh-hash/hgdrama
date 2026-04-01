@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/fqbase_sp_17" android:textColor="@color/skin_color_black_light" android:gravity="center_vertical" android:layout_gravity="left|center" android:id="@id/title_bar_left" android:paddingLeft="20.0dp" android:paddingTop="11.0dp" android:paddingRight="20.0dp" android:paddingBottom="11.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:x2c_textColor="@color/skin_color_black_light" />
+        <TextView android:textSize="@dimen/fqbase_sp_17" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/title_bar_title" android:paddingTop="11.0dp" android:paddingBottom="11.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="75.0dp" android:layout_marginRight="75.0dp" android:maxLines="1" app:x2c_textColor="@color/skin_color_black_light" />
+        <TextView android:textSize="@dimen/fqbase_sp_17" android:textColor="@color/skin_color_black_light" android:gravity="center_vertical" android:layout_gravity="right|center" android:id="@id/title_bar_right" android:paddingLeft="20.0dp" android:paddingTop="11.0dp" android:paddingBottom="11.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="20.0dp" app:x2c_textColor="@color/skin_color_black_light" />
+    </FrameLayout>
+    <View android:id="@id/title_bar_shadow" android:background="@drawable/fqbase_outline" android:visibility="gone" android:layout_width="match_parent" android:layout_height="53.0dp" />
+</FrameLayout>

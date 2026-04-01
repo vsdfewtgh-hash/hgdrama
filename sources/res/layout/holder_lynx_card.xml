@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.component.biz.impl.hybrid.ui.PredictHeightLayout android:id="@id/predict_height_layout" android:tag="layout/holder_lynx_card_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.pages.bullet.LynxCardView android:id="@id/lynx_view" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</com.dragon.read.component.biz.impl.hybrid.ui.PredictHeightLayout>

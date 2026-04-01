@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="44.0dp">
+        <ImageView android:id="@id/close" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="60.0dp" android:layout_height="match_parent" android:src="@drawable/fqbase_icon_web_close" android:paddingStart="20.0dp" android:paddingEnd="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#000000" android:ellipsize="end" android:gravity="center" android:id="@id/title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:lines="1" android:layout_marginEnd="60.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/close" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <com.dragon.read.hybrid.webview.ReadingWebView android:id="@id/external_web" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toTopOf="@id/bottom_navigator" app:layout_constraintTop_toBottomOf="@id/title_bar" />
+        <ProgressBar android:id="@id/progress_bar" android:layout_width="match_parent" android:layout_height="2.0dp" android:max="100" style="@style/webview_progress_bar" />
+        <FrameLayout android:id="@id/loading" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.dragon.read.widget.DragonLoadingFrameLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </FrameLayout>
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/bottom_navigator" android:background="#f5fafafa" android:visibility="gone" android:layout_width="match_parent" android:layout_height="50.0dp" android:paddingStart="108.0dp" android:paddingEnd="108.0dp">
+        <ImageView android:id="@id/go_back" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/fqbase_icon_go_back_none_clickable" android:paddingStart="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:id="@id/go_forward" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/fqbase_icon_go_forward_none_clickable" android:paddingEnd="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

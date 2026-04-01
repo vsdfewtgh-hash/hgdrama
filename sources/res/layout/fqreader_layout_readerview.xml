@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.reader.ui.ReaderOverScrollView android:id="@id/over_scroll_view" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" app:bottomOverScroll="148.0dp" app:enableEdgeGlow="false" app:enableOverFling="false" app:frictionFactorX="0.5" app:frictionFactorY="0.5" app:leftOverScroll="164.0dp" app:rightOverScroll="164.0dp" app:topOverScroll="148.0dp">
+        <FrameLayout android:id="@id/frame_pager_container" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.dragon.read.reader.ui.ReaderFramePager android:id="@id/frame_pager" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <include layout="@layout/fqreader_layout_reader_first_final_scroll_tip" />
+            <com.dragon.read.reader.extend.banner.BannerBackgroundView android:layout_gravity="center|bottom" android:id="@id/layout_banner_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="70.0dp" />
+            <com.dragon.read.reader.extend.banner.CoverView android:layout_gravity="center|bottom" android:id="@id/banner_cover" android:visibility="gone" android:layout_width="match_parent" android:layout_height="70.0dp" />
+            <com.dragon.read.reader.page.BottomIndicatorContainer android:layout_gravity="center|bottom" android:id="@id/reader_bottom_indicator_container" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="18.0dp" />
+            <com.dragon.read.ui.menu.search.ReaderSearchStatusLayout android:layout_gravity="bottom" android:id="@id/layout_search_status" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <com.dragon.read.ui.menu.search.ReaderSearchStatusLayoutV2 android:layout_gravity="bottom" android:id="@id/layout_search_status_v2" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </FrameLayout>
+    </com.dragon.read.reader.ui.ReaderOverScrollView>
+</FrameLayout>

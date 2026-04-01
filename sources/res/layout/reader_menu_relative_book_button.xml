@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginBottom="2.0dp" android:scaleType="fitXY" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="@dimen/fqbase_sp_10" android:id="@id/relative_entrance" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/more_relative" android:layout_below="@id/iv_icon" android:layout_centerHorizontal="true" android:textAlignment="center" />
+    <View android:id="@id/new_video_normal_dot" android:visibility="gone" android:layout_width="8.0dp" android:layout_height="8.0dp" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:translationX="8.0dp" />
+    <TextView android:textSize="9.0sp" android:gravity="center" android:id="@id/new_video_text_dot" android:background="@drawable/fqbase_bg_rectangle_radius_8" android:visibility="gone" android:layout_width="26.0dp" android:layout_height="15.0dp" android:text="@string/new_video" android:includeFontPadding="false" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:translationX="16.0dp" />
+</merge>

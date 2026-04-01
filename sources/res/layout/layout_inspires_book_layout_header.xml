@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11.0dp" android:src="@drawable/icon_inspires_book_zoom" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_inspires_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="36.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:theme="@style/BoldText" android:textSize="14.0sp" android:textColor="@color/color_303030" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/free_ad_text_1" android:includeFontPadding="false" />
+        <View android:layout_gravity="center_vertical" android:background="@color/color_D8D8D8" android:layout_width="0.5dp" android:layout_height="13.0dp" android:layout_marginLeft="9.0dp" android:layout_marginRight="9.0dp" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/color_303030" android:layout_gravity="center_vertical" android:id="@id/tv_inspires_left_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+    </LinearLayout>
+    <View android:background="@color/color_E8E8E8" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="27.0dp" android:layout_marginBottom="26.0dp" app:layout_constraintTop_toBottomOf="@id/ll_inspires_top" />
+</androidx.constraintlayout.widget.ConstraintLayout>

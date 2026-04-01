@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.skeletonnew.SkeletonCell android:background="@color/skin_color_bg_card_ff_light" android:layout_width="match_parent" android:layout_height="355.0dp" android:paddingStart="12.0dp" android:paddingEnd="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.03">
+        <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:id="@id/line_1" android:layout_width="match_parent" android:layout_height="12.0dp" android:layout_marginBottom="12.0dp" app:layout_constraintBottom_toTopOf="@id/line_2" />
+        <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:id="@id/line_2" android:layout_width="match_parent" android:layout_height="12.0dp" android:layout_marginBottom="12.0dp" app:layout_constraintBottom_toTopOf="@id/line_3" />
+        <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:id="@id/line_3" android:layout_width="0.0dp" android:layout_height="12.0dp" android:layout_marginBottom="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintWidth_percent="0.5" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.dragon.read.widget.skeletonnew.SkeletonCell>

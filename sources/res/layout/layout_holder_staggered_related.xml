@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionConstraintLayout android:id="@id/container" android:background="@color/skin_color_FAFAFA_light" android:paddingTop="10.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="12.0dp" android:paddingEnd="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/subscribe_layout" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/title_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.dragon.read.widget.BracketEllipsizeTextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:id="@id/subscribe_title" android:layout_width="match_parent" android:layout_height="22.0dp" android:text="@string/search_word_not_found" style="@style/fqbase_BoldText" />
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_70_light" android:id="@id/subscribe_sub_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/subscribe_btn" android:background="@drawable/skin_bg_dialog_icon_ff_light" android:layout_width="match_parent" android:layout_height="32.0dp" android:layout_marginTop="12.0dp">
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/subscribe_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/search_word_add_subscribe" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/pad_fit_text_size_14" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/cell_name" android:layout_width="match_parent" android:layout_height="22.0dp" android:layout_marginTop="12.0dp" android:maxLines="1" android:singleLine="true" app:layout_constraintTop_toBottomOf="@id/subscribe_layout" style="@style/fqbase_BoldText" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/pad_fit_item_divider_4" app:layout_constraintTop_toBottomOf="@id/cell_name" />
+</com.bytedance.article.common.impression.ImpressionConstraintLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.social.ui.SocialRecyclerView android:id="@id/emoji_pager_recycler_view" android:paddingTop="4.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="23.0dp" android:paddingEnd="15.0dp" />
+    <TextView android:textSize="12.0sp" android:gravity="center" android:layout_gravity="bottom" android:id="@id/collection_emoticon_tip" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="20.0dp" android:text="@string/tip_long_press_add_emoticon" />
+    <LinearLayout android:orientation="vertical" android:id="@id/add_emoticon_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.dragon.read.widget.GifShapedSimpleDraweeView android:layout_gravity="center_horizontal" android:id="@id/add_emoticon_btn" android:layout_width="59.0dp" android:layout_height="59.0dp" android:layout_marginTop="42.0dp" android:src="@drawable/icon_add_emoticon" />
+        <TextView android:textSize="16.0sp" android:layout_gravity="center_horizontal" android:id="@id/upload_user_emoticon_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/tip_upload_emoticon" />
+        <TextView android:textSize="12.0sp" android:layout_gravity="center_horizontal" android:id="@id/collection_emoticon_bottom_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/tip_long_press_add_emoticon" />
+    </LinearLayout>
+    <com.dragon.read.widget.DragonLoadingFrameLayout android:layout_gravity="center|top" android:id="@id/loading_view" android:paddingTop="77.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:textSize="14.0sp" android:gravity="center|top" android:id="@id/error_view" android:paddingTop="80.0dp" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/expand_more_fail" />
+</FrameLayout>

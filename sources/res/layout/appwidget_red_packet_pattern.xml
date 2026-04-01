@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="144.0dp" android:layout_height="144.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_widget_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bg_app_widget_red_packet_pattern_style_v2_bg" android:scaleType="fitXY" />
+    <ViewFlipper android:id="@id/vf_animation" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:inAnimation="@null" android:outAnimation="@null" android:flipInterval="100" android:autoStart="true" />
+    <RelativeLayout android:id="@id/ry_red_packet_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/iv_bottom_decor" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/app_widget_red_packet_pattern_bottom" android:layout_alignParentTop="true" />
+        <ImageView android:id="@id/iv_open" android:layout_width="44.0dp" android:layout_height="44.0dp" android:layout_marginTop="84.0dp" android:src="@drawable/app_widget_red_packet_pattern_open" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/iv_logo_v1" android:layout_width="14.0dp" android:layout_height="14.0dp" android:layout_marginBottom="12.0dp" android:src="@drawable/icon_app_widget_red_packet_pattern_app_logo" android:layout_alignParentBottom="true" android:layout_marginEnd="12.0dp" android:layout_alignParentEnd="true" />
+        <TextView android:textSize="14.0dp" android:textStyle="bold" android:textColor="@color/color_FFFFFF" android:id="@id/tv_task_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:layout_centerHorizontal="true" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/tv_task_title" android:layout_centerHorizontal="true">
+            <TextView android:textSize="28.0dp" android:textStyle="bold" android:textColor="@color/color_FFFFFF" android:id="@id/tv_reward_amount" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="12.0dp" android:textStyle="bold" android:textColor="@color/color_FFFFFF" android:id="@id/tv_reward_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:layout_marginStart="2.0dp" />
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/ry_task_info_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/iv_bg_static_task" android:background="@drawable/bg_app_widget_red_packet_pattern_style_v2_logo" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:id="@id/iv_logo_v2" android:layout_width="14.0dp" android:layout_height="14.0dp" android:layout_marginBottom="12.0dp" android:src="@drawable/icon_app_widget_red_packet_pattern_app_logo" android:layout_alignParentBottom="true" android:layout_marginEnd="12.0dp" android:layout_alignParentEnd="true" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true">
+            <TextView android:textSize="14.0dp" android:textColor="@color/color_FFFFFF" android:id="@id/tv_task_1_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginStart="14.0dp" />
+            <TextView android:textSize="28.0dp" android:textStyle="bold" android:textColor="@color/color_FFFFFF" android:id="@id/tv_task_1_sub_title_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:includeFontPadding="false" android:layout_below="@id/tv_task_1_title" android:layout_marginStart="14.0dp" />
+            <TextView android:textSize="14.0dp" android:textColor="@color/color_FFFFFF" android:id="@id/tv_task_1_sub_title_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_alignBaseline="@id/tv_task_1_sub_title_1" android:layout_marginStart="2.0dp" android:layout_toEndOf="@id/tv_task_1_sub_title_1" />
+            <FrameLayout android:id="@id/line" android:background="@color/color_FFFDDC_08" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_centerVertical="true" android:layout_marginStart="14.0dp" android:layout_marginEnd="14.0dp" />
+            <TextView android:textSize="14.0dp" android:textColor="@color/color_FFFFFF" android:id="@id/tv_task_2_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_below="@id/line" android:layout_marginStart="14.0dp" />
+            <TextView android:textSize="28.0dp" android:textStyle="bold" android:textColor="@color/color_FFFFFF" android:id="@id/tv_task_2_sub_title_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:includeFontPadding="false" android:layout_below="@id/tv_task_2_title" android:layout_marginStart="14.0dp" />
+            <TextView android:textSize="14.0dp" android:textColor="@color/color_FFFFFF" android:id="@id/tv_task_2_sub_title_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_alignBaseline="@id/tv_task_2_sub_title_1" android:layout_marginStart="2.0dp" android:layout_toEndOf="@id/tv_task_2_sub_title_1" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/ry_no_information_container" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/iv_bg_static_no_info" android:background="@drawable/bg_app_widget_red_packet_pattern_style_v2_logo" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:id="@id/iv_logo_no_info" android:layout_width="14.0dp" android:layout_height="14.0dp" android:layout_marginBottom="12.0dp" android:src="@drawable/icon_app_widget_red_packet_pattern_app_logo" android:layout_alignParentBottom="true" android:layout_marginEnd="12.0dp" android:layout_alignParentEnd="true" />
+        <TextView android:textSize="16.0dp" android:textColor="@color/color_FFFFFF" android:id="@id/tv_no_information" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_widget_no_info" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</FrameLayout>

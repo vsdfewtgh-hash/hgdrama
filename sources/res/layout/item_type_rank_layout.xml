@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="132.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/fqbase_sp_14" android:id="@id/type_name_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="16.0dp" android:includeFontPadding="false" android:layout_marginStart="16.0dp" />
+    <ImageView android:layout_gravity="end|center" android:id="@id/selection_iv" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@null" android:layout_marginEnd="16.0dp" />
+    <View android:layout_gravity="center|bottom" android:id="@id/divider_v" android:background="@color/skin_color_gray_08_light" android:layout_width="100.0dp" android:layout_height="0.5dp" />
+</FrameLayout>

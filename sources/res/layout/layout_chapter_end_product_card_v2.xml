@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_container" android:layout_width="match_parent" android:layout_height="104.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp">
+        <FrameLayout android:id="@id/fl_product_container" android:layout_width="72.0dp" android:layout_height="72.0dp" android:layout_marginTop="16.0dp" android:layout_marginBottom="16.0dp" android:layout_marginStart="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center" android:id="@id/sdv_product_image" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" app:roundedCornerRadius="4.0dp" />
+            <View android:id="@id/v_product_container_mask" android:background="@null" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </FrameLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_inform_container" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_marginStart="12.0dp" android:layout_marginEnd="20.0dp" app:layout_constraintBottom_toBottomOf="@id/fl_product_container" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/fl_product_container" app:layout_constraintTop_toTopOf="@id/fl_product_container">
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#303030" android:ellipsize="end" android:id="@id/tv_product_name" android:layout_width="0.0dp" android:layout_height="22.0dp" android:maxLines="1" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_orange_brand_light" android:gravity="bottom" android:id="@id/tv_product_price" android:layout_width="wrap_content" android:layout_height="20.0dp" android:maxLines="1" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/tv_product_sold" app:layout_constraintStart_toStartOf="parent" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:gravity="center" android:id="@id/tv_product_sold" android:layout_width="wrap_content" android:layout_height="20.0dp" android:maxLines="1" android:layout_marginStart="4.0dp" app:layout_constraintBottom_toBottomOf="@id/tv_product_price" app:layout_constraintStart_toEndOf="@id/tv_product_price" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/ll_tag_container" android:layout_width="0.0dp" android:layout_height="18.0dp" app:layout_constraintBottom_toTopOf="@id/tv_product_price" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_product_name" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <FrameLayout android:id="@id/fl_close_button" android:layout_width="20.0dp" android:layout_height="20.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <ImageView android:layout_gravity="center" android:id="@id/iv_close_icon" android:layout_width="8.0dp" android:layout_height="8.0dp" android:src="@drawable/fqbase_card_close_icon" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

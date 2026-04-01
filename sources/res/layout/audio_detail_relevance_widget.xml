@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:id="@id/comic_introduction_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:layout_marginBottom="22.0dp" android:layout_centerInParent="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/audio_real_voice_recommend_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/audio_voice_relevance_book" android:includeFontPadding="false" />
+        <RelativeLayout android:id="@id/audio_real_voice_more" android:visibility="gone" android:layout_width="60.0dp" android:layout_height="wrap_content" android:layout_alignParentEnd="true">
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/black" android:layout_gravity="center_vertical" android:id="@id/audio_real_voice_more_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/more" android:layout_marginEnd="4.0dp" android:layout_toStartOf="@id/audio_real_voice_more_iv" />
+            <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="center_vertical" android:id="@id/audio_real_voice_more_iv" android:layout_width="4.0dp" android:layout_height="7.0dp" android:src="@mipmap/fqbase_icon_arrow_black" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:skinTintColor="@color/skin_tint_color_CCFFFFFF" app:skinTintMode="@integer/skin_tint_change" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/relevance_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" />
+</androidx.appcompat.widget.LinearLayoutCompat>

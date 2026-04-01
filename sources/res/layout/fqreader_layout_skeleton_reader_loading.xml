@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.skeleton.SkeletonFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:skeleton_baseAlpha="0.06" app:skeleton_baseColor="@color/color_000000" app:skeleton_highlightAlpha="1.0" app:skeleton_highlightColor="@color/skeleton_highlight_color_weak" app:skeleton_mask="true" app:skeleton_radius="4.0dp">
+        <LinearLayout android:orientation="vertical" android:id="@id/top_skeleton" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginBottom="12.0dp" />
+            <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginBottom="12.0dp" />
+            <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginBottom="12.0dp" />
+            <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginBottom="12.0dp" />
+            <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginBottom="12.0dp" />
+            <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginBottom="12.0dp" />
+            <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginBottom="12.0dp" />
+            <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginBottom="12.0dp" />
+            <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="171.0dp" android:layout_height="24.0dp" android:layout_marginBottom="12.0dp" />
+        </LinearLayout>
+    </com.dragon.read.widget.skeleton.SkeletonFrameLayout>
+    <com.dragon.read.widget.skeleton.SkeletonFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:skeleton_baseAlpha="0.06" app:skeleton_baseColor="@color/color_000000" app:skeleton_highlightAlpha="1.0" app:skeleton_highlightColor="@color/skeleton_highlight_color_weak" app:skeleton_mask="true" app:skeleton_radius="4.0dp">
+        <LinearLayout android:orientation="vertical" android:id="@id/bottom_skeleton" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginBottom="12.0dp" />
+            <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginBottom="12.0dp" />
+            <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginBottom="12.0dp" />
+            <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginBottom="12.0dp" />
+            <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginBottom="12.0dp" />
+            <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginBottom="12.0dp" />
+            <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginBottom="12.0dp" />
+            <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginBottom="12.0dp" />
+        </LinearLayout>
+    </com.dragon.read.widget.skeleton.SkeletonFrameLayout>
+</LinearLayout>

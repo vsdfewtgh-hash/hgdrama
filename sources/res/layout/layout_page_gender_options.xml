@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/page_top_divider" android:background="@color/color_global_text_03_white" android:layout_width="match_parent" android:layout_height="8.0dp" />
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/page_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/story_preference_gender" android:layout_marginStart="16.0dp" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+        <com.dragon.read.story.impl.feeds.widget.gender.GenderOptionButton android:id="@id/male_option" android:layout_width="0.0dp" android:layout_height="44.0dp" android:layout_weight="1.0" android:layout_marginEnd="16.0dp" />
+        <com.dragon.read.story.impl.feeds.widget.gender.GenderOptionButton android:id="@id/female_option" android:layout_width="0.0dp" android:layout_height="44.0dp" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

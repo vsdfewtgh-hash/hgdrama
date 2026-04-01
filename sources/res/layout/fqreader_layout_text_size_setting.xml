@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginBottom="12.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.reader.ui.ReaderScaleTextView android:textSize="@dimen/fqbase_sp_12" android:id="@id/text_size_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dp" android:text="@string/text_size" android:layout_centerVertical="true" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_toRightOf="@id/text_size_name" android:layout_centerVertical="true">
+        <FrameLayout android:id="@id/text_size_minus_bg" android:background="@drawable/fqreader_bg_text_size_change_white" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center" android:id="@id/text_size_minus" android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/fqreader_icon_a_minus_new" android:scaleType="fitCenter" />
+        </FrameLayout>
+        <com.dragon.read.reader.ui.ReaderScaleTextView android:textSize="12.0sp" android:layout_gravity="center_vertical" android:id="@id/tv_text_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" />
+        <FrameLayout android:id="@id/text_size_plus_bg" android:background="@drawable/fqreader_bg_text_size_change_white" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center" android:id="@id/text_size_plus" android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/fqreader_icon_a_plus_new" android:scaleType="fitCenter" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/wrapper_text_font" android:background="@drawable/fqreader_bg_text_size_change_white" android:paddingTop="1.0dp" android:paddingBottom="1.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="0.0dp" android:layout_height="32.0dp" android:layout_weight="1.44" android:layout_marginStart="16.0dp">
+            <com.dragon.read.widget.reddot.CommonRedDotTextView android:textSize="14.0sp" android:textColor="@color/reader_white_theme_text_color" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_text_font" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/system_font" android:includeFontPadding="false" android:drawableRight="@drawable/fqbase_icon_social_forward" android:drawablePadding="6.0dp" />
+        </FrameLayout>
+    </LinearLayout>
+</RelativeLayout>

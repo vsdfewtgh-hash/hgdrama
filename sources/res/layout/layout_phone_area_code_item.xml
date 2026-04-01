@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="52.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textColor="@color/text_color_country_code_light" android:gravity="center" android:id="@id/tv_phone_country" android:focusable="false" android:layout_width="wrap_content" android:layout_height="52.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="@id/line" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textColor="@color/text_color_country_code_number_light" android:gravity="center" android:id="@id/tv_phone_code" android:focusable="false" android:layout_width="wrap_content" android:layout_height="52.0dp" android:layout_marginStart="4.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/tv_phone_country" app:layout_constraintTop_toTopOf="parent" />
+    <View android:id="@id/line" android:background="@color/color_000000_10" android:layout_width="108.0dp" android:layout_height="1.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

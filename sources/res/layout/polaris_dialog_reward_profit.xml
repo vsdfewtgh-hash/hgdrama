@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="#801a1a1a" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/root" android:layout_width="330.0dp" android:layout_height="298.0dp" android:layout_centerInParent="true">
+        <Button android:textSize="20.0sp" android:textColor="#ffff1b4a" android:gravity="center" android:id="@id/btn_invite_friend" android:background="@drawable/polaris_ic_reward_profit_ok_btn_bg" android:layout_width="243.5dp" android:layout_height="42.19998dp" android:layout_marginBottom="49.0dp" android:text="@string/polaris_invite_friend_reward" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="12.0dp" android:textColor="#ffffffff" android:id="@id/tv_view_today_profit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="@string/polaris_view_profit_detail" android:drawableRight="@drawable/polaris_ic_right_arrow" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="18.0dp" android:textColor="#ff7a1400" android:gravity="center" android:id="@id/tv_hint" android:layout_width="wrap_content" android:layout_height="50.0dp" android:layout_marginTop="24.0dp" android:text="好友完成任务获得现金" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="26.0sp" android:textColor="#fff76117" android:id="@id/tv_profit" android:layout_width="wrap_content" android:layout_height="73.0dp" android:text="1.00元" android:layout_below="@id/tv_hint" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/iv_close" android:background="@drawable/polaris_ic_invitation_code_dialog_close" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginRight="28.0dp" android:layout_marginBottom="41.0dp" android:layout_above="@id/root" android:layout_alignParentRight="true" />
+</RelativeLayout>

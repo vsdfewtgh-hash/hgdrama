@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/series_scale_guide_container" android:background="@color/color_black_mask_50" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/series_scale_guide_anim" android:layout_width="182.0dp" android:layout_height="182.0dp" app:lottie_autoPlay="false" app:lottie_fileName="series_scale_guide_anim.json" app:lottie_loop="false" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="16.0sp" android:textColor="@color/color_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="36.0dp" android:text="@string/use_2_pointer_to_scale" android:maxLines="1" />
+    </LinearLayout>
+</FrameLayout>

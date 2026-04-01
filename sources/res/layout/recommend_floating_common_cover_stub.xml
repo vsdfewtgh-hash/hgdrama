@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.bookcover.CommonCoverStyle android:id="@id/common_cover" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:content_layout="@layout/layout_video_float_cover_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

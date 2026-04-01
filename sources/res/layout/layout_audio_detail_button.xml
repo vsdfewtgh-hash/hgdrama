@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/skin_bg_audio_detail_chapter_light" android:layout_width="wrap_content" android:layout_height="36.0dp" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" app:skinTintBgColor="@color/skin_color_gray_03_dark"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_audio_detail_play" app:skinTintColor="@color/skin_color_orange_brand_dark" />
+    <TextView android:textSize="13.0sp" android:textColor="@color/skin_color_orange_brand_light" android:id="@id/tv_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dp" />
+    <View android:id="@id/view_line" android:background="@color/skin_color_orange_brand_light" android:visibility="gone" android:layout_width="1.0dp" android:layout_height="11.0dp" android:layout_marginStart="8.0dp" />
+    <com.dragon.read.widget.tv.MarqueeTextView android:textSize="13.0sp" android:textColor="@color/skin_color_orange_brand_light" android:id="@id/tv_chapter_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" app:scroll_first_delay="1000" />
+</LinearLayout>

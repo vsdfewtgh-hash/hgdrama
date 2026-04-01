@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/fl_container" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/fl_content_container" android:background="@drawable/bg_gaming_while_listening" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/color_white" android:layout_gravity="start|center" android:id="@id/tv_gaming_while_listening" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gaming_while_listening" android:singleLine="true" android:layout_marginStart="8.0dp" />
+        <FrameLayout android:layout_gravity="end" android:id="@id/fl_icon_container" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginTop="6.0dp" android:layout_marginBottom="6.0dp" android:layout_marginEnd="6.0dp">
+            <com.facebook.drawee.view.SimpleDraweeView android:id="@id/sdv_game_icon" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" app:placeholderImage="@drawable/icon_gaming_listening_default_game_icon" app:roundedCornerRadius="2.0dp" />
+            <FrameLayout android:id="@id/fl_game_carousel_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <TextView android:textSize="9.0sp" android:textStyle="bold" android:textColor="@color/color_white" android:layout_gravity="bottom" android:id="@id/tv_minigame_text" android:background="@drawable/bg_gaming_while_listening_cover_select_color_mask" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/minigame" android:singleLine="true" android:paddingStart="2.0dp" />
+        </FrameLayout>
+    </FrameLayout>
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/sdv_game_icon_blur" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_margin="4.0dp" android:scaleType="fitXY" app:placeholderImage="@drawable/icon_gaming_listening_default_game_icon" app:roundedCornerRadius="6.0dp" />
+</FrameLayout>

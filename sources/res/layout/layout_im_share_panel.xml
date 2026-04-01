@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/share_to_im" android:layout_marginStart="20.0dp" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/conversation_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" />
+    <View android:id="@id/line" android:background="@color/skin_color_gray_06_light" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="16.0dp" android:layout_marginBottom="16.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="16.0dp" />
+</LinearLayout>

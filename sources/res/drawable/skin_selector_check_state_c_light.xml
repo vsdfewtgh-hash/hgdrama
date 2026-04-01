@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:dither="true" android:enterFadeDuration="200" android:exitFadeDuration="200"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true" android:drawable="@drawable/skin_icon_selected_state_3_20_light" />
+    <item android:state_selected="true" android:drawable="@drawable/skin_icon_selected_state_3_20_light" />
+    <item android:state_checked="false" android:drawable="@drawable/fqbase_selected_state_unchecked_20_light" />
+    <item android:state_selected="false" android:drawable="@drawable/fqbase_selected_state_unchecked_20_light" />
+    <item android:drawable="@drawable/fqbase_selected_state_unchecked_20_light" />
+</selector>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/layout_follow_normal" android:layout_width="60.0dp" android:layout_height="28.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0sp" android:layout_gravity="center" android:id="@id/tv_to_follow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/follow" android:drawableStart="@null" style="@style/BoldText" />
+    <TextView android:textSize="12.0sp" android:layout_gravity="center" android:id="@id/tv_following" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/has_followed" style="@style/BoldText" />
+    <TextView android:textSize="12.0sp" android:layout_gravity="center" android:id="@id/tv_mutual_follow" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/follow" android:drawableStart="@drawable/global_followed12" style="@style/BoldText" />
+</FrameLayout>

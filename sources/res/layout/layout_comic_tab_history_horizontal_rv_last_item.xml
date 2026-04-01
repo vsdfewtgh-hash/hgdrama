@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root" android:background="@color/transparent" android:layout_width="92.0dp" android:layout_height="78.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:background="@drawable/skin_bg_comic_tab_history_item_last_cell_light" android:layout_width="92.0dp" android:layout_height="52.0dp">
+        <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/comic_recently_show_more" android:layout_marginStart="17.0dp" />
+        <View android:layout_gravity="center_vertical" android:background="@drawable/skin_bg_comic_tab_right_triangle_light" android:layout_width="4.0dp" android:layout_height="7.0dp" android:layout_marginStart="6.0dp" />
+    </LinearLayout>
+</LinearLayout>

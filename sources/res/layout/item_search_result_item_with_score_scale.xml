@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionConstraintLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/book_info" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.read.widget.ScaleBookCover android:id="@id/scale_book_cover" android:layout_width="@dimen/pad_fit_search_horizontal_book_width" android:layout_height="@dimen/pad_fit_search_horizontal_book_height" app:shadow_width="@dimen/pad_fit_search_horizontal_book_shadow" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/pad_fit_text_size_14" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/name" android:layout_width="@dimen/pad_fit_search_horizontal_book_width" android:layout_height="wrap_content" android:layout_marginTop="@dimen/pad_fit_item_divider_4" android:lines="2" android:lineSpacingExtra="@dimen/pad_fit_item_divider_3" />
+    </LinearLayout>
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/pad_fit_text_size_12" android:textColor="@color/skin_color_gray_40_light" android:id="@id/book_score" android:layout_width="@dimen/pad_fit_search_horizontal_book_width" android:layout_height="wrap_content" android:layout_marginTop="@dimen/pad_fit_item_divider_4" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/book_info" />
+</com.bytedance.article.common.impression.ImpressionConstraintLayout>

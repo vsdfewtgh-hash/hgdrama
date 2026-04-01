@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="start" android:id="@id/series_ad_inspire_cancel" android:background="@drawable/short_series_ad_inspire_cancel_bg" android:layout_width="100.0dp" android:layout_height="36.0dp" android:text="@string/series_inspire_auto_cancel" />
+    <com.dragon.read.widget.brandbutton.BrandTextButton android:textSize="14.0sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="end" android:id="@id/series_ad_inspire_jump_reward_video" android:layout_width="155.0dp" android:layout_height="36.0dp" android:text="@string/series_inspire_auto_unlock_desc_v2" app:brandStyleType="@integer/fqbase_brand_pure" app:buttonCornerRadius="@dimen/common_brand_button_radius" />
+</FrameLayout>

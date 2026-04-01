@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root_view" android:layout_width="166.0dp" android:layout_height="220.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/video_cover" android:layout_width="166.0dp" android:layout_height="220.0dp" app:actualImageScaleType="centerCrop" app:placeholderImage="@color/skin_color_gray_03_light" app:placeholderImageScaleType="centerCrop" app:roundedCornerRadius="6.0dp" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_30_light" android:gravity="center" android:layout_gravity="center" android:id="@id/add_video_text" android:layout_width="166.0dp" android:layout_height="wrap_content" android:text="@string/add_video_text" android:drawableTop="@drawable/icon_union" android:drawablePadding="16.0dp" />
+    <View android:layout_gravity="center" android:id="@id/play_btn" android:background="@drawable/icon_video_edit_play" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+    <View android:id="@id/top_mask" android:background="@drawable/shape_video_cover_top_mask" android:visibility="gone" android:layout_width="match_parent" android:layout_height="28.0dp" />
+    <View android:layout_gravity="right|top" android:id="@id/delete_btn" android:background="@drawable/icon_video_edit_delete" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginTop="6.0dp" android:layout_marginEnd="6.0dp" />
+</FrameLayout>

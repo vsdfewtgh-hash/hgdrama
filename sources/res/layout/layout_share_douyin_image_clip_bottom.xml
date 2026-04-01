@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/bg_share_douyin_clip_image_bottom" android:layout_width="match_parent" android:layout_height="100.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="16.0sp" android:textColor="@color/color_000000_40" android:id="@id/tv_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="@string/open_tomato_to_look_more" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    <View android:background="@color/color_000000_20" android:layout_width="20.0dp" android:layout_height="0.5dp" android:layout_marginEnd="8.0dp" app:layout_constraintBottom_toBottomOf="@id/tv_text" app:layout_constraintEnd_toStartOf="@id/tv_text" app:layout_constraintTop_toTopOf="@id/tv_text" />
+    <View android:background="@color/color_000000_20" android:layout_width="20.0dp" android:layout_height="0.5dp" android:layout_marginStart="8.0dp" app:layout_constraintBottom_toBottomOf="@id/tv_text" app:layout_constraintStart_toEndOf="@id/tv_text" app:layout_constraintTop_toTopOf="@id/tv_text" />
+</androidx.constraintlayout.widget.ConstraintLayout>

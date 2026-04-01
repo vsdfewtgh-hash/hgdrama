@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/fqbase_book_item_shadow" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/cover_inside" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="6.0dp">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/book_origin_cover" android:layout_width="match_parent" android:layout_height="match_parent" app:actualImageScaleType="none" app:placeholderImage="@null" app:placeholderImageScaleType="fitXY" app:roundedCornerRadius="2.0dp" />
+        <ImageView android:background="@null" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:layout_gravity="center" android:id="@id/audio_cover" android:visibility="gone" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/fqbase_icon_play" />
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/view_book_cover_dark" android:background="@color/reader_black_theme_book_cover_color" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+</FrameLayout>

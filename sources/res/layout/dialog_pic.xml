@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/dialog_pic_layout" android:layout_width="280.0dp" android:layout_height="wrap_content" app:cardBackgroundColor="@color/color_FFFFFF" app:cardCornerRadius="8.0dp" app:cardElevation="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_content" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+            <com.facebook.drawee.view.SimpleDraweeView android:id="@id/dialog_pic_pic" android:layout_width="match_parent" android:layout_height="140.0dp" app:roundBottomEnd="false" app:roundBottomStart="false" app:roundedCornerRadius="4.0dp" />
+            <TextView android:textSize="17.0sp" android:textColor="@color/black" android:gravity="center" android:layout_gravity="center" android:id="@id/dialog_pic_title" android:layout_width="223.0dp" android:layout_height="wrap_content" android:layout_marginTop="25.0dp" android:fontFamily="sans-serif-medium" />
+            <TextView android:textSize="15.0sp" android:textColor="@color/black_70" android:gravity="center" android:layout_gravity="center" android:id="@id/dialog_pic_msg" android:layout_width="215.0dp" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" />
+            <View android:id="@id/dialog_pic_line" android:background="@color/color_000000_08" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="25.0dp" />
+            <LinearLayout android:orientation="horizontal" android:paddingTop="13.0dp" android:paddingBottom="18.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="16.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/dialog_pic_cancel" android:layout_width="139.5dp" android:layout_height="wrap_content" />
+                <View android:id="@id/dialog_pic_line_1" android:background="@color/color_000000_08" android:layout_width="1.0dp" android:layout_height="match_parent" android:layout_marginTop="5.0dp" />
+                <TextView android:textSize="16.0sp" android:textColor="@color/color_FA6725" android:gravity="center" android:id="@id/dialog_pic_confirm" android:layout_width="139.5dp" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+        <View android:id="@id/dialog_pic_mask" android:background="@color/skin_dark_mask_dialog" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="@id/layout_content" app:layout_constraintTop_toTopOf="@id/layout_content" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

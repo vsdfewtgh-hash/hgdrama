@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/color_303030" android:gravity="center" android:id="@id/tv_content" android:background="@drawable/fqreader_bg_calendar_item_circle" android:layout_width="36.0dp" android:layout_height="36.0dp" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/color_303030_40" android:gravity="center" android:id="@id/tv_update_progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" />
+</merge>

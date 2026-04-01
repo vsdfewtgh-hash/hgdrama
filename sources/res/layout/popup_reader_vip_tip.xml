@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/content_view" android:background="@drawable/fqbase_bg_rectangle_radius_8" android:layout_width="match_parent" android:layout_height="60.0dp" android:paddingStart="12.0dp" android:paddingEnd="10.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp"
+      xmlns:app="http://schemas.android.com/apk/res-auto">
+        <ImageView android:id="@id/icon_vip" android:layout_width="32.0dp" android:layout_height="32.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:id="@id/close_img" android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/icon_reader_close_white" android:layout_marginStart="11.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <TextView android:textSize="15.0sp" android:ellipsize="end" android:id="@id/tips_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/guide_pay_vip" android:lines="1" android:layout_marginStart="8.0dp" app:layout_constraintBottom_toBottomOf="@id/icon_vip" app:layout_constraintStart_toEndOf="@id/icon_vip" app:layout_constraintTop_toTopOf="@id/icon_vip" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/video_container" android:tag="@string/special_parent_two_seven" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/layout_coordinator" android:background="@color/transparent" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme" android:id="@id/video_app_bar_layout" android:background="@color/transparent" android:fadingEdge="none" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp" app:layout_behavior="com.dragon.read.widget.behavior.DefaultAppBarLayoutBehaviorFixed">
+            <com.google.android.material.appbar.CollapsingToolbarLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="1.0dp" app:layout_scrollFlags="scroll|exitUntilCollapsed|snap">
+                <include android:id="@id/layout_control_panel" layout="@layout/layout_tab_video_control_panel" />
+            </com.google.android.material.appbar.CollapsingToolbarLayout>
+        </com.google.android.material.appbar.AppBarLayout>
+        <com.dragon.read.component.biz.impl.bookshelf.tabvideo.collectionlayout.VideoCollLayout android:id="@id/video_collection_layout" android:background="@color/skin_color_bg_ff_light" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/new_bookshelf_list_margin" android:layout_marginRight="@dimen/new_bookshelf_list_margin" android:overScrollMode="never" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <com.dragon.read.widget.DragonLoadingFrameLayout android:layout_gravity="center" android:id="@id/loading" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.dragon.read.widget.CommonErrorView android:layout_gravity="center" android:id="@id/empty_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="600.0dp" />
+</FrameLayout>

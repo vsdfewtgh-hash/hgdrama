@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.social.ui.TopicPostRecyclerView android:id="@id/comment_recycler_view" android:visibility="gone" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/layout_common" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.dragon.read.widget.DragonLoadingFrameLayout android:layout_gravity="center|top" android:id="@id/loading" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="80.0dp" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_40_light" android:layout_gravity="center|top" android:id="@id/error" android:paddingLeft="8.0dp" android:paddingTop="10.0dp" android:paddingRight="8.0dp" android:paddingBottom="10.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="55.0dp" android:text="@string/network_unavailable_retry" />
+    </FrameLayout>
+</FrameLayout>

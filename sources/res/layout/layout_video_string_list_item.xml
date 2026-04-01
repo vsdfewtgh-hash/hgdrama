@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="54.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/view_selected_bg" android:background="@drawable/fqbase_video_string_list_item_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.0" />
+    <TextView android:theme="@style/BoldText" android:textSize="16.0sp" android:textColor="@color/color_FFFFFF" android:layout_gravity="center" android:id="@id/tv_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</FrameLayout>

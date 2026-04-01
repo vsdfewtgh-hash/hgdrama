@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="horizontal" android:paddingLeft="16.0dp" android:paddingTop="18.0dp" android:paddingRight="16.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="18.0sp" android:ellipsize="end" android:id="@id/tv_book_end_rec_tip" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" style="@style/fqbase_BoldText" />
+    <TextView android:textSize="14.0sp" android:layout_gravity="center_vertical" android:id="@id/tv_book_end_rec_to_bookstore" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_book_end_rec_to_bookstore" android:layout_width="10.0dp" android:layout_height="10.0dp" android:src="@drawable/global_next10" android:layout_marginStart="2.0dp" />
+</merge>

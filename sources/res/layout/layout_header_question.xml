@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.social.tab.page.feed.view.InterceptTouchLinearLayout android:orientation="horizontal" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.social.comment.ui.UserAvatarLayout android:id="@id/layout_user_avatar" android:layout_width="wrap_content" android:layout_height="wrap_content" app:avatarSize="20.0dp" app:iconSize="0.0dp" />
+    <com.dragon.read.social.ui.title.UserInfoLayout android:layout_gravity="center_vertical" android:id="@id/layout_user_info" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginStart="8.0dp" app:secondaryPosition="true" app:usernameTextColor="@color/skin_color_gray_70_light" app:usernameTextSize="14.0sp" app:withSticker="false" />
+</com.dragon.read.social.tab.page.feed.view.InterceptTouchLinearLayout>

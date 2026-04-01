@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root" android:layout_width="wrap_content" android:layout_height="wrap_content" app:skinDarkMask="@color/color_gray_20"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:gravity="bottom" android:id="@id/cover_container" android:layout_width="84.0dp" android:layout_height="118.0dp">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/reedit_cover" android:layout_width="84.0dp" android:layout_height="118.0dp" />
+        <View android:background="@drawable/shape_vertical_down_cover_mask" android:layout_width="match_parent" android:layout_height="23.0dp" />
+        <TextView android:textSize="12.0dp" android:textColor="@color/color_FFFFFF" android:id="@id/tv_reedit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="@string/edit" android:layout_marginStart="3.0dp" />
+    </FrameLayout>
+    <ImageView android:id="@id/selected_border" android:visibility="gone" android:layout_width="84.0dp" android:layout_height="118.0dp" android:src="@drawable/cover_template_item_selected_border" />
+</FrameLayout>

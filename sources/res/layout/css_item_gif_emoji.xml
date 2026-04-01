@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.community.common.ui.image.GifShapedSimpleDraweeView android:id="@id/iv_emoji" android:layout_width="59.0dp" android:layout_height="59.0dp" android:scaleType="centerCrop" />
+    <TextView android:textSize="12.0sp" android:ellipsize="end" android:gravity="center" android:id="@id/text" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:singleLine="true" />
+</LinearLayout>

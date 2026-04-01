@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.swipecard.FrameLayoutFix android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <include android:layout_gravity="end|bottom" android:id="@id/record_layout_flip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/layout_flip_page_end_v3" />
+        <com.dragon.read.widget.OverScrollLayout android:id="@id/over_scroll_layout" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.dragon.read.widget.OnlyScrollRecyclerViewV2 android:layout_gravity="bottom" android:id="@id/video_history_header_recycler_view" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" android:nestedScrollingEnabled="false" />
+        </com.dragon.read.widget.OverScrollLayout>
+    </com.dragon.read.widget.swipecard.FrameLayoutFix>
+    <LinearLayout android:background="@color/transparent" android:layout_width="16.0dp" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:layout_alignParentEnd="true">
+        <View android:background="@drawable/skin_shape_video_detail_more_cover_light" android:layout_width="12.0dp" android:layout_height="match_parent" />
+        <View android:background="@color/skin_color_bg_card_ff_light" android:layout_width="@dimen/fqbase_dp_4" android:layout_height="match_parent" />
+    </LinearLayout>
+    <FrameLayout android:background="@color/transparent" android:layout_width="@dimen/fqbase_dp_16" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp">
+        <View android:background="@color/skin_color_bg_card_ff_light" android:layout_width="@dimen/fqbase_dp_4" android:layout_height="match_parent" />
+        <View android:background="@drawable/skin_shape_video_detail_more_cover_left_light" android:layout_width="12.0dp" android:layout_height="match_parent" android:layout_marginStart="@dimen/fqbase_dp_4" />
+    </FrameLayout>
+</RelativeLayout>

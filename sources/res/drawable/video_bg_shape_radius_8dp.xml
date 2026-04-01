@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:topLeftRadius="@dimen/video_bg_shape_radius_8dp" android:topRightRadius="@dimen/video_bg_shape_radius_8dp" android:bottomLeftRadius="@dimen/video_bg_shape_radius_8dp" android:bottomRightRadius="@dimen/video_bg_shape_radius_8dp" />
+    <solid android:color="#12ffffff" />
+</shape>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.swipeback.SwipeBackLayout android:id="@id/swipe_back_layout" android:background="@color/transparent" android:paddingTop="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" app:isBackgroundDrawEnabled="false" app:isBackgroundTranslateEnabled="false" app:isEdgeSwipeOnly="false" app:isMaskDrawEnabled="false" app:sensitivityFactor="0.8" app:track_edge="top" app:useDefaultListener="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.dragon.read.widget.InterceptConstraintLayout android:id="@id/intercept_layout" android:background="@drawable/skin_shape_dialog_bg_light" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:background="@drawable/skin_bg_swipe_backlayout_indicator_light" android:layout_width="30.0dp" android:layout_height="3.0dp" android:layout_marginTop="12.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <LinearLayout android:orientation="vertical" android:id="@id/book_info_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="114.0dp" app:layout_constraintTop_toTopOf="parent">
+                <androidx.viewpager2.widget.ViewPager2 android:id="@id/book_info_page" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="340.0dp" android:paddingStart="17.0dp" android:paddingEnd="17.0dp" app:layout_constraintTop_toTopOf="parent" />
+                <com.dragon.read.widget.SlidingPageIndicator android:layout_gravity="center" android:id="@id/sliding_page_dot" android:layout_width="match_parent" android:layout_height="24.0dp" />
+            </LinearLayout>
+            <com.dragon.read.component.biz.impl.bookshelf.moredetail.slidelayout.DetailSlideBookCoverLayout android:id="@id/slide_book_cover_layout" android:paddingTop="40.0dp" android:layout_width="match_parent" android:layout_height="148.0dp" app:layout_constraintTop_toTopOf="parent" />
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="16.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/cancel_tv" android:layout_width="match_parent" android:layout_height="48.0dp" android:text="@string/cancel" app:layout_constraintTop_toBottomOf="@id/book_info_container" />
+            <com.dragon.read.widget.DragonLoadingFrameLayout android:id="@id/loading_view" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </com.dragon.read.widget.InterceptConstraintLayout>
+        <com.dragon.read.component.biz.impl.bookshelf.moredetail.ConfirmBottomAnimLayout android:layout_gravity="bottom" android:id="@id/confirm_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+</com.dragon.read.widget.swipeback.SwipeBackLayout>

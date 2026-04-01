@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/fl_ad_content" android:background="@color/black" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_back" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="24.0dp" android:layout_height="44.0dp" android:src="@drawable/ic_pause_ad_back" android:layout_marginStart="@dimen/dp_20" android:paddingVertical="10.0dp" />
+</FrameLayout>

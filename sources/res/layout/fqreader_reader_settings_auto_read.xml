@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="36.0dp" android:layout_marginBottom="16.0dp" android:divider="@drawable/fqbase_divider_space_16">
+        <com.dragon.read.reader.ui.ReaderScaleTextView android:textSize="@dimen/fqbase_sp_12" android:layout_gravity="center_vertical" android:id="@id/other_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/other_setting" android:layout_marginEnd="12.0dp" />
+        <LinearLayout android:gravity="center" android:id="@id/layout_auto_read_container_new" android:background="@drawable/fqbase_bg_rectangle_radius_22" android:clipChildren="false" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginEnd="12.0dp">
+            <com.dragon.read.widget.reddot.CommonRedDotTextView android:textSize="14.0sp" android:gravity="center" android:layout_gravity="center" android:id="@id/auto_read" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/start_auto_read" />
+            <ImageView android:id="@id/icon_auto_read_state" android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/fqreader_icon_auto_read_play" />
+        </LinearLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/layout_more_setting_container" android:background="@drawable/fqbase_bg_rectangle_radius_22" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.4">
+            <com.dragon.read.widget.reddot.CommonRedDotTextView android:textSize="14.0sp" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_line_space_setting" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/line_space_setting" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/divider_line" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <View android:id="@id/divider_line" android:layout_width="0.5dp" android:layout_height="14.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/enter_more_settings" app:layout_constraintStart_toEndOf="@id/tv_line_space_setting" app:layout_constraintTop_toTopOf="parent" />
+            <com.dragon.read.widget.reddot.CommonRedDotTextView android:textSize="14.0sp" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/enter_more_settings" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/reader_lib_more_settings" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/divider_line" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</FrameLayout>

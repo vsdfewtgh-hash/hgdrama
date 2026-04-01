@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.swipeback.SwipeBackLayout android:id="@id/layout_swipe_back" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.openanim.TransitionRootView android:id="@id/transition_root_view" android:background="@color/colorPrimary" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.dragon.read.widget.titlebar.TitleBar android:id="@id/webview_titlebar" android:layout_width="match_parent" android:layout_height="wrap_content" app:titlebar_leftIcon="@null" />
+            <com.dragon.read.hybrid.webview.SwipeRefreshWebViewLazyLayout android:id="@id/swipe_refresh_webview" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" android:overScrollMode="never" />
+        </LinearLayout>
+        <com.dragon.read.hybrid.webview.FullScreenVideoLayout android:id="@id/full_screen_video_layout" android:background="@color/color_000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </com.dragon.read.openanim.TransitionRootView>
+</com.dragon.read.widget.swipeback.SwipeBackLayout>

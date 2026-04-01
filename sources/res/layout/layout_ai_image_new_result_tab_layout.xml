@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="40.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:background="@color/transparent" android:layout_width="32.0dp" android:layout_height="32.0dp" android:elevation="0.0dp" app:cardBackgroundColor="@color/transparent" app:cardCornerRadius="4.0dp" app:cardElevation="0.0dp">
+        <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="bottom" android:id="@id/ai_image_result_tab" android:layout_width="32.0dp" android:layout_height="44.0dp" android:scaleType="fitXY" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:placeholderImage="@color/color_EFEFEF_white" app:roundedCornerRadius="4.0dp" />
+        <View android:layout_gravity="center" android:id="@id/view_foreground_stroke" android:background="@drawable/ai_pic_view_shape_more_item_fg" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    </androidx.cardview.widget.CardView>
+    <View android:layout_gravity="center" android:id="@id/seleted_point" android:background="@drawable/icon_ai_select_point" android:visibility="gone" android:layout_width="4.0dp" android:layout_height="4.0dp" android:layout_marginTop="3.0dp" android:scaleType="fitXY" />
+</LinearLayout>

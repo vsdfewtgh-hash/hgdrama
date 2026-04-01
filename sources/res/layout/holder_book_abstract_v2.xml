@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.swipecard.FrameLayoutFix android:clipChildren="false" android:layout_width="match_parent" android:layout_height="191.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:layout_gravity="end|bottom" android:id="@id/layout_flip" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/fqbase_layout_flip_page_end" />
+    <com.dragon.read.widget.OverScrollLayout android:id="@id/over_scroll_layout" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.dragon.read.widget.swipecard.generic.DragonCardSwipeLayout android:layout_gravity="bottom" android:id="@id/card_swipe_layout" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="191.0dp" android:nestedScrollingEnabled="false" app:displayCount="3" />
+    </com.dragon.read.widget.OverScrollLayout>
+</com.dragon.read.widget.swipecard.FrameLayoutFix>

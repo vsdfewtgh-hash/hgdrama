@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_40_light" android:ellipsize="end" android:gravity="end" android:layout_gravity="end" android:id="@id/tv_forum" android:layout_width="198.0dp" android:layout_height="wrap_content" android:maxLines="1"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

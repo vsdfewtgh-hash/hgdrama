@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.social.ugc.topicpost.CommentInteractiveLayout android:id="@id/ly_comment" android:paddingTop="9.0dp" android:paddingBottom="32.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

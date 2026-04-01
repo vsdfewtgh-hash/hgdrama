@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="321.0dp" android:width="279.0dp" android:viewportWidth="279.0" android:viewportHeight="321.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$bg_audio_recommend_global__0" android:pathData="M0,8C0,3.582 3.582,0 8,0H271C275.418,0 279,3.582 279,8V313C279,317.418 275.418,321 271,321H8C3.582,321 0,317.418 0,313V8Z" />
+</vector>

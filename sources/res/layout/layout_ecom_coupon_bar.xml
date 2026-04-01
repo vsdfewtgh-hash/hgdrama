@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/ecom_coupon_bar_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+    <TextView android:textSize="12.0dp" android:textColor="@color/color_FA5A25" android:ellipsize="end" android:id="@id/ecom_coupon_bar_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="4.0dp" />
+</merge>

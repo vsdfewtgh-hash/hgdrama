@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_container" android:background="@drawable/fqbase_bg_rectangle_radius_8" android:layout_width="match_parent" android:layout_height="60.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/icon_container" android:background="@drawable/fqbase_bg_rectangle_radius_18_transparent" android:layout_width="36.0dp" android:layout_height="36.0dp" android:layout_marginStart="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:background="@drawable/icon_reader_exchange_ad_free" android:layout_width="36.0dp" android:layout_height="36.0dp" />
+        <ImageView android:id="@id/iv_mask" android:background="@drawable/fqbase_bg_rectangle_radius_18_transparent" android:visibility="gone" android:layout_width="36.0dp" android:layout_height="36.0dp" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/ly_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/icon_container" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/color_303030" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/comment_sub_text_white" android:id="@id/tv_sub_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" />
+    </LinearLayout>
+    <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_orange_brand_light" android:gravity="center" android:id="@id/tv_btn" android:background="@drawable/fqbase_bg_rectangle_radius_14" android:layout_width="72.0dp" android:layout_height="28.0dp" android:layout_marginEnd="34.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_close" android:layout_width="10.0dp" android:layout_height="10.0dp" android:src="@drawable/icon_del_ad_free" android:layout_marginEnd="14.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

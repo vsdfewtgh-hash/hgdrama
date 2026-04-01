@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.component.shortvideo.impl.bottombar.view.BottomMoreAdaptationView android:id="@id/bottom_more_adaptation_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.dragon.read.component.shortvideo.impl.bottombar.view.BottomRelateSeriesView android:id="@id/bottom_relate_series_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.dragon.read.component.shortvideo.impl.bottombar.view.BottomRelateBookView android:id="@id/bottom_relate_book_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.dragon.read.component.shortvideo.impl.bottombar.view.BottomRelateBookWithChapterView android:id="@id/bottom_relate_book_with_chapter_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.dragon.read.component.shortvideo.impl.bottombar.view.BottomRelateDaoliangView android:id="@id/bottom_relate_daoliang_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</FrameLayout>

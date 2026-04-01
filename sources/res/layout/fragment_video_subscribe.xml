@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/subscribe_filter_container" android:paddingLeft="@dimen/fqbase_dp_16" android:paddingTop="@dimen/fqbase_dp_4" android:paddingRight="@dimen/fqbase_dp_16" android:paddingBottom="@dimen/fqbase_dp_4" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:id="@id/tv_filter_subscribed" android:paddingLeft="@dimen/fqbase_dp_14" android:paddingTop="@dimen/fqbase_dp_6" android:paddingRight="@dimen/fqbase_dp_14" android:paddingBottom="@dimen/fqbase_dp_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/video_subscribed" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:id="@id/tv_filter_not_subscribed" android:paddingLeft="@dimen/fqbase_dp_14" android:paddingTop="@dimen/fqbase_dp_6" android:paddingRight="@dimen/fqbase_dp_14" android:paddingBottom="@dimen/fqbase_dp_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/video_not_subscribed" android:layout_marginStart="@dimen/fqbase_dp_6" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/body_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

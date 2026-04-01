@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true" android:drawable="@drawable/skin_bg_search_tag_button_select_new_light" />
+    <item android:drawable="@drawable/skin_bg_search_tag_button_normal_new_light" />
+</selector>

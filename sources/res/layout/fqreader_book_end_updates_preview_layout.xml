@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="bottom" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.base.basescale.ScaleImageView android:id="@id/date_iv" android:layout_width="44.0dp" android:layout_height="25.0dp" android:src="@drawable/fqreader_book_end_preview_tomorrow_text" android:scaleType="fitXY" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="22.0sp" android:id="@id/timestamp_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="4.0dp" />
+    <com.dragon.read.base.basescale.ScaleImageView android:id="@id/next_chapter_iv" android:layout_width="110.0dp" android:layout_height="25.0dp" android:src="@drawable/fqreader_book_end_preview_will_update_next_chapter" android:scaleType="fitXY" android:layout_marginStart="4.0dp" />
+</merge>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/divider_line" android:background="@color/skin_color_gray_06_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <FrameLayout android:id="@id/layout_progress" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.dragon.read.story.impl.feeds.bar.progress.StoryBottomProgressView android:id="@id/progress_view" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <LinearLayout android:orientation="horizontal" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="@dimen/layout_bottom_publish_height">
+        <FrameLayout android:id="@id/layout_btn1" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+            <com.dragon.community.common.ui.interactive.InteractiveStaticView android:layout_gravity="center" android:id="@id/catalog_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" app:stateCountShowPosition="@integer/count_position_right" app:stateIconSize="28.0dp" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/layout_btn2" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+            <com.dragon.community.common.ui.interactive.InteractiveStaticView android:layout_gravity="center" android:id="@id/settings_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" app:stateCountShowPosition="@integer/count_position_right" app:stateIconSize="28.0dp" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/layout_btn3" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+            <com.dragon.community.common.ui.interactive.InteractiveStaticView android:layout_gravity="center" android:id="@id/comment_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" app:stateCountShowPosition="@integer/count_position_right" app:stateIconSize="28.0dp" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/layout_btn4" android:visibility="invisible" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+            <com.dragon.community.common.ui.interactive.InteractiveAnimView android:layout_gravity="center" android:id="@id/like_btn" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="4.0dp" android:paddingEnd="4.0dp" app:countShowPosition="@integer/count_position_right" app:interactiveIconSize="28.0dp" />
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

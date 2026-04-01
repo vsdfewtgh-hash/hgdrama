@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.component.biz.impl.bookshelf.feed.BSFeedEmptyHeaderLayout android:id="@id/empty_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.dragon.read.component.biz.impl.bookshelf.feed.BSFeedTitleHeaderView android:id="@id/header_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginBottom="20.0dp" />
+</merge>

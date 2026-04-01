@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/aos_familiar_item_slides_photo" />
+    <com.bytedance.awemeopen.apps.framework.feed.desc.MentionTextView android:textSize="15.0sp" android:textColor="@color/aos_const_text_inverse2" android:id="@id/tv_image_comment_content" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:layout_alignParentBottom="true" android:lineSpacingExtra="3.0sp" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" />
+</RelativeLayout>

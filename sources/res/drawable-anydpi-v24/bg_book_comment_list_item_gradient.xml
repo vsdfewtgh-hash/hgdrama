@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="209.0dp" android:width="304.0dp" android:viewportWidth="304.0" android:viewportHeight="209.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$bg_book_comment_list_item_gradient__0" android:pathData="M0,8C0,3.58 3.58,0 8,0H296C300.42,0 304,3.58 304,8V201C304,205.42 300.42,209 296,209H8C3.58,209 0,205.42 0,201V8Z" />
+</vector>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root" android:background="@drawable/bg_rank_badge" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="16.0dp" android:paddingStart="4.0dp" android:paddingEnd="4.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="9.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:id="@id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="年度女演员榜 No.1" android:maxLines="1" />
+        <ImageView android:id="@id/ivArrow" android:layout_width="4.0dp" android:layout_height="7.0dp" android:src="@drawable/icon_rigth_arrow" android:layout_marginStart="4.0dp" />
+    </LinearLayout>
+</FrameLayout>

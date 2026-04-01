@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="9.0dp" android:layout_marginBottom="-1.0dp">
+            <ImageView android:id="@id/arrow" android:layout_width="12.0dp" android:layout_height="7.0dp" android:src="@drawable/icon_triangle" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" />
+            <ImageView android:id="@id/right_arrow" android:visibility="gone" android:layout_width="12.0dp" android:layout_height="7.0dp" android:layout_marginRight="24.0dp" android:src="@drawable/icon_triangle" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/bottom_container" android:background="@drawable/shape_ad_feedback_dialog_bg" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:paddingBottom="20.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginTop="20.0dp">
+                <FrameLayout android:layout_width="24.0dp" android:layout_height="24.0dp">
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/feedback_image" />
+                    <View android:id="@id/feedback_image_bg" android:background="@color/color_000000_40" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </FrameLayout>
+                <TextView android:textSize="14.0sp" android:textColor="@color/color_303030" android:id="@id/feedback_reason" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/select_feedback_reason" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/first_line" android:layout_width="170.0dp" android:layout_height="30.0dp" android:layout_marginTop="16.0dp">
+                <TextView android:textSize="12.0sp" android:textColor="@color/color_303030_70" android:gravity="center" android:id="@id/ad_feedback_not_interest" android:background="@drawable/shape_live_ad_feedback_bg" android:layout_width="80.0dp" android:layout_height="30.0dp" android:text="@string/feedback_not_interest" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/color_303030_70" android:gravity="center" android:id="@id/ad_feedback_report" android:background="@drawable/shape_live_ad_feedback_bg" android:layout_width="80.0dp" android:layout_height="30.0dp" android:layout_marginLeft="10.0dp" android:text="@string/report_spam" />
+            </LinearLayout>
+            <TextView android:textSize="12.0sp" android:textColor="@color/color_303030_70" android:gravity="center" android:id="@id/auto_jump_live" android:background="@drawable/shape_live_ad_feedback_bg" android:layout_width="170.0dp" android:layout_height="30.0dp" android:layout_marginTop="8.0dp" android:text="@string/feedback_auto_jump_live" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

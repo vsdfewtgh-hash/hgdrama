@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.StretchLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" app:stretchChildIndex="1"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.flow.ButtonLayout android:gravity="center_vertical" android:id="@id/start_tags_layout" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0px" android:layout_marginEnd="4.0dp" app:horizontal_space="0.0dp" app:vertical_space="0.0dp" app:wrap_content_width="true" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:ellipsize="end" android:id="@id/user_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.dragon.read.widget.flow.ButtonLayout android:gravity="center_vertical" android:id="@id/end_tags_layout" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0px" app:horizontal_space="0.0dp" app:vertical_space="0.0dp" app:wrap_content_width="true" />
+</androidx.appcompat.widget.StretchLinearLayout>

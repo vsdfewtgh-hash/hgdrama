@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/yz_novel_bg_common_dialog" android:layout_width="280.0dp" android:layout_height="217.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0dp" android:textStyle="bold" android:textColor="#000000" android:gravity="center" android:id="@id/dialog_title" android:layout_width="223.0dp" android:layout_height="25.0dp" android:layout_marginTop="32.0dp" android:layout_marginBottom="16.0dp" android:text="@string/kindly_remind_title" />
+    <TextView android:textSize="14.0dp" android:textColor="#b2000000" android:gravity="center" android:id="@id/dialog_message" android:layout_width="223.0dp" android:layout_height="40.0dp" android:text="@string/yz_privacy_detainment_dialog_message" />
+    <TextView android:textSize="14.0dp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/agree_button" android:background="@drawable/yz_novel_shape_login_button_bg" android:paddingTop="9.0dp" android:paddingBottom="9.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:text="@string/yz_privacy_detainment_dialog_confirm" android:paddingStart="34.0dp" android:paddingEnd="34.0dp" />
+    <TextView android:textSize="12.0dp" android:textColor="#66000000" android:gravity="center" android:layout_gravity="center" android:id="@id/exit_app_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="12.0dp" android:text="@string/ss_label_disagree" />
+</LinearLayout>

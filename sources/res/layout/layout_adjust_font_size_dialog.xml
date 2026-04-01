@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root_container" android:background="@drawable/skin_shape_dialog_bg_light" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" app:skinTintBgColor="@color/skin_color_bg_card_ff_dark"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/title_area" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/img_back" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@null" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <TextView android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/title" android:layout_width="match_parent" android:layout_height="64.0dp" android:text="@string/audio_page_font_size" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/audio_page_dialog_title" />
+        <TextView android:enabled="false" android:textSize="16.0sp" android:id="@id/btn_confirm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/confirm" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="200.0dp">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/img_background" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/audio_bg_adjust_font_size_dialog" android:scaleType="fitXY" />
+        <ImageView android:id="@id/preview_mask" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp">
+            <TextView android:textSize="18.0sp" android:textColor="@color/immersive_white" android:id="@id/subtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/audio_subtitle_preview" />
+            <com.dragon.read.component.audio.impl.ui.widget.AudioTickSeekBar android:id="@id/seek_bar" android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:maxHeight="2.0dp" android:max="100" android:progress="0" android:progressDrawable="@drawable/seek_bar_progress_audio_play_fragment" android:thumbOffset="0.0dp" android:paddingStart="0.0dp" android:paddingEnd="0.0dp" app:seekbar_tick_color="@color/color_FFFFFF" app:seekbar_tick_height="4.0dp" app:seekbar_tick_radius="2.0dp" app:seekbar_tick_width="2.0dp" />
+            <include android:id="@id/play_control_button_container" layout="@layout/layout_audio_play_control_bar" />
+        </LinearLayout>
+    </FrameLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/audio_player" android:layout_centerVertical="true" />
+        <com.dragon.read.widget.options.MultipleOptionsView android:layout_gravity="end" android:id="@id/player_font_size_options_view" android:layout_width="226.0dp" android:layout_height="34.0dp" android:layout_alignParentEnd="true" app:cursor_height_margin="2.0dp" app:cursor_width_padding="2.0dp" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/audio_subtitle" android:layout_centerVertical="true" />
+        <com.dragon.read.widget.options.MultipleOptionsView android:layout_gravity="end" android:id="@id/subtitle_font_size_options_view" android:layout_width="226.0dp" android:layout_height="34.0dp" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</LinearLayout>

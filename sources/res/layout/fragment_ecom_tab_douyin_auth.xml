@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/container" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/mall_auth_login" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/color_black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/store_auth_login_title" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/color_gray_70" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/store_auth_login_desc" />
+        <com.dragon.read.social.base.RadiusLinearGradientTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/color_white" android:gravity="center" android:id="@id/mall_auth_login_btn" android:layout_width="240.0dp" android:layout_height="44.0dp" android:layout_marginTop="32.0dp" android:text="@string/store_auth_login_button" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:id="@id/mall_auth_bind" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/color_black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:text="@string/store_auth_auth_title" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/color_gray_70" android:gravity="center" android:id="@id/mall_auth_auth_desc" android:layout_width="310.0dp" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/store_auth_auth_desc" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40.0dp">
+            <ImageView android:background="@drawable/fanqie_icon" android:layout_width="48.0dp" android:layout_height="48.0dp" />
+            <ImageView android:background="@drawable/douyin_auth_center_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginLeft="32.0dp" android:layout_marginRight="32.0dp" />
+            <ImageView android:background="@drawable/douyin_icon" android:layout_width="50.0dp" android:layout_height="50.0dp" />
+        </LinearLayout>
+        <com.dragon.read.social.base.RadiusLinearGradientTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/color_white" android:gravity="center" android:id="@id/mall_auth_reverse_btn" android:layout_width="330.0dp" android:layout_height="48.0dp" android:layout_marginTop="50.0dp" android:text="@string/store_auth_auth_button" />
+    </LinearLayout>
+    <com.dragon.read.base.skin.SkinMaskView android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:skin_mask_color="@color/color_66000000" />
+</androidx.constraintlayout.widget.ConstraintLayout>

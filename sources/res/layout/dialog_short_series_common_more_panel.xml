@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom" android:id="@id/layout_more_panel" android:background="@drawable/fqbase_bg_dialog_animation_swipe_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" app:skinTintBgColor="@color/skin_more_panel_bg_color_bark" app:skinTintBgLightColor="@color/skin_more_panel_bg_color_light"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/action_recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@id/tv_cancel" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/tv_cancel" android:layout_width="match_parent" android:layout_height="60.0dp" android:text="@string/dialog_negative" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

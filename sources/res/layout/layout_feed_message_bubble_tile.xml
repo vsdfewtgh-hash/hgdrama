@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/message_layout" android:tag="layout/layout_feed_message_bubble_tile_0" android:paddingLeft="12.0dp" android:paddingTop="10.0dp" android:paddingRight="12.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.social.reward.widget.RankAvatarView android:id="@id/user_avatar" android:layout_width="wrap_content" android:layout_height="wrap_content" app:arrow_icon_visible="false" app:avatar_divider="8.0dp" app:avatar_side_chief="16.0dp" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_70_light" android:ellipsize="end" android:id="@id/message_text" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="6.0dp" />
+    <com.dragon.read.base.basescale.ScaleImageView android:id="@id/right_arrow" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/global_next12" android:layout_marginStart="6.0dp" app:skinTintColor="@color/skin_color_gray_70_dark" />
+</LinearLayout>

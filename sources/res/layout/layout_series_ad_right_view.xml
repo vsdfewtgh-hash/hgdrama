@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.compose.AvatarComposeComponent android:layout_gravity="center_horizontal" android:id="@id/avatar_compose_component" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginBottom="12.0dp" />
+    <com.dragon.read.ad.shortseries.ui.SeriesAdCommentView android:layout_gravity="center_horizontal" android:id="@id/comment_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" />
+    <com.dragon.read.ad.shortseries.ui.SeriesAdDiggView android:layout_gravity="center_horizontal" android:id="@id/like_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" app:digg_animation_layout_size="46.0dp" app:digg_layout_size="46.0dp" app:digg_state_off_icon="@null" app:digg_state_on_icon="@null" />
+</merge>

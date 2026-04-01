@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/book_info" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.read.widget.ScaleBookCover android:id="@id/scale_book_cover" android:layout_width="120.0dp" android:layout_height="180.0dp" app:audio_width="45.0dp" app:baseScale="@integer/screen_default_scale_size" app:roundedCornerRadius="4.0dp" app:shadow_width="6.0dp" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="13.0sp" android:textColor="@color/color_FF000000" android:ellipsize="end" android:gravity="start|top" android:id="@id/name" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="8.0dp" android:maxLines="2" android:includeFontPadding="false" android:lineSpacingExtra="4.0dp" />
+    </LinearLayout>
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/color_66000000" android:id="@id/book_score" android:layout_width="68.0dp" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/book_info" app:layout_constraintVertical_bias="1.0" />
+</com.bytedance.article.common.impression.ImpressionConstraintLayout>

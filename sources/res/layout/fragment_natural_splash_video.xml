@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.novelvideo.SimpleVideoView android:id="@id/svv_videoView" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/sdv_cover" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+    <View android:id="@id/v_intercept_click" android:layout_width="match_parent" android:layout_height="match_parent" />
+</merge>

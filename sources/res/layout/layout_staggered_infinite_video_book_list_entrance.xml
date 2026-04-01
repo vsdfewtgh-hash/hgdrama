@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:id="@id/root_view" android:background="@color/skin_color_gold_brand_10_light" android:paddingTop="3.0dp" android:paddingBottom="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="6.0dp" android:paddingEnd="6.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/skin_color_gold_brand_light" android:gravity="center_vertical" android:id="@id/info_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+    <com.dragon.read.base.basescale.ScaleImageView android:id="@id/arrow_icon" android:layout_width="10.0dp" android:layout_height="10.0dp" android:src="@drawable/skin_icon_arrow_gold_light" app:skinTintColor="@color/skin_color_gold_brand_dark" skinTintLightColor="@color/skin_color_gold_brand_light" />
+</LinearLayout>

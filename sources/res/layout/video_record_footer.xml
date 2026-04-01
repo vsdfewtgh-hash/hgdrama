@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_width="match_parent" android:layout_height="1.0dp" />
+    <include android:id="@id/all_has_shown" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/holder_video_record_done" />
+    <include android:id="@id/load_more" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/holder_video_record_loading" />
+</FrameLayout>

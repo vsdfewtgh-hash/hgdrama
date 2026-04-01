@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/reward_bubble" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="8.0sp" android:textColor="@color/color_FFFFFF" android:ellipsize="end" android:gravity="center" android:id="@id/bubble_text" android:background="@drawable/community_bg_bubble_text" android:paddingLeft="4.0dp" android:paddingRight="4.0dp" android:layout_width="wrap_content" android:layout_height="14.0dp" android:layout_marginBottom="3.0dp" android:text="@string/bubble_pay_free" android:maxLines="1" android:includeFontPadding="false" android:maxLength="10" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/bubble_arrow" android:layout_width="9.0dp" android:layout_height="4.0dp" android:layout_marginTop="13.0dp" android:src="@drawable/community_bg_bubble_arrow" android:scaleType="fitXY" android:layout_marginEnd="4.0dp" app:layout_constraintEnd_toEndOf="@id/bubble_text" app:layout_constraintTop_toTopOf="@id/bubble_text" />
+</androidx.constraintlayout.widget.ConstraintLayout>

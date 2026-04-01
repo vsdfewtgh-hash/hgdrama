@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/shadow_bg" android:background="@drawable/audio_shadow_global_player" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:layout_width="164.0dp" android:layout_height="46.0dp">
+        <View android:id="@id/bg_view" android:background="@drawable/bg_audio_float_day" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <RelativeLayout android:id="@id/global_player_layout" android:clipChildren="false" android:clipToPadding="false" android:layout_width="164.0dp" android:layout_height="46.0dp" android:layout_centerHorizontal="true">
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center" android:id="@id/cl_book_cover_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_centerVertical="true">
+                <com.facebook.drawee.view.SimpleDraweeView android:id="@id/book_cover" android:layout_width="38.0dp" android:layout_height="38.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:placeholderImage="@null" app:roundAsCircle="true" app:x2c_placeholderImage="@null" />
+                <View android:id="@id/book_cover_mask" android:background="@drawable/global_player_book_cover_mask_new" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <FrameLayout android:id="@id/toggle_layout" android:layout_width="28.0dp" android:layout_height="28.0dp" android:layout_marginLeft="14.0dp" android:layout_toRightOf="@id/cl_book_cover_layout" android:layout_centerVertical="true">
+                <ImageView android:layout_gravity="center" android:id="@id/toggle" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/fqbase_audio_icon_float_play_new" />
+            </FrameLayout>
+            <ImageView android:layout_gravity="center" android:id="@id/catalog_view" android:layout_width="28.0dp" android:layout_height="28.0dp" android:layout_marginLeft="14.0dp" android:src="@drawable/fqbase_audio_icon_float_catalog_view" android:layout_toRightOf="@id/toggle_layout" android:layout_centerVertical="true" />
+            <FrameLayout android:id="@id/close" android:layout_width="28.0dp" android:layout_height="28.0dp" android:layout_marginLeft="6.0dp" android:layout_toRightOf="@id/catalog_view" android:layout_centerVertical="true">
+                <ImageView android:layout_gravity="center" android:id="@id/close_image" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/audio_icon_float_close_new" />
+            </FrameLayout>
+        </RelativeLayout>
+    </FrameLayout>
+</merge>

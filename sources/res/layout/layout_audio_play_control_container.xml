@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/play_control_button_container" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/catalog_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginBottom="3.0dp" android:minWidth="48.0dp" android:layout_marginStart="8.0dp" android:layout_alignParentStart="true">
+        <ImageView android:id="@id/iv_catalog_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/audio_icon_catalog_line" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/immersive_white_40" android:id="@id/catalog" android:paddingTop="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/catalog" app:layout_constraintEnd_toEndOf="@id/iv_catalog_icon" app:layout_constraintStart_toStartOf="@id/iv_catalog_icon" app:layout_constraintTop_toBottomOf="@id/iv_catalog_icon" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/play_prev_container" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_centerVertical="true" android:layout_marginEnd="40.0dp" android:layout_toStartOf="@id/play_toggle">
+        <ImageView android:id="@id/play_prev" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/audio_play_prev_v2" />
+    </FrameLayout>
+    <com.dragon.read.component.audio.impl.ui.widget.AudioPlayButton android:id="@id/play_toggle" android:layout_width="60.0dp" android:layout_height="60.0dp" android:src="@drawable/audio_play_play_v2" android:layout_centerInParent="true" />
+    <FrameLayout android:id="@id/play_next_container" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_centerVertical="true" android:layout_marginStart="40.0dp" android:layout_toEndOf="@id/play_toggle">
+        <ImageView android:id="@id/play_next" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/audio_play_next_v2" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/timer_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginBottom="3.0dp" android:minWidth="48.0dp" android:layout_marginEnd="8.0dp" android:layout_alignParentEnd="true">
+        <ImageView android:id="@id/iv_set_timer_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/audio_icon_time_new_v2" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/immersive_white_40" android:id="@id/tv_set_timer" android:paddingTop="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/audio_speech_set_timer" />
+    </LinearLayout>
+</RelativeLayout>

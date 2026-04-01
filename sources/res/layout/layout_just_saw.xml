@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/bg_just_saw" android:layout_width="100.0dp" android:layout_height="36.0dp" app:skinTintBgColor="@color/skin_tint_color_1C1C1C"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_gray_color_light" android:id="@id/just_watched" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/just_watched" android:layout_marginStart="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:layout_marginStart="4.0dp" app:layout_constraintBottom_toBottomOf="@id/just_watched" app:layout_constraintLeft_toRightOf="@id/just_watched" app:layout_constraintTop_toTopOf="@id/just_watched" />
+</androidx.constraintlayout.widget.ConstraintLayout>

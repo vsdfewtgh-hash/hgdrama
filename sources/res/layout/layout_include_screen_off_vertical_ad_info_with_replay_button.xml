@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_ad_info_layout" android:paddingTop="12.0dp" android:paddingBottom="25.0dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:visibility="visible" layout="@layout/layout_include_ad_info" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/linlay_replay_region" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="20.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@color/color_FFFFFF" android:gravity="center" android:id="@id/tv_replay_button" android:background="@drawable/shape_screen_off_ad_coin_button_bg" android:layout_width="0.0dp" android:layout_height="32.0dp" android:layout_weight="1.0" />
+        <LinearLayout android:id="@id/fl_transform_area" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="@color/color_FFFFFF" android:gravity="center" android:id="@id/tv_transform_button" android:background="@drawable/shape_audio_patch_ad_transform_button" android:layout_width="120.0dp" android:layout_height="32.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

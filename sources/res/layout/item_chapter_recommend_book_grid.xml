@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionLinearLayout android:orientation="vertical" android:layout_width="64.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.widget.bookcover.CommonBookCover android:id="@id/book_cover" android:layout_width="match_parent" android:layout_height="96.0dp" />
+    <TextView android:textSize="14.0sp" android:id="@id/tv_book_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:maxLines="2" android:minLines="2" android:lineSpacingExtra="5.0dp" />
+    <TextView android:textSize="12.0sp" android:id="@id/tv_score" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" />
+</com.bytedance.article.common.impression.ImpressionLinearLayout>

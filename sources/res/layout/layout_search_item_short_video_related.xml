@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="4.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleTextView android:textColor="@color/skin_color_ff1b1b1b_light" android:id="@id/cell_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="16.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/cell_more" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="16.0dp" app:layout_constraintBottom_toBottomOf="@id/cell_title" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/cell_title">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/more" android:includeFontPadding="false" />
+        <com.dragon.read.base.basescale.ScaleImageView android:layout_width="10.0dp" android:layout_height="10.0dp" android:src="@drawable/skin_icon_subscribe_gray_arrow_light" />
+    </LinearLayout>
+    <com.dragon.read.widget.swipecard.FrameLayoutFix android:id="@id/related_list_container" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/cell_title">
+        <include android:layout_gravity="end|center" android:id="@id/related_layout_flip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/video_recent_card_filp_margin_start" layout="@layout/layout_flip_page_end_v3" />
+        <com.dragon.read.widget.OverScrollLayout android:id="@id/over_scroll_layout" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.dragon.read.widget.OnlyScrollRecyclerViewV2 android:layout_gravity="bottom" android:id="@id/rv_related_list" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" android:nestedScrollingEnabled="false" />
+        </com.dragon.read.widget.OverScrollLayout>
+    </com.dragon.read.widget.swipecard.FrameLayoutFix>
+</androidx.constraintlayout.widget.ConstraintLayout>

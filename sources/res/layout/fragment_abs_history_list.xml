@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/fragment_abs_history_list_0" android:background="@color/skin_color_bg_ff_light" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.InterceptFrameLayout android:id="@id/intercept_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <FrameLayout android:id="@id/header_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:alpha="0.9999">
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="18.0sp" android:textColor="@color/skin_color_black_light" android:gravity="bottom" android:id="@id/header_tv" android:background="@color/color_FFFFFF" android:paddingTop="19.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="20.0dp" app:skinTintBgColor="@color/skin_color_bg_f6_dark" style="@style/fqbase_BoldText" />
+        </FrameLayout>
+    </com.dragon.read.widget.InterceptFrameLayout>
+    <com.dragon.read.widget.CommonErrorView android:id="@id/layout_empty" android:background="@color/skin_color_bg_ff_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.read.widget.DragonLoadingFrameLayout android:id="@id/loading_layout" android:background="@color/skin_color_bg_ff_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

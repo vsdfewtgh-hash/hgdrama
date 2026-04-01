@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/content_layout" android:background="@color/skin_color_bg_ff_light" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleImageView android:id="@id/back_iv" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/global_back24" android:layout_marginStart="16.0dp" app:layout_constraintBottom_toBottomOf="@id/title_tv" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/title_tv" app:skinTintColor="@color/skin_color_black_dark" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_18" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/title_tv" android:layout_width="wrap_content" android:layout_height="44.0dp" android:text="@string/push_notification" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/push_item_rv" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/title_tv" />
+</androidx.constraintlayout.widget.ConstraintLayout>

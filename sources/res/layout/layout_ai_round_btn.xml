@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/btn_icon" android:layout_width="16.0dp" android:layout_height="16.0dp" />
+    <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/color_immersive_white" android:id="@id/btn_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="1.0px" android:layout_marginStart="4.0dp" />
+</merge>

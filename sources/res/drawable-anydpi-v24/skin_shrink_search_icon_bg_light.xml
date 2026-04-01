@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="44.0dp" android:width="58.0dp" android:viewportWidth="58.0" android:viewportHeight="44.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$skin_shrink_search_icon_bg_light__0" android:pathData="M0,0H58V44H0V0Z" />
+</vector>

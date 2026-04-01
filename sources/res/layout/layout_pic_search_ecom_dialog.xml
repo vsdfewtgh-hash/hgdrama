@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.component.biz.impl.search.picturesearch.ecom.dialog.PicSearchEComSwipeCeilingLayout android:id="@id/root_view" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:id="@id/pic_search_ecom_dialog_container" android:background="@color/color_F6F6F6" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:id="@id/pic_search_ecom_dialog_content_container" android:layout_width="match_parent" android:layout_height="match_parent">
+                <FrameLayout android:id="@id/pic_search_ecom_dialog_header" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="84.0dp" android:paddingStart="16.0dp">
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/pic_search_ecom_dialog_header_items" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginTop="20.0dp" android:layout_marginStart="32.0dp" />
+                    <View android:layout_gravity="start" android:id="@id/mask_header_left" android:background="@drawable/pic_search_ecom_dialog_header_mask_left" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="52.0dp" android:layout_marginTop="20.0dp" android:layout_marginStart="32.0dp" />
+                    <View android:layout_gravity="end" android:id="@id/mask_header_right" android:background="@drawable/pic_search_ecom_dialog_header_mask_right" android:layout_width="16.0dp" android:layout_height="52.0dp" android:layout_marginTop="20.0dp" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/pic_search_ecom_content_container" android:background="@drawable/pic_search_ecom_dialog_gradient" android:layout_width="match_parent" android:layout_height="match_parent" />
+            </LinearLayout>
+            <com.dragon.read.widget.CommonErrorView android:id="@id/error_view" android:tag="special_value_163" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <ImageView android:id="@id/pic_search_ecom_dialog_close" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="34.0dp" android:src="@drawable/pic_search_ecom_panel_close" android:layout_marginStart="12.0dp" />
+            <View android:layout_gravity="center_horizontal" android:background="@drawable/pic_search_ecom_line_bg" android:layout_width="36.0dp" android:layout_height="4.0dp" android:layout_marginTop="8.0dp" />
+        </FrameLayout>
+    </com.dragon.read.component.biz.impl.search.picturesearch.ecom.dialog.PicSearchEComSwipeCeilingLayout>
+</FrameLayout>

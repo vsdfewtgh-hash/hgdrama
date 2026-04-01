@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.swipeback.SwipeBackLayout android:layout_gravity="bottom" android:id="@id/swipe_layout" android:layout_width="match_parent" android:layout_height="wrap_content" app:isEdgeSwipeOnly="false" app:isSideSlipPullDownEnabled="true" app:track_edge="top"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="bottom" android:orientation="vertical" android:id="@id/content_view" android:background="@drawable/skin_shape_top12r_ffffff_light" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <FrameLayout android:id="@id/header_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:layout_gravity="start|center" android:id="@id/exit_btn" android:background="@drawable/skin_icon_preference_pull_down_light" android:layout_width="@dimen/pad_fit_icon_size_20" android:layout_height="@dimen/pad_fit_icon_size_24" android:layout_marginStart="@dimen/pad_fit_margin_side_16" />
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/pad_fit_filter_dialog_title_text_size" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:layout_gravity="center" android:id="@id/title_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="20.0dp" android:includeFontPadding="false" />
+        </FrameLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/pad_fit_margin_side_16" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <FrameLayout android:id="@id/footer_layout" android:background="@color/skin_color_bg_fa_light" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:background="@color/skin_color_gray_06_light" android:layout_width="match_parent" android:layout_height="0.5dp" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/pad_fit_margin_side_16" android:layout_marginRight="@dimen/pad_fit_margin_side_16" android:layout_marginHorizontal="@dimen/pad_fit_margin_side_16">
+                <FrameLayout android:layout_gravity="center_vertical" android:id="@id/clear_btn_container" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/pad_fit_filter_dialog_bottom_button_text_size" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:gravity="center" android:layout_gravity="center" android:id="@id/clear_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/multi_filter_dialog_clear" />
+                </FrameLayout>
+                <com.dragon.read.widget.brandbutton.BrandTextButton android:textSize="@dimen/pad_fit_filter_dialog_bottom_button_text_size" android:textStyle="bold" android:textColor="@color/filter_dialog_confirm_txt" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/confirm_btn" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="7.0dp" android:layout_marginBottom="7.0dp" android:layout_weight="1.0" app:brandStyleType="@integer/fqbase_brand_gradient" app:buttonCornerRadius="@dimen/common_brand_button_radius" app:heightPercentRadius="@dimen/fqbase_height_percent_radius" />
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+</com.dragon.read.widget.swipeback.SwipeBackLayout>

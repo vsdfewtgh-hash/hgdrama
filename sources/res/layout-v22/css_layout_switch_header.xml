@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0sp" android:layout_gravity="start|center" android:id="@id/title_view" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/BoldText" />
+    <LinearLayout android:layout_gravity="end|center" android:id="@id/layout_switch_view" android:padding="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="12.0sp" android:id="@id/switch_hot" android:paddingLeft="8.0dp" android:paddingTop="4.0dp" android:paddingRight="8.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/switch_hot" android:paddingHorizontal="8.0dp" android:paddingVertical="4.0dp" />
+        <TextView android:textSize="12.0sp" android:id="@id/switch_last" android:paddingLeft="8.0dp" android:paddingTop="4.0dp" android:paddingRight="8.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/switch_last" android:paddingHorizontal="8.0dp" android:paddingVertical="4.0dp" />
+    </LinearLayout>
+</FrameLayout>

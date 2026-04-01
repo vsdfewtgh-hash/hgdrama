@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/base_content" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.refresh.SuperSwipeRefreshLayout android:id="@id/refresh_layout" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.read.component.biz.impl.bookshelf.booklayout.recyclerview.NestedBookshelfRecyclerview android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </com.dragon.read.widget.refresh.SuperSwipeRefreshLayout>
+    <com.dragon.read.widget.CommonErrorView android:id="@id/layout_empty" android:background="@color/skin_color_bg_ff_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="100.0dp" />
+    <com.dragon.read.widget.DragonLoadingFrameLayout android:id="@id/loading_layout" android:background="@color/skin_color_bg_ff_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <include android:id="@id/fold_btn" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="56.0dp" android:layout_marginBottom="10.0dp" android:alpha="0.0" android:translationY="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" layout="@layout/layout_shadow_button" />
+</androidx.constraintlayout.widget.ConstraintLayout>

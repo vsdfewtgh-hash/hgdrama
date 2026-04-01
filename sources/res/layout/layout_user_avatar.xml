@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.social.tab.page.feed.view.InterceptTouchConstraintLayout android:id="@id/root_view" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.social.comment.ui.AvatarView android:id="@id/img_avatar" android:layout_width="64.0dp" android:layout_height="64.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" app:placeholderImage="@null" app:placeholderImageScaleType="fitXY" app:roundAsCircle="true" app:roundingBorderColor="@color/color_000000_06" app:roundingBorderPadding="0.5dp" app:roundingBorderWidth="0.5dp" app:skinDarkMask="@color/skin_dark_mask_default" />
+    <ImageView android:layout_gravity="center" android:id="@id/icon_attach" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" app:layout_constraintBottom_toBottomOf="@id/img_avatar" app:layout_constraintRight_toRightOf="@id/img_avatar" />
+</com.dragon.read.social.tab.page.feed.view.InterceptTouchConstraintLayout>

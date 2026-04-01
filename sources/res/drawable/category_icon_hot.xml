@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <padding android:left="4.0dp" android:top="3.0dp" android:right="4.0dp" android:bottom="3.0dp" />
+    <corners android:topRightRadius="@dimen/new_cayegory_hot_item_label_radius" android:bottomLeftRadius="@dimen/new_cayegory_hot_item_label_radius" />
+    <solid android:color="@color/color_FFFA6725" />
+</shape>

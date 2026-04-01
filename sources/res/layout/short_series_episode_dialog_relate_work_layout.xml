@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textColor="@color/skin_color_black_light" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/episode_dialog_origin_novel_and_more" android:layout_marginStart="16.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:gravity="center_vertical" android:id="@id/more_series_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="16.0dp" app:layout_constraintBottom_toBottomOf="@id/title" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/title">
+        <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/show_all_content" app:layout_constraintBottom_toBottomOf="@id/title" app:layout_constraintEnd_toStartOf="@id/right_arrow" app:layout_constraintTop_toTopOf="@id/title" />
+        <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleImageView android:id="@id/right_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/episode_dialog_related_works_arrow" app:layout_constraintBottom_toBottomOf="@id/title" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/title" />
+    </LinearLayout>
+    <com.dragon.read.social.ui.GradientBlendModeFrameLayout android:layout_width="match_parent" android:layout_height="match_parent" app:edgeSizeLeft="12.0dp" app:edgeSizeRight="12.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/title">
+        <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/related_works_recycler" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" />
+    </com.dragon.read.social.ui.GradientBlendModeFrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="4.0dp" android:width="11.0dp" android:viewportWidth="11.0" android:viewportHeight="4.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:name="Polygon 3" android:fillColor="#66000000" android:pathData="M4.92142,0.317821 C5.11384,0.138859,5.41195,0.139381,5.60374,0.319014 L8.0532,2.61321 C8.67412,3.19478,9.43316,3.60829,10.2585,3.81463 L11,4 L0,4 L0.47053,3.84316 C1.14895,3.61702,1.77096,3.24799,2.2946,2.76096 L4.92142,0.317821 Z" />
+</vector>

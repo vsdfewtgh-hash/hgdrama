@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/frg_comic_layout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.component.comic.impl.comic.ui.ComicViewLayout android:id="@id/layout_comic_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.read.component.comic.impl.comic.bookend.ComicReaderPeripheralWidget android:layout_gravity="end|bottom" android:id="@id/comicReaderPeripheral" android:layout_width="wrap_content" android:layout_height="22.0dp" android:layout_marginBottom="12.0dp" />
+    <com.dragon.read.base.skin.skinview.SkinLayout android:id="@id/comic_skin_layout" android:background="@color/color_000000_40" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.read.component.comic.impl.comic.ui.widget.ComicReaderProgressBarWidget android:id="@id/comic_reader_progress_bar_widget" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.read.component.comic.impl.comic.detail.widget.ComicReaderAutoReadWidget android:id="@id/comic_reader_auto_read_widget" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <View android:id="@id/comicBackgroundContainer" android:background="@color/color_80000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <View android:id="@id/forceDismissMenu" android:background="@color/transparent" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.read.component.comic.impl.comic.ui.widget.ComicBottomNavigation android:layout_gravity="bottom" android:id="@id/comic_bottom_widget" android:visibility="gone" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.dragon.read.component.comic.impl.comic.ui.widget.ComicReaderHeader android:id="@id/comic_header" android:background="@color/comic_reader_normal_color" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/comic_reader_header_height" />
+    <com.dragon.read.component.comic.impl.comic.ui.widget.ComicReaderNewcomerGuider android:id="@id/comic_guidance_content" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/comic_white_container" android:background="@color/skin_color_bg_ff_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.dragon.read.widget.DragonLoadingFrameLayout android:layout_gravity="center" android:id="@id/comic_page_loading" android:focusable="false" android:focusableInTouchMode="false" android:visibility="gone" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.dragon.read.widget.CommonErrorView android:id="@id/comic_reader_net_error" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <View android:id="@id/comic_white_container_dark_mask" android:background="@color/color_000000_40" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+    <View android:id="@id/comic_reader_lightness_mask" android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.0" />
+</FrameLayout>

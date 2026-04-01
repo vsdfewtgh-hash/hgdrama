@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.OnlyScrollRecyclerView android:id="@id/emoji_pager_recycler_view" android:paddingTop="4.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="14.0dp" android:paddingEnd="14.0dp" />
+    <FrameLayout android:id="@id/emoji_delete_btn_panel" android:paddingBottom="17.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:paddingEnd="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent">
+        <ImageView android:id="@id/emoji_delete_btn" android:background="@drawable/bg_emoji_delete_btn" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="44.0dp" android:layout_height="30.0dp" android:src="@drawable/icon_emoji_delete" android:paddingStart="11.0dp" android:paddingEnd="13.0dp" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

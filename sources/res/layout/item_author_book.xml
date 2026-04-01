@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionLinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.ScaleBookCover android:id="@id/book_cover" android:layout_width="68.0dp" android:layout_height="102.0dp" app:disableScale="true" app:shadow_width="6.0dp" />
+    <TextView android:textSize="15.0sp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/book_name" android:layout_width="68.0dp" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:maxLines="2" android:lineSpacingExtra="3.0dp" />
+</com.bytedance.article.common.impression.ImpressionLinearLayout>

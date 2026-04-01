@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_container" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.CommonTitleBar android:id="@id/ctb_title_bar" android:background="@color/color_white" android:layout_width="match_parent" android:layout_height="44.0dp" app:ctb_isOverStatusBar="true" app:ctb_leftIcon="@null" app:ctb_titleText="@string/shortcut_activity_title" app:enableScale="true" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/ctb_title_bar">
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_content_container" android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="16.0dp">
+            <com.dragon.read.widget.AlignTextView android:textSize="14.0sp" android:textColor="@color/color_000000_70" android:id="@id/tv_common_introduction" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/shortcut_activity_common_introduction" />
+            <com.dragon.read.widget.AlignTextView android:textSize="16.0sp" android:textColor="@color/color_000000" android:id="@id/tv_brand_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" />
+            <com.dragon.read.widget.AlignTextView android:textSize="14.0sp" android:textColor="@color/color_000000_70" android:id="@id/tv_brand_introduction" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="4.0dp" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/ft_container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.refresh.SuperSwipeRefreshLayout android:id="@id/swipe_refresh_layout" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.read.editor.InfiniteFloatingContainer android:id="@id/floating_container" android:paddingBottom="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingEnd="12.0dp" />
+</FrameLayout>

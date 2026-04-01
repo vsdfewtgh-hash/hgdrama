@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/outline" android:top="0.0dp">
+        <shape>
+            <corners android:topLeftRadius="0.0dp" android:topRightRadius="0.0dp" />
+            <solid android:color="@color/skin_color_bg_card_161616" />
+        </shape>
+    </item>
+    <item android:id="@id/content">
+        <shape>
+            <corners android:topLeftRadius="0.0dp" android:topRightRadius="0.0dp" />
+            <solid android:color="@color/skin_color_bg_card_161616" />
+        </shape>
+    </item>
+</layer-list>

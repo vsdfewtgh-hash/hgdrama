@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.StretchLeftLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="36.0dp">
+        <androidx.appcompat.widget.AppCompatEditText android:textSize="14.0sp" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/search_editor_bar" android:paddingBottom="9.0dp" android:layout_width="match_parent" android:layout_height="36.0dp" android:hint="@string/reader_search_hint" android:singleLine="true" android:includeFontPadding="false" android:inputType="text" android:imeOptions="actionSearch" android:textCursorDrawable="@drawable/skin_shape_edit_text_cursor_light" android:paddingStart="36.0dp" android:paddingEnd="40.0dp" />
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="start|center" android:id="@id/icon_search" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/fqreader_ic_menu_search" android:layout_marginStart="14.0dp" />
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end|center" android:id="@id/search_clear" android:paddingTop="13.0dp" android:paddingBottom="13.0dp" android:visibility="gone" android:layout_width="41.0dp" android:layout_height="36.0dp" android:scaleType="fitXY" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" />
+    </FrameLayout>
+    <TextView android:textSize="14.0sp" android:textColor="@color/color_303030_70" android:layout_gravity="center" android:id="@id/search_cancel" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:paddingStart="12.0dp" android:paddingEnd="20.0dp" />
+</androidx.appcompat.widget.StretchLeftLayout>

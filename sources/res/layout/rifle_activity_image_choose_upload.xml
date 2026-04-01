@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:paddingLeft="8.0dp" android:paddingTop="10.0dp" android:paddingRight="8.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="16.0sp" android:textColor="@color/color_BF161823" android:id="@id/tv_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/button_cancel" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/color_BF161823" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/camera_roll" android:layout_centerInParent="true" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/Primary" android:id="@id/tv_sure" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/button_sure_number" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_images" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/color_57161823" android:layout_gravity="center" android:id="@id/tv_no_image_hint" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_image_hint" />
+    </FrameLayout>
+</LinearLayout>

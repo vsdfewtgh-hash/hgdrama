@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.RoundCornerFrameLayout android:background="@color/minority_161616" android:layout_width="match_parent" android:layout_height="match_parent" app:fqbase_bottomLeftRadius="24.0dp" app:fqbase_topLeftRadius="24.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/container_preview" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.community.common.ui.image.LoadingImageLayout android:id="@id/loading_image_layout" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.read.base.basescale.ScaleImageView android:id="@id/iv_back" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_margin="16.0dp" android:tint="@color/immersive_white" app:srcCompat="@drawable/global_back24" />
+</com.dragon.read.widget.RoundCornerFrameLayout>

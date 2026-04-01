@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:id="@id/filter_tag_layout" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/card_view" android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardBackgroundColor="@color/transparent" app:cardCornerRadius="4.0dp" app:cardElevation="0.0dp">
+        <LinearLayout android:orientation="horizontal" android:id="@id/filter_tag_ll" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:paddingStart="14.0dp" android:paddingEnd="14.0dp">
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:gravity="center_vertical" android:id="@id/filter_tag_tv" android:padding="0.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="18.0dp" android:includeFontPadding="false" />
+            <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="center_vertical" android:id="@id/right_icon" android:visibility="gone" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/ic_global_unfold" android:layout_marginStart="2.0dp" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</merge>

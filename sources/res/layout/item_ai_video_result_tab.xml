@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="48.0dp" android:layout_height="67.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/target_blur_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/video_cover_image" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" app:placeholderImage="@color/color_gray_20_white" app:placeholderImageScaleType="centerCrop" />
+    </FrameLayout>
+    <com.dragon.community.common.ui.blurview.BlurView android:id="@id/background_blur_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:blurOverlayColor="@color/color_000000_30" />
+    <TextView android:textSize="9.0sp" android:textColor="@color/color_immersive_white" android:gravity="center" android:layout_gravity="start|top" android:id="@id/video_tag" android:layout_width="26.0dp" android:layout_height="16.0dp" android:text="@string/video_tag" style="@style/BoldText" />
+    <ImageView android:layout_gravity="center" android:id="@id/play_btn" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@null" />
+    <View android:layout_gravity="center|bottom" android:id="@id/progress_bar_background" android:visibility="gone" android:layout_width="match_parent" android:layout_height="4.0dp" android:layout_marginBottom="6.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" />
+    <View android:layout_gravity="start|bottom" android:id="@id/progress_bar_foreground" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="4.0dp" android:layout_marginBottom="6.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" />
+    <TextView android:textSize="9.0sp" android:textColor="@color/color_immersive_white" android:gravity="center_horizontal" android:layout_gravity="center|bottom" android:id="@id/error_text" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="6.0dp" android:text="@string/video_generate_fail" android:maxLines="1" style="@style/BoldText" />
+    <View android:id="@id/image_stroke" android:layout_width="match_parent" android:layout_height="match_parent" />
+</merge>

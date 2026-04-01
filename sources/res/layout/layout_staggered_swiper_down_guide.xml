@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/guide_layout" android:background="@drawable/shape_staggered_swiper_down_guide_bg_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="100.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center|bottom" android:orientation="horizontal" android:id="@id/guide_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp">
+        <ImageView android:id="@id/guide_icon" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/icon_staggered_swiper_down_guide_light" android:scaleType="fitCenter" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/guide_text_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/scroll_to_find_more" android:maxLines="1" android:layout_marginStart="4.0dp" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionLinearLayout android:orientation="vertical" android:id="@id/root" android:tag="layout/item_comic_hot_label_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleSimpleDraweeView android:id="@id/comic_cover" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="fitXY" app:placeholderImage="@null" app:placeholderImageScaleType="fitXY" app:roundedCornerRadius="4.0dp" />
+        <TextView android:textSize="10.0dp" android:textColor="@color/skin_color_white_light" android:gravity="center" android:layout_gravity="right|top" android:id="@id/finish_tag" android:background="@drawable/fqbase_bg_comic_finish_tag" android:paddingRight="1.0dp" android:visibility="gone" android:layout_width="32.0dp" android:layout_height="20.0dp" android:layout_marginTop="4.0dp" android:layout_marginRight="4.0dp" android:text="@string/book_status_finish_b" />
+        <View android:background="@color/skin_dark_mask_default" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:skinVisibleDark="true" />
+    </FrameLayout>
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/comic_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:maxLines="1" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:ellipsize="end" android:id="@id/comic_abstract" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="20.0dp" android:lines="1" />
+</com.bytedance.article.common.impression.ImpressionLinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/sdv_user_avatar" android:layout_width="22.0dp" android:layout_height="22.0dp" app:placeholderImage="@drawable/fqbase_icon_default_avatar_new" app:placeholderImageScaleType="fitXY" app:roundAsCircle="true" app:roundingBorderColor="@color/color_000000_10" app:roundingBorderPadding="0.5dp" app:roundingBorderWidth="0.5dp" />
+    <com.dragon.read.social.ui.title.UserInfoLayout android:id="@id/layout_user_info" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="8.0dp" app:disableClick="true" app:usernameText="14sp" />
+</LinearLayout>

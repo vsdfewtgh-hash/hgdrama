@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/skin_choose_silent_time_dialog_light" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="18.0sp" android:textColor="@color/skin_color_black_light" android:layout_gravity="center_horizontal" android:id="@id/title" android:paddingTop="20.0dp" android:paddingBottom="20.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/silent_time_title" android:paddingVertical="20.0dp" style="@style/BoldText" />
+    <com.dragon.read.plugin.im.recycler.IMRecyclerView android:id="@id/action_recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <View android:id="@id/line" android:background="@color/skin_color_gray_08_light" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/skin_color_orange_brand_light" android:gravity="center_horizontal" android:id="@id/check_button" android:paddingTop="14.0dp" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/check" android:paddingVertical="14.0dp" />
+</LinearLayout>

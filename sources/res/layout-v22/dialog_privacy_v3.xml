@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/root" android:background="@drawable/bg_privacy_dialog" android:layout_width="312.0dp" android:layout_height="442.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_privacy_dialog" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="28.0dp" android:layout_marginTop="140.0dp" android:layout_marginRight="28.0dp" android:layout_marginHorizontal="28.0dp">
+        <TextView android:theme="@style/BoldText" android:textSize="17.0sp" android:textColor="@color/day_night_title_color" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/dialog_title" android:layout_width="match_parent" android:layout_height="25.0dp" android:layout_marginTop="24.0dp" android:text="@string/privacy_protection_v3" android:maxLines="1" android:includeFontPadding="false" android:lineSpacingExtra="5.0dp" />
+        <View android:background="@drawable/day_night_privacy_linear_gradient" android:layout_width="match_parent" android:layout_height="12.0dp" android:rotation="180.0" android:translationZ="1.0dp" />
+        <ScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="-12.0dp" android:overScrollMode="never">
+            <TextView android:textSize="14.0sp" android:textColor="@color/day_night_privacy_text_color" android:textColorLink="@color/day_night_privacy_link_color" android:id="@id/dialog_message" android:paddingTop="12.0dp" android:paddingBottom="120.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/personal_information_protect_guide_v2" android:includeFontPadding="false" />
+        </ScrollView>
+    </LinearLayout>
+    <com.dragon.read.widget.RoundCornerFrameLayout android:layout_gravity="top" android:id="@id/privacy_header_bg" android:background="@drawable/bg_privacy_header_light" android:layout_width="match_parent" android:layout_height="140.0dp" app:fqbase_topLeftRadius="8.0dp" app:fqbase_topRightRadius="8.0dp" />
+</FrameLayout>

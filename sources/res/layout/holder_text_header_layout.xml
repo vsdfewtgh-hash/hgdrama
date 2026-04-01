@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/skin_color_gray_40_light" android:layout_gravity="start|center" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <LinearLayout android:layout_gravity="end|center" android:id="@id/fold_button" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/skin_color_gray_40_light" android:layout_gravity="center_vertical" android:id="@id/fold_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/expand_more" />
+        <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="center_vertical" android:id="@id/fold_icon" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/icon_category_tag_unfold" android:layout_marginStart="2.0dp" app:skinTintColor="@color/skin_color_gray_40_dark" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingLeft="16.0dp" android:paddingTop="28.0dp" android:paddingRight="16.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="16.0sp" android:textColor="@color/skin_color_black_light" android:id="@id/recommend_title" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/BoldText" />
+    <ImageView android:id="@id/img_more" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/global_next_bold16" app:layout_constraintBottom_toBottomOf="@id/recommend_title" app:layout_constraintStart_toEndOf="@id/recommend_title" app:layout_constraintTop_toTopOf="@id/recommend_title" app:skinTintColor="@color/skin_color_black_dark" app:skinTintLightColor="@color/skin_color_black_light" />
+    <FrameLayout android:id="@id/img_close_container" android:background="@drawable/fqbase_shape_border_radius_10" android:layout_width="19.0dp" android:layout_height="13.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:skinTintBgColor="@color/skin_color_gray_03_dark" app:skinTintBgLightColor="@color/skin_color_gray_03_light">
+        <ImageView android:layout_gravity="center" android:id="@id/img_close" android:layout_width="6.0dp" android:layout_height="6.0dp" android:src="@null" app:skinTintColor="@color/skin_color_gray_40_dark" app:skinTintLightColor="@color/skin_color_gray_40_light" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

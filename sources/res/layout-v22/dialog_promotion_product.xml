@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:layout_width="321.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="end" android:layout_width="300.0dp" android:layout_height="424.0dp">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/dialog_bg" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/dialog_dark_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="24.0dp" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom" android:layout_width="279.0dp" android:layout_height="400.0dp">
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/tv_dialog_title" android:layout_width="wrap_content" android:layout_height="28.0dp" android:layout_marginTop="@dimen/fqbase_dp_16" android:layout_marginStart="@dimen/fqbase_dp_16" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <TextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_tint_color_CCFFFFFF" android:gravity="center_vertical" android:id="@id/tv_dialog_subtitle" android:layout_width="wrap_content" android:layout_height="@dimen/fqbase_dp_20" android:layout_marginTop="2.0dp" android:includeFontPadding="false" android:layout_marginStart="@dimen/fqbase_dp_16" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_dialog_title" />
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_product_list" android:paddingLeft="@dimen/fqbase_dp_16" android:paddingTop="@dimen/fqbase_dp_14" android:paddingRight="@dimen/fqbase_dp_16" android:paddingBottom="@dimen/fqbase_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/fqbase_dp_16" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_dialog_subtitle" />
+            <com.dragon.read.component.biz.impl.ui.EcCouponActionButton android:layout_gravity="center_horizontal" android:id="@id/tv_jump" android:layout_width="188.0dp" android:layout_height="44.0dp" android:layout_marginBottom="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.dragon.read.base.skin.SkinMaskView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="24.0dp" app:radius="12.0dp" app:skin_mask_color="@color/color_33000000" />
+    </FrameLayout>
+    <ImageView android:id="@id/iv_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" android:src="@drawable/skin_dialog_close_icon_light" />
+</LinearLayout>

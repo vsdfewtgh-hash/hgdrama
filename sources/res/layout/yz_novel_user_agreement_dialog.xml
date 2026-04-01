@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@drawable/yz_novel_bg_common_dialog" android:layout_width="280.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:background="@drawable/yz_novel_bg_common_dialog" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#ff000000" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/dialog_title" android:layout_width="wrap_content" android:layout_height="25.0dp" android:layout_marginTop="32.0dp" android:text="@string/yz_welcome_user_novel" android:maxLines="1" android:includeFontPadding="false" android:lineSpacingExtra="5.0dp" />
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.bytedance.ug.sdk.yz.view.CoordinateTextView android:textSize="14.0sp" android:textColor="#99000000" android:textColorLink="#ff000000" android:id="@id/dialog_message" android:paddingLeft="28.0dp" android:paddingRight="28.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/yz_user_permission_dialog_content" android:maxLines="13" android:includeFontPadding="false" />
+                <View android:layout_gravity="bottom" android:background="@drawable/yz_novel_privacy_linear_gradient" android:layout_width="match_parent" android:layout_height="20.0dp" />
+            </FrameLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/common_layout" android:background="@drawable/yz_novel_bg_common_dialog" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="12.0dp" android:textColor="#99000000" android:textColorLink="#ff000000" android:layout_gravity="center_horizontal" android:id="@id/read_privacy" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" />
+                <TextView android:textSize="14.0dp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/agree" android:background="@drawable/yz_novel_shape_login_button_bg" android:paddingTop="9.0dp" android:paddingBottom="9.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/ss_label_agree" android:paddingStart="48.0dp" android:paddingEnd="48.0dp" />
+                <TextView android:textSize="12.0dp" android:textColor="#66000000" android:gravity="center" android:layout_gravity="center" android:id="@id/exit_app" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="12.0dp" android:text="@string/ss_label_disagree" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

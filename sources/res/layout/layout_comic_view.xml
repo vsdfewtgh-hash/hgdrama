@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.comic.lib.ui.firstLastTips.OverScrollView android:id="@id/over_scroll_view" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" app:bottomOverScroll="148.0dp" app:enableEdgeGlow="false" app:enableOverFling="false" app:frictionFactorX="0.5" app:frictionFactorY="0.5" app:leftOverScroll="164.0dp" app:rightOverScroll="164.0dp" app:topOverScroll="148.0dp">
+        <FrameLayout android:id="@id/comic_container" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.dragon.comic.lib.view.ComicView android:id="@id/comic_view" android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <include layout="@layout/layout_comic_first_last_scroll_tip" />
+            <FrameLayout android:id="@id/comic_view_top_frame" android:background="@color/transparent" android:focusable="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </FrameLayout>
+    </com.dragon.comic.lib.ui.firstLastTips.OverScrollView>
+</FrameLayout>

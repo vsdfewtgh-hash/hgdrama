@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/panel_root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.textfield.TextInputEditText android:textSize="14.0sp" android:textColor="@color/color_black" android:textColorHint="@color/color_gray_40" android:gravity="center_vertical" android:id="@id/text_et" android:background="@color/color_gray_03" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="16.0dp" android:maxHeight="50.0dp" android:minHeight="36.0dp" android:hint="@string/input_text_hint" android:maxLines="2" android:minLines="1" android:imeOptions="actionNone" android:textCursorDrawable="@drawable/skin_shape_edit_text_cursor_light" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" android:layout_toStartOf="@id/commit_iv" android:layout_alignParentStart="true" />
+    <ImageView android:id="@id/commit_iv" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/icon_confirm_28" android:layout_alignTop="@id/text_et" android:layout_alignBottom="@id/text_et" android:layout_marginEnd="16.0dp" android:layout_alignParentEnd="true" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/stencil_list_rv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/text_et" android:layout_marginStart="9.0dp" android:layout_marginEnd="9.0dp" />
+</RelativeLayout>

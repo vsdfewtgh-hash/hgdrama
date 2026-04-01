@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/layout_follow" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_color_gray_70_light" android:gravity="center" android:id="@id/tv_follow_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/fqbase_dp_2" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/skin_color_gray_70_light" android:gravity="center" android:id="@id/tv_follow_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/skin_color_gray_70_light" android:gravity="center" android:id="@id/tv_follow_suffix" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/follow" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/layout_fans" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_color_gray_70_light" android:gravity="center" android:id="@id/tv_fans_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/fqbase_dp_16" android:layout_marginEnd="@dimen/fqbase_dp_2" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/skin_color_gray_70_light" android:gravity="center" android:id="@id/tv_fans_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/skin_color_gray_70_light" android:gravity="center" android:id="@id/tv_fans_suffix" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fans" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/layout_receive_likes" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_color_gray_70_light" android:gravity="center" android:id="@id/tv_receive_likes_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/fqbase_dp_16" android:layout_marginEnd="@dimen/fqbase_dp_2" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/skin_color_gray_70_light" android:gravity="center" android:id="@id/tv_receive_likes_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/skin_color_gray_70_light" android:gravity="center" android:id="@id/tv_receive_likes_suffix" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/receive_likes" />
+    </LinearLayout>
+</LinearLayout>

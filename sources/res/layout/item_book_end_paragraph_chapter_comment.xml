@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/item_post" android:paddingTop="10.0dp" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/layout_post" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/tv_title" app:layout_goneMarginTop="14.0dp">
+        <com.dragon.read.social.ui.CommentTextView android:textSize="16.0sp" android:textColor="@color/color_303030_70" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:lineSpacingExtra="4.0dp" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/color_527EB0" android:gravity="end|bottom" android:layout_gravity="end|bottom" android:id="@id/tv_content_more" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/more" />
+    </FrameLayout>
+    <TextView android:textSize="12.0sp" android:textColor="@color/color_303030_40" android:ellipsize="end" android:id="@id/tv_info" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:maxLines="1" app:layout_constraintTop_toBottomOf="@id/layout_post" />
+    <View android:id="@id/divider_line" android:background="@color/color_000000_10" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="14.0dp" app:layout_constraintTop_toBottomOf="@id/tv_info" />
+</LinearLayout>

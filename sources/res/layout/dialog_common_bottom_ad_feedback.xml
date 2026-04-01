@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="bottom" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/container_layout" android:background="@drawable/ad_feedback_dialog_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="64.0dp">
+            <ImageView android:id="@id/close_btn" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginLeft="16.0dp" android:scaleType="fitXY" android:layout_centerVertical="true" />
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#1b1b1b" android:id="@id/title_dialog" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:text="为什么不喜欢该内容？" android:layout_centerInParent="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#1b1b1b" android:id="@id/title_dislike" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:text="💔 我不想看" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="12.0dp" android:layout_marginRight="10.0dp" />
+        <View android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="16.0dp" android:layout_marginTop="12.0dp" android:layout_marginRight="16.0dp" />
+        <RelativeLayout android:id="@id/report_btn_title" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#161823" android:id="@id/title_report" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:text="⚠️ 我要举报" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/report_btn" android:background="@drawable/ad_feedback_reason_default_bg" android:layout_width="match_parent" android:layout_height="53.0dp" android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="16.0dp">
+            <ImageView android:id="@id/little_icon_report" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginLeft="12.0dp" android:src="@drawable/ad_report_little_icon" android:scaleType="fitXY" android:layout_centerVertical="true" />
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#161823" android:id="@id/title_report_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="举报" android:layout_toRightOf="@id/little_icon_report" android:layout_centerVertical="true" />
+            <ImageView android:id="@id/ad_feedback_arrow_icon" android:padding="10.0dp" android:layout_width="36.0dp" android:layout_height="36.0dp" android:layout_marginRight="6.0dp" android:src="@drawable/ad_feedback_arrow_icon" android:scaleType="fitXY" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <TextView android:textSize="15.0sp" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/submit_btn" android:background="@drawable/ad_feedback_submit_btn_bg_forbid" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginLeft="59.0dp" android:layout_marginTop="32.0dp" android:layout_marginRight="59.0dp" android:layout_marginBottom="32.0dp" android:text="提交" android:alpha="0.5" />
+    </LinearLayout>
+</RelativeLayout>

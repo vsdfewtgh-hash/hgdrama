@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/fqbase_bg_rectangle_radius_6" android:layout_width="wrap_content" android:layout_height="30.0dp" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" android:layout_marginEnd="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/forum_avatar" android:layout_width="16.0dp" android:layout_height="16.0dp" app:roundAsCircle="true" app:roundingBorderColor="@color/skin_color_gray_06_light" app:roundingBorderPadding="0.5dp" app:roundingBorderWidth="0.5dp" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_70_light" android:id="@id/forum_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="4.0dp" />
+    <ImageView android:id="@id/forum_delete" android:background="@drawable/icon_editor_select_forum_delete" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginStart="2.0dp" />
+</LinearLayout>

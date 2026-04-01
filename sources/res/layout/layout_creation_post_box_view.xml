@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/root_view" android:background="@drawable/icon_creation_post_box_view_shadow" android:layout_width="126.0dp" android:layout_height="64.0dp">
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/box_view_bg" android:background="@drawable/skin_shape_creation_post_box_view_light" android:layout_width="102.0dp" android:layout_height="40.0dp" android:paddingStart="14.0dp" android:paddingEnd="14.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:ellipsize="none" android:id="@id/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/next_post" android:singleLine="true" android:layout_marginStart="2.0dp" android:layout_marginEnd="4.0dp" style="@style/BoldText" />
+            <ImageView android:id="@id/arrow_down_btn" android:layout_width="12.0dp" android:layout_height="6.0dp" android:src="@drawable/skin_icon_creation_post_arrow_down_light" />
+        </LinearLayout>
+    </FrameLayout>
+</merge>

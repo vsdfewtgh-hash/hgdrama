@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:topLeftRadius="@dimen/short_series_recommend_video_cover_radius" android:topRightRadius="@dimen/short_series_recommend_video_cover_radius" android:bottomLeftRadius="0.0dp" android:bottomRightRadius="0.0dp" />
+    <gradient android:startColor="#4c000000" android:endColor="#00000000" android:angle="270.0" />
+</shape>

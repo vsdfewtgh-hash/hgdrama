@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.widget.BlurShadowView android:layout_gravity="center" android:id="@id/bsv_shadow" android:layout_width="44.0dp" android:layout_height="44.0dp" />
+    <FrameLayout android:id="@id/fl_cart" android:background="@drawable/shape_ec_mall_cart_light" android:layout_width="44.0dp" android:layout_height="44.0dp">
+        <ImageView android:layout_gravity="center" android:id="@id/iv_cart" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/icon_ec_mall_cart_light" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="end|top" android:id="@id/fl_red_dot_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:layout_marginEnd="3.0dp">
+        <View android:layout_gravity="center" android:id="@id/v_red_dot_bg" android:background="@drawable/shape_ec_mall_cart_red_dot_bg" android:layout_width="18.0dp" android:layout_height="18.0dp" />
+        <View android:layout_gravity="center" android:id="@id/v_red_dot" android:background="@drawable/shape_ec_mall_cart_red_dot" android:layout_width="@dimen/fqbase_dp_16" android:layout_height="@dimen/fqbase_dp_16" />
+        <TextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_red_dot_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ec_mall_cart_red_dot_text" android:includeFontPadding="false" />
+    </FrameLayout>
+</FrameLayout>

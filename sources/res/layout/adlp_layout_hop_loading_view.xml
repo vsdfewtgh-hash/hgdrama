@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:id="@id/adlp_hop_loading_layout" android:background="@drawable/adlp_hop_tip_layout_bg" android:paddingLeft="10.0dp" android:paddingTop="16.0dp" android:paddingRight="10.0dp" android:paddingBottom="16.0dp" android:layout_width="256.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0dp" android:textColor="@android:color/white" android:id="@id/adlp_hop_loading_tip_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/adlp_hop_loading_hint" />
+    <TextView android:textSize="16.0dp" android:textColor="@android:color/white" android:ellipsize="end" android:gravity="center" android:id="@id/adlp_hop_loading_tip_url" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:maxLines="1" android:lines="1" />
+</LinearLayout>

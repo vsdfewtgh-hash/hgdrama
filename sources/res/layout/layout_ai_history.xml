@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.community.common.ui.recyclerview.CSSRecyclerView android:id="@id/rv_history" android:layout_width="match_parent" android:layout_height="0.0dp" app:is_has_animation="true" app:layout_constraintBottom_toTopOf="@id/tv_progress" app:layout_constraintTop_toTopOf="parent" app:need_footer="true" app:set_has_stable_ids="true" />
+</merge>

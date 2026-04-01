@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="18.0dp" android:width="18.0dp" android:viewportWidth="18.0" android:viewportHeight="18.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$ic_audio_inspire_natural_mission__0" android:pathData="M15.231,18H2.769C2.004,18 1.385,17.343 1.385,16.531V6.979H16.615V16.531C16.615,17.343 15.996,18 15.231,18Z" />
+    <path android:fillColor="@drawable/$ic_audio_inspire_natural_mission__1" android:pathData="M14.538,4.408H9C8.719,4.408 8.469,4.229 8.362,3.955C8.254,3.682 8.315,3.363 8.512,3.155L11.281,0.216C11.411,0.078 11.589,0 11.769,0C13.677,0 15.231,1.649 15.231,3.673C15.231,4.078 14.919,4.408 14.538,4.408ZM10.673,2.939H13.731C13.473,2.171 12.827,1.596 12.042,1.486L10.673,2.939Z" />
+    <path android:fillColor="@drawable/$ic_audio_inspire_natural_mission__2" android:pathData="M9,4.408H3.462C3.081,4.408 2.769,4.078 2.769,3.673C2.769,1.649 4.323,0 6.231,0C6.415,0 6.592,0.078 6.719,0.216L9.488,3.155C9.688,3.367 9.746,3.682 9.638,3.955C9.531,4.229 9.281,4.408 9,4.408ZM4.273,2.939H7.331L5.962,1.486C5.177,1.596 4.531,2.171 4.273,2.939Z" />
+    <path android:fillColor="#ffb590" android:pathData="M17.654,7.347H0.346C0.154,7.347 0,7.184 0,6.98V4.775C0,4.371 0.312,4.041 0.692,4.041H17.308C17.688,4.041 18,4.371 18,4.775V6.98C18,7.184 17.846,7.347 17.654,7.347Z" />
+    <path android:fillColor="@drawable/$ic_audio_inspire_natural_mission__3" android:pathData="M7.615,7.347H10.385V18H7.615V7.347Z" />
+    <path android:fillColor="#ffe4d7" android:pathData="M7.615,4.041H10.385V7.347H7.615V4.041Z" />
+</vector>

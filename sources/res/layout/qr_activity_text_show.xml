@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/qr_ssxinmian4" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ss.android.qrscan.barcodescanner.TitleView android:background="@color/qr_ssxinzi8" android:layout_width="match_parent" android:layout_height="44.0dp" app:back_img="@drawable/qr_leftbackicon_selector" app:can_back="true" app:has_line="true" app:title_text="提示" app:title_text_color="@color/qr_ssxinzi1" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/qr_ssxinzi1" android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/scan_text_content" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/qr_ssxinzi9" android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/scan_content_remind" />
+    <TextView android:textSize="18.0sp" android:textColor="@color/qr_ssxinzi1" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_text_show" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="12.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="27.0dp" android:ems="19" android:lineSpacingExtra="7.0dp" />
+</LinearLayout>

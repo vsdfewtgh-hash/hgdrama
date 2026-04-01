@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/fl_root_layout" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:theme="@style/BoldText" android:textSize="20.0sp" android:textColor="@color/color_FA6725" android:id="@id/tv_current_time" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:theme="@style/BoldText" android:textSize="20.0sp" android:textColor="@color/color_FFFFFF" android:id="@id/tv_divider" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/video_progress_divider" />
+            <TextView android:theme="@style/BoldText" android:textSize="20.0sp" android:textColor="@color/color_FFFFFF" android:id="@id/tv_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <ProgressBar android:id="@id/commonui_progressbar" android:layout_width="160.0dp" android:layout_height="2.0dp" android:layout_marginTop="10.0dp" style="@style/video_sub_progressbar_style" />
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/sdv_thumbnail" android:visibility="gone" android:layout_width="160.0dp" android:layout_height="90.0dp" />
+    </LinearLayout>
+</FrameLayout>

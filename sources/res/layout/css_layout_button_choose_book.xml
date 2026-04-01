@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.community.common.ui.scale.CSSScaleImageView android:id="@id/interactive_button_book_select_btn" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginEnd="16.0dp" />
+    <com.dragon.community.common.ui.scale.CSSScaleImageView android:id="@id/interactive_button_book_quote_btn" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginEnd="16.0dp" />
+    <com.dragon.community.common.ui.interactive.InteractiveStaticView android:id="@id/comment_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="16.0dp" app:stateCountMarginStart="2.0dp" app:stateCountShowPosition="@integer/count_position_right" app:stateCountTextSize="12.0sp" app:stateIconSize="28.0dp" />
+    <com.dragon.community.common.ui.interactive.InteractiveAnimView android:id="@id/digg_view" android:layout_width="wrap_content" android:layout_height="wrap_content" app:countMarginStart="2.0dp" app:countShowPosition="@integer/count_position_right" app:countTextSize="12.0sp" app:interactiveIconSize="28.0dp" />
+</LinearLayout>

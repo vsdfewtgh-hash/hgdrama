@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#161823" android:id="@id/tv_index" android:paddingLeft="16.0dp" android:paddingTop="12.0dp" android:paddingBottom="3.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="2.0dp" android:paddingStart="16.0dp" />
+    <RelativeLayout android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="15.0sp" android:textColor="#363636" android:id="@id/tv_name" android:paddingLeft="16.0dp" android:paddingTop="15.0dp" android:paddingBottom="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:lineSpacingExtra="2.0dp" android:paddingStart="16.0dp" />
+        <TextView android:textSize="13.0sp" android:textColor="#80161823" android:id="@id/tv_code" android:paddingTop="15.0dp" android:paddingRight="36.0dp" android:paddingBottom="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:paddingEnd="36.0dp" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <View android:background="#1e161823" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginLeft="16.0dp" android:layout_marginRight="24.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="24.0dp" />
+</LinearLayout>

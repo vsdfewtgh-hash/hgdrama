@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:id="@id/content_view" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="17.0sp" android:textColor="@color/skin_color_black_light" android:layout_gravity="center_horizontal" android:id="@id/tv_more_book_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/more_book_detail_info" android:fontFamily="sans-serif-medium" />
+    <View android:id="@id/divide_line" android:background="@color/skin_color_gray_08_light" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="50.5dp" />
+    <com.dragon.read.widget.OnlyScrollRecyclerView android:id="@id/rv_book_info" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="50.5dp" />
+</merge>

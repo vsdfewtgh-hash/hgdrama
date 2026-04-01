@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:paddingBottom="12.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="@dimen/bookshelf_list_multi_height"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:layout_gravity="bottom" android:id="@id/temp_list_backGroup_3" android:background="@drawable/skin_bg_list_light" android:layout_width="match_parent" android:layout_height="@dimen/bookshelf_list_multi_item_height" android:layout_marginBottom="8.0dp" android:alpha="1.0" android:scaleX="0.9" android:layout_marginStart="3.0dp" android:layout_marginEnd="3.0dp" app:skinTintBgColor="@color/skin_color_bg_card_ff_dark" />
+    <View android:layout_gravity="bottom" android:id="@id/temp_list_backGroup_2" android:background="@drawable/skin_bg_list_light" android:layout_width="match_parent" android:layout_height="@dimen/bookshelf_list_multi_item_height" android:layout_marginBottom="6.0dp" android:alpha="1.0" android:scaleX="0.95" android:scaleY="1.0" android:layout_marginStart="3.0dp" android:layout_marginEnd="3.0dp" app:skinTintBgColor="@color/skin_color_bg_card_ff_dark" />
+    <com.dragon.read.component.biz.impl.bookshelf.booklayout.holder.BSListViewHolderItem android:layout_gravity="bottom" android:id="@id/temp_list_view_item1" android:layout_width="match_parent" android:layout_height="@dimen/bookshelf_list_item_height" />
+</FrameLayout>

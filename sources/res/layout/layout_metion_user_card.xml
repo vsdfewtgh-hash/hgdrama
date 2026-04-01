@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:id="@id/content_view" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="18.0sp" android:textColor="@color/black" android:layout_gravity="center_horizontal" android:id="@id/tv_mention_user" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/choose_mention_user" android:fontFamily="sans-serif-medium" />
+    <com.dragon.read.social.editor.bookcard.view.SearchBarView android:id="@id/search_bar" android:layout_width="match_parent" android:layout_height="36.0dp" android:layout_marginTop="52.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+    <FrameLayout android:id="@id/card_rv_container" android:paddingTop="12.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="88.0dp">
+        <com.dragon.read.social.ui.SocialRecyclerView android:id="@id/card_rv" android:paddingTop="2.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" app:need_footer="true" />
+        <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/tip_layout" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0sp" android:textColor="@color/color_white" android:gravity="center" android:id="@id/login_button" android:visibility="gone" android:layout_width="88.0dp" android:layout_height="36.0dp" android:layout_marginBottom="16.0dp" android:text="@string/login_now" android:includeFontPadding="false" style="@style/BoldText" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/black" android:id="@id/card_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <com.dragon.read.widget.DragonLoadingFrameLayout android:id="@id/card_rv_loading" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+</merge>

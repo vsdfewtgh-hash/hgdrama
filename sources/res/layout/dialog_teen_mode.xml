@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_bg" android:background="@color/skin_mask" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:layout_gravity="center" android:layout_width="279.0dp" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/skin_bg_teen_mode_dialog_light" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="54.0dp">
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="78.0dp" android:text="@string/teen_mode" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_70_light" android:gravity="center_horizontal" android:id="@id/tv_content" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_blue_link_light" android:gravity="center_horizontal" android:id="@id/tv_click_content" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <View android:background="@color/skin_color_gray_08_light" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="24.0dp" />
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/skin_color_orange_brand_light" android:gravity="center" android:id="@id/btn_confirm" android:layout_width="match_parent" android:layout_height="54.0dp" android:text="@string/know_it" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="center_horizontal" android:layout_width="130.0dp" android:layout_height="107.0dp" android:src="@null" />
+    </FrameLayout>
+</FrameLayout>

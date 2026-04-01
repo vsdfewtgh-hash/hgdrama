@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/reading_tips" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="11.0sp" android:id="@id/title" android:background="@drawable/shape_bottom_free_ad_tips_background" android:paddingLeft="8.0dp" android:paddingTop="1.0dp" android:paddingRight="8.0dp" android:paddingBottom="1.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_ad_reading" />
+    </FrameLayout>
+    <LinearLayout android:layout_gravity="center_horizontal" android:id="@id/free_ad_tips" android:background="@drawable/shape_bottom_free_ad_tips_background" android:paddingRight="8.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="11.0sp" android:id="@id/free_ad_title" android:background="@drawable/shape_bottom_add_free_tips_background" android:paddingLeft="8.0dp" android:paddingTop="1.0dp" android:paddingBottom="1.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_ad_update" />
+        <ImageView android:id="@id/image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginTop="1.0dp" android:src="@drawable/fqbase_icon_bottom_arrow_white" />
+    </LinearLayout>
+</FrameLayout>

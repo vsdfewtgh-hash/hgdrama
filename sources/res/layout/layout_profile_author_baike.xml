@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.dragon.bdtext.richtext.BDRichTextView android:textColor="@color/skin_color_000000_70_light" android:id="@id/content_text" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_30_light" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:text="@string/data_from_douyin_baike" android:height="52.0dp" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

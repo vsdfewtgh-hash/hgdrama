@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="30.0dp" android:width="58.0dp" android:viewportWidth="58.0" android:viewportHeight="30.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$skin_widget_tag_filter_right_shadow_dark__0" android:pathData="M0,0H58V30H0V0Z" />
+</vector>

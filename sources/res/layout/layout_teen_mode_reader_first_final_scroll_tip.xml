@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:layout_gravity="top" android:id="@id/top_mark" android:visibility="gone" android:layout_width="match_parent" android:layout_height="24.0dp" android:translationY="-24.0dp" />
+    <View android:layout_gravity="bottom" android:id="@id/bottom_mark" android:visibility="gone" android:layout_width="match_parent" android:layout_height="24.0dp" android:translationY="24.0dp" />
+    <View android:layout_gravity="left" android:id="@id/left_mark" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="match_parent" android:translationX="-24.0dp" />
+    <View android:layout_gravity="right" android:id="@id/right_mark" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="match_parent" android:translationX="24.0dp" />
+    <FrameLayout android:layout_gravity="center|top" android:id="@id/ll_reader_top_exit_tip_layout" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="28.0dp" android:translationY="-44.0dp">
+        <com.dragon.read.widget.NavigateMoreView android:layout_gravity="center|top" android:id="@id/tv_reader_top_exit_tip_icon" android:layout_width="wrap_content" android:layout_height="8.0dp" />
+        <TextView android:textSize="12.0sp" android:layout_gravity="center|bottom" android:id="@id/tv_reader_top_exit_tip_content" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="center|bottom" android:id="@id/ll_reader_bottom_exit_tip_layout" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="28.0dp" android:translationY="44.0dp">
+        <com.dragon.read.widget.NavigateMoreView android:layout_gravity="center|top" android:id="@id/tv_reader_bottom_exit_tip_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="12.0sp" android:layout_gravity="center|bottom" android:id="@id/tv_reader_bottom_exit_tip_content" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="start|center" android:id="@id/ll_reader_left_exit_tip_layout" android:visibility="gone" android:layout_width="28.0dp" android:layout_height="wrap_content" android:translationX="-44.0dp">
+        <com.dragon.read.widget.NavigateMoreView android:layout_gravity="start|center" android:id="@id/tv_reader_left_exit_tip_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="12.0sp" android:layout_gravity="end|center" android:id="@id/tv_reader_left_exit_tip_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxEms="1" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="end|center" android:id="@id/ll_reader_right_exit_tip_layout" android:visibility="gone" android:layout_width="28.0dp" android:layout_height="wrap_content" android:translationX="44.0dp">
+        <com.dragon.read.widget.NavigateMoreView android:layout_gravity="start|center" android:id="@id/tv_reader_right_exit_tip_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="12.0sp" android:layout_gravity="end|center" android:id="@id/tv_reader_right_exit_tip_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxEms="1" />
+    </FrameLayout>
+    <View android:layout_gravity="top" android:orientation="horizontal" android:id="@id/view_top_tip" android:layout_width="match_parent" android:layout_height="148.0dp" android:translationY="-148.0dp" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:id="@id/ll_old_top_tip_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:translationY="-42.0dp">
+        <View android:id="@id/view_top_tip_line1" android:layout_width="12.0dp" android:layout_height="0.5dp" android:layout_marginEnd="8.0dp" />
+        <TextView android:textSize="14.0sp" android:layout_gravity="center_horizontal" android:id="@id/tv_top_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/reader_first_scroll_text" />
+        <View android:id="@id/view_top_tip_line2" android:layout_width="12.0dp" android:layout_height="0.5dp" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+    <View android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/view_bottom_tip" android:layout_width="match_parent" android:layout_height="148.0dp" android:translationY="148.0dp" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center|bottom" android:id="@id/ll_old_bottom_tip_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:translationY="42.0dp">
+        <View android:id="@id/view_bottom_tip_line1" android:layout_width="12.0dp" android:layout_height="0.5dp" android:layout_marginEnd="8.0dp" />
+        <TextView android:textSize="14.0sp" android:id="@id/tv_bottom_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/reader_final_scroll_text" />
+        <View android:id="@id/view_bottom_tip_line2" android:layout_width="12.0dp" android:layout_height="0.5dp" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+    <View android:layout_gravity="start" android:orientation="vertical" android:id="@id/view_left_tip" android:layout_width="164.0dp" android:layout_height="match_parent" android:translationX="-164.0dp" />
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="start|center" android:orientation="vertical" android:id="@id/ll_old_left_tip_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:translationX="-49.0dp">
+        <View android:id="@id/view_left_tip_line1" android:layout_width="0.5dp" android:layout_height="18.0dp" android:layout_marginBottom="8.0dp" />
+        <TextView android:textSize="14.0sp" android:gravity="center_horizontal" android:id="@id/tv_left_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/reader_first_scroll_text" android:maxEms="1" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <View android:id="@id/view_left_tip_line2" android:layout_width="0.5dp" android:layout_height="18.0dp" android:layout_marginTop="8.0dp" />
+    </LinearLayout>
+    <View android:layout_gravity="end" android:orientation="vertical" android:id="@id/view_right_tip" android:layout_width="164.0dp" android:layout_height="match_parent" android:translationX="164.0dp" />
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="end|center" android:orientation="vertical" android:id="@id/ll_old_right_tip_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:translationX="49.0dp">
+        <View android:id="@id/view_top_right_line1" android:layout_width="0.5dp" android:layout_height="18.0dp" android:layout_marginBottom="8.0dp" />
+        <TextView android:textSize="14.0sp" android:id="@id/tv_right_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/reader_final_scroll_text" android:maxEms="1" />
+        <View android:id="@id/view_top_right_line2" android:layout_width="0.5dp" android:layout_height="18.0dp" android:layout_marginTop="8.0dp" />
+    </LinearLayout>
+</merge>

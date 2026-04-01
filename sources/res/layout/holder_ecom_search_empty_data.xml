@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/holder_ecom_search_empty_data_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/color_161823_60" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_empty_data" android:layout_width="match_parent" android:layout_height="200.0dp" android:text="@string/empty_product_data" />
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_empty_data_similar" android:layout_width="match_parent" android:layout_height="140.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@color/color_gray_40" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_empty_data_similar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:text="@string/empty_product_data_similar" />
+        <LinearLayout android:layout_gravity="center_horizontal" android:id="@id/empty_data_similar_root" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginTop="40.0dp" android:layout_marginBottom="16.0dp">
+            <View android:layout_gravity="center_vertical" android:background="@drawable/ecom_search_similar_recommend_divider_left" android:layout_width="40.0dp" android:layout_height="1.0dp" android:alpha="0.4" android:layout_marginEnd="12.0dp" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/color_gray_40" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_empty_data_similar_recommend" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/empty_product_data_similar_recommend" />
+            <View android:layout_gravity="center_vertical" android:background="@drawable/ecom_search_similar_recommend_divider_right" android:layout_width="40.0dp" android:layout_height="1.0dp" android:alpha="0.4" android:layout_marginStart="12.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/avatar_first" android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardCornerRadius="10.0dp" app:cardElevation="0.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center" android:id="@id/iv_first" android:layout_width="16.0dp" android:layout_height="16.0dp" app:placeholderImage="@drawable/icon_avatar_wanted" app:roundAsCircle="true" app:skinDarkMask="@color/skin_dark_mask_default" />
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView android:id="@id/avatar_second" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="14.0dp" app:cardCornerRadius="10.0dp" app:cardElevation="0.0dp" app:layout_constraintStart_toStartOf="@id/avatar_first" app:layout_constraintTop_toTopOf="parent">
+        <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center" android:id="@id/iv_second" android:layout_width="16.0dp" android:layout_height="16.0dp" app:placeholderImage="@drawable/icon_avatar_wanted" app:roundAsCircle="true" app:skinDarkMask="@color/skin_dark_mask_default" />
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView android:id="@id/avatar_third" android:background="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="14.0dp" app:cardCornerRadius="10.0dp" app:cardElevation="0.0dp" app:layout_constraintStart_toStartOf="@id/avatar_second" app:layout_constraintTop_toTopOf="parent">
+        <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center" android:id="@id/iv_third" android:layout_width="16.0dp" android:layout_height="16.0dp" app:placeholderImage="@drawable/icon_avatar_wanted" app:roundAsCircle="true" app:skinDarkMask="@color/skin_dark_mask_default" />
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView android:id="@id/avatar_fourth" android:background="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="14.0dp" app:cardCornerRadius="10.0dp" app:cardElevation="0.0dp" app:layout_constraintStart_toStartOf="@id/avatar_third" app:layout_constraintTop_toTopOf="parent">
+        <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center" android:id="@id/iv_fourth" android:layout_width="16.0dp" android:layout_height="16.0dp" app:placeholderImage="@drawable/icon_avatar_wanted" app:roundAsCircle="true" app:skinDarkMask="@color/skin_dark_mask_default" />
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView android:id="@id/avatar_fifth" android:background="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="14.0dp" app:cardCornerRadius="10.0dp" app:cardElevation="0.0dp" app:layout_constraintStart_toStartOf="@id/avatar_fourth" app:layout_constraintTop_toTopOf="parent">
+        <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center" android:id="@id/iv_fifth" android:layout_width="16.0dp" android:layout_height="16.0dp" app:placeholderImage="@drawable/icon_avatar_wanted" app:roundAsCircle="true" app:skinDarkMask="@color/skin_dark_mask_default" />
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

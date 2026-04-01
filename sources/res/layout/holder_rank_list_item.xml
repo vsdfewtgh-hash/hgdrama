@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="148.0dp" android:layout_marginBottom="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/rank_name" android:layout_width="29.0dp" android:layout_height="123.0dp" android:layout_marginTop="3.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/rank_icon" android:layout_width="14.0dp" android:layout_height="43.0dp" android:layout_marginTop="18.0dp" android:layout_marginStart="18.0dp" app:layout_constraintLeft_toRightOf="@id/rank_name" app:layout_constraintTop_toTopOf="parent" />
+    <include android:id="@id/rank_cover_first_book" android:layout_width="86.0dp" android:layout_height="129.0dp" android:layout_marginTop="14.0dp" android:layout_marginEnd="8.0dp" app:layout_constraintEnd_toStartOf="@id/rank_cover_second_book" app:layout_constraintTop_toTopOf="parent" layout="@layout/common_book_cover" />
+    <ImageView android:layout_width="22.0dp" android:layout_height="63.0dp" android:src="@mipmap/rank_no1" android:translationY="-2.0dp" android:layout_marginStart="4.0dp" app:layout_constraintStart_toStartOf="@id/rank_cover_first_book" app:layout_constraintTop_toTopOf="@id/rank_cover_first_book" />
+    <include android:id="@id/rank_cover_second_book" android:layout_width="40.0dp" android:layout_height="60.0dp" android:layout_marginEnd="16.0dp" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="@id/rank_cover_first_book" layout="@layout/common_book_cover" />
+    <include android:id="@id/rank_cover_third_book" android:layout_width="40.0dp" android:layout_height="60.0dp" android:layout_marginBottom="8.0dp" app:layout_constraintBottom_toBottomOf="@id/rank_cover_first_book" app:layout_constraintRight_toRightOf="@id/rank_cover_second_book" layout="@layout/common_book_cover" />
+</androidx.constraintlayout.widget.ConstraintLayout>

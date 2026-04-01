@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="74.0dp" android:layout_height="wrap_content" android:layout_marginEnd="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.widget.bookcoverv2.BookCoverViewV2 android:id="@id/book_cover_view" android:layout_width="74.0dp" android:layout_height="wrap_content" android:minHeight="102.0dp" />
+    <TextView android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/tv_book_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/luckydog_lottie_view" android:visibility="gone" android:layout_width="75.0sp" android:layout_height="60.0sp" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/luckydog_iv_tab_view" android:layout_width="75.0sp" android:layout_height="60.0sp" android:layout_centerInParent="true" />
+    <TextView android:textSize="12.0sp" android:textColor="#b1181a" android:gravity="center" android:id="@id/luckydog_tv_tips" android:paddingLeft="6.0sp" android:paddingRight="6.0sp" android:visibility="invisible" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="20.0sp" android:layout_marginLeft="51.0sp" android:layout_marginRight="-150.0sp" android:maxLines="1" android:maxEms="8" />
+</RelativeLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_40_light" android:gravity="center_horizontal" android:id="@id/error_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/local_book_is_empty" android:lineSpacingExtra="3.0dp" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/wifi_book_btn" android:background="@drawable/skin_bg_drawable_gray_button_light" android:layout_width="103.0dp" android:layout_height="36.0dp" android:layout_marginTop="20.0dp" android:text="@string/load_wifi_book" android:layout_marginEnd="16.0dp" />
+        <com.dragon.read.widget.brandbutton.BrandTextButton android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/skin_color_white_light" android:gravity="center" android:id="@id/local_book_btn" android:visibility="visible" android:layout_width="103.0dp" android:layout_height="36.0dp" android:layout_marginTop="20.0dp" android:text="@string/load_local_book" app:brandStyleType="@integer/fqbase_brand_pure" app:buttonCornerRadius="@dimen/fqbase_common_error_button_radius" app:x2c_textColor="@color/skin_color_white_light" />
+    </LinearLayout>
+</LinearLayout>

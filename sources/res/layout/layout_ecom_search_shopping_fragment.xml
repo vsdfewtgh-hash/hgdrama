@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/pic_search_target_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="56.0dp">
+        <ImageView android:id="@id/shopping_target_picture" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" />
+        <com.dragon.read.component.biz.impl.search.picturesearch.ecom.view.PictureSearchMaskView android:id="@id/shopping_target_mask" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+    <TextView android:textColor="@color/white" android:gravity="center" android:layout_gravity="center|bottom" android:id="@id/cancel_scan" android:background="@drawable/shopping_cancel_scan_product_bg" android:layout_width="76.0dp" android:layout_height="32.0dp" android:layout_marginBottom="12.0dp" android:text="@string/pic_search_ecom_cancel_scan_product" />
+    <FrameLayout android:id="@id/shopping_scan_anim" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="103.0dp" android:layout_marginStart="14.0dp" android:layout_marginEnd="14.0dp">
+        <View android:background="@drawable/pic_search_scan_anim" android:layout_width="match_parent" android:layout_height="100.0dp" android:alpha="0.25" android:layout_marginStart="1.0dp" android:layout_marginEnd="1.0dp" />
+        <View android:layout_gravity="bottom" android:background="@drawable/pic_search_scan_anim_bottom" android:layout_width="match_parent" android:layout_height="2.0dp" />
+    </FrameLayout>
+</FrameLayout>

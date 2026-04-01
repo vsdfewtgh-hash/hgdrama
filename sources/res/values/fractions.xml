@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <fraction name="height_percent_radius_message_reply_publish_btn">27.999996%</fraction>
+    <fraction name="height_percent_radius_video_comment_publish_btn">27.999996%</fraction>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/ll_container" android:background="@drawable/skin_shape_rec_tag_bg_light" android:layout_width="wrap_content" android:layout_height="16.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:paddingStart="6.0dp" android:paddingEnd="4.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/book_price_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="10.0sp" android:textColor="@color/skin_color_gold_brand_light" android:ellipsize="end" android:gravity="center" android:id="@id/tv_rec_reason" android:layout_width="wrap_content" android:layout_height="16.0dp" android:maxLines="1" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_rec_tag_arrow" android:visibility="gone" android:layout_width="10.0dp" android:layout_height="10.0dp" android:src="@drawable/fqbase_global_next12" app:skinTintColor="@color/skin_color_gold_brand_dark" app:skinTintLightColor="@color/skin_color_gold_brand_light" />
+</LinearLayout>

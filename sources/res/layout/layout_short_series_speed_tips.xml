@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/short_series_speed_layer" android:background="@color/black" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="83.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleFrameLayout android:clipChildren="false" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginRight="9.0dp">
+        <com.airbnb.lottie.LottieAnimationView android:orientation="vertical" android:id="@id/video_speed_layer_animation_view" android:layout_width="match_parent" android:layout_height="match_parent" app:lottie_autoPlay="false" app:lottie_fileName="video_speed_2x_v2.json" app:lottie_loop="true" />
+    </com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleFrameLayout>
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="@dimen/sp_16" android:textStyle="bold" android:textColor="@color/skin_color_white_light" android:id="@id/speed_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/speed_up" android:includeFontPadding="false" />
+</LinearLayout>

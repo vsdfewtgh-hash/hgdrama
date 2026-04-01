@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/series_cover" android:background="@drawable/bg_skeleton_radius_8_gray_03_dark" android:layout_width="90.0dp" android:layout_height="126.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <View android:id="@id/line1" android:background="@drawable/bg_skeleton_radius_4_gray_03_dark" android:layout_width="224.0dp" android:layout_height="12.0dp" android:layout_marginTop="27.0dp" android:layout_marginStart="12.0dp" app:layout_constraintStart_toEndOf="@id/series_cover" app:layout_constraintTop_toTopOf="@id/series_cover" />
+    <View android:id="@id/line2" android:background="@drawable/bg_skeleton_radius_4_gray_03_dark" android:layout_width="122.0dp" android:layout_height="12.0dp" android:layout_marginTop="8.0dp" app:layout_constraintStart_toStartOf="@id/line1" app:layout_constraintTop_toBottomOf="@id/line1" />
+    <View android:id="@id/line3" android:background="@drawable/bg_skeleton_radius_4_gray_03_dark" android:layout_width="122.0dp" android:layout_height="12.0dp" android:layout_marginTop="8.0dp" app:layout_constraintStart_toStartOf="@id/line2" app:layout_constraintTop_toBottomOf="@id/line2" />
+    <View android:id="@id/line4" android:background="@drawable/bg_skeleton_radius_4_gray_03_dark" android:layout_width="61.0dp" android:layout_height="12.0dp" android:layout_marginTop="8.0dp" app:layout_constraintStart_toStartOf="@id/line3" app:layout_constraintTop_toBottomOf="@id/line3" />
+</androidx.constraintlayout.widget.ConstraintLayout>

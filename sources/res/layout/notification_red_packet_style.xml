@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/bg_notification_red_packet_style" android:layout_width="match_parent" android:layout_height="64.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_content" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_toLeftOf="@id/fl_red_packet_right" android:layout_alignParentLeft="true" android:layout_centerVertical="true">
+        <TextView android:textSize="14.0dp" android:textColor="@color/color_FFF5C1" android:ellipsize="end" android:id="@id/tv_red_packet_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        <TextView android:textSize="12.0dp" android:textColor="@color/color_B3FFF5C1" android:ellipsize="end" android:id="@id/tv_red_packet_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:maxLines="1" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/fl_red_packet_right" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_alignParentRight="true">
+        <ImageView android:layout_gravity="right" android:id="@id/iv_red_packet_right_bg" android:background="@mipmap/bg_red_packet_icon" android:layout_width="wrap_content" android:layout_height="64.0dp" android:scaleType="fitXY" android:layout_centerVertical="true" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_red_packet_open" android:layout_width="40.439972dp" android:layout_height="40.439972dp" android:layout_marginRight="7.0dp" android:src="@mipmap/icon_red_packet_open" />
+    </FrameLayout>
+</RelativeLayout>

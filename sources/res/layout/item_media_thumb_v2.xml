@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="64.0dp" android:layout_height="64.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_media_thumb" android:layout_width="match_parent" android:layout_height="match_parent" app:roundedCornerRadius="5.0dp" />
+    <View android:layout_gravity="top" android:id="@id/mask_view" android:background="@drawable/bg_image_top_mask" android:layout_width="match_parent" android:layout_height="20.0dp" />
+    <View android:id="@id/stroke" android:background="@drawable/bg_stroker_radius4" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ImageView android:layout_gravity="center" android:id="@id/iv_play" android:visibility="gone" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/icon_video_play12" android:scaleType="fitCenter" />
+    <ImageView android:layout_gravity="end|top" android:id="@id/close_view" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/icon_media_delete" />
+</FrameLayout>

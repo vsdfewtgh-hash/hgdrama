@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="@dimen/fqbase_sp_14" android:textStyle="bold" android:textColor="@color/skin_text_color_main_fragment_bottom_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/goto_header" android:maxLines="1"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

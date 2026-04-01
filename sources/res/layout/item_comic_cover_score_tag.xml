@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root_view" android:layout_width="47.0dp" android:layout_height="24.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/bg_score" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ImageView android:id="@id/mask_dot" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/fqbase_mask_comic_score" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/first_word" android:layout_width="12.0dp" android:layout_height="14.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:id="@id/dot_view" android:layout_width="12.0dp" android:layout_height="14.0dp" android:src="@drawable/fqbase_comic_score_dot" android:layout_marginStart="6.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="@id/first_word" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:id="@id/second_word" android:layout_width="12.0dp" android:layout_height="14.0dp" android:layout_marginStart="6.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="@id/dot_view" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:layout_width="12.0dp" android:layout_height="14.0dp" android:layout_marginLeft="10.0dp" android:src="@drawable/fqbase_comic_score_word" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="@id/second_word" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ImageView android:id="@id/mask_dark" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/fqbase_comic_score_mask_dark" />
+</FrameLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/comic_similar_content" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleTextView android:theme="@style/fqbase_BoldText" android:textSize="16.0sp" android:textColor="@color/white" android:id="@id/comicSimilarTitle" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/video_detail_page_recommend_book" android:layout_marginStart="16.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/comicSimilarTitle">
+        <com.dragon.read.widget.OnlyScrollRecyclerViewV2 android:id="@id/recommend_book_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" />
+        <View android:layout_gravity="left" android:id="@id/comic_detail_similar_book_left_shadow" android:layout_width="20.0dp" android:layout_height="170.0dp" android:scaleType="fitXY" android:contentDescription="@null" />
+        <View android:layout_gravity="right" android:id="@id/comic_detail_similar_book_right_shadow" android:layout_width="20.0dp" android:layout_height="170.0dp" android:scaleType="fitXY" android:contentDescription="@null" />
+    </FrameLayout>
+</RelativeLayout>

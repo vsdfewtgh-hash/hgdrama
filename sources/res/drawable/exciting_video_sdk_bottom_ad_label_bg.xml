@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/exciting_video_sdk_left_top_ad_corner_radius" />
+    <solid android:color="@color/exciting_video_left_bottom_ad_bg_color" />
+</shape>

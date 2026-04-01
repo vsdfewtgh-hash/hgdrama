@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="54.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleDraweeView android:id="@id/action_img" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginLeft="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:id="@id/action_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:text="@string/report_spam" app:layout_constraintBottom_toBottomOf="@id/action_img" app:layout_constraintStart_toEndOf="@id/action_img" app:layout_constraintTop_toTopOf="@id/action_img" />
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleImageView android:id="@id/item_jump" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginRight="16.0dp" android:src="@drawable/more_panel_item_jump" app:layout_constraintBottom_toBottomOf="@id/action_img" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="@id/action_img" />
+</androidx.constraintlayout.widget.ConstraintLayout>

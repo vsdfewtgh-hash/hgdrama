@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.multigenre.MultiGenreBookCover android:id="@id/multi_genre_cover" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintDimensionRatio="w,1.4:1" app:layout_constraintTop_toTopOf="parent" app:placeholderImage="@drawable/skin_loading_book_cover_video_infinite_v2_light" app:roundedCornerRadius="8.0dp" app:roundingBorderColor="@color/skin_color_1A000000_light" app:roundingBorderWidth="0.5dp" />
+    <View android:id="@id/top_gradient_bg" android:background="@drawable/bg_video_infinite_item_v3_top" android:visibility="gone" android:layout_width="match_parent" android:layout_height="30.0dp" app:layout_constraintTop_toTopOf="parent" />
+    <View android:id="@id/douyin_icon" android:background="@drawable/skin_icon_logo_douyin_light" android:visibility="gone" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginTop="10.0dp" android:layout_marginStart="10.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <View android:id="@id/dark_mask" android:background="@color/skin_dark_mask_default" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

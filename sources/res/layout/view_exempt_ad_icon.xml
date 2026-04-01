@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@drawable/shape_ad_feedback_button_bg" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="96.0dp" android:layout_height="26.0dp" android:paddingStart="8.0dp" android:paddingEnd="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0sp" android:textColor="@color/color_FFFFFF" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/watch_video_to_exempt_ad" android:includeFontPadding="false" />
+    <ImageView android:layout_gravity="center" android:layout_width="4.0dp" android:layout_height="7.0dp" android:layout_marginLeft="4.0dp" android:src="@drawable/fqbase_ad_watch_video_exepmt_ad" />
+</LinearLayout>

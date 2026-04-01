@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|bottom" android:orientation="vertical" android:background="@drawable/mannor_bg_native_download_bar_gradient" android:layout_width="match_parent" android:layout_height="308.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.bytedance.lighten.loader.SmartCircleImageView android:id="@id/user_avatar" android:layout_width="68.0dp" android:layout_height="68.0dp" app:roundingBorderColor="@color/Mannor_BGInput" app:roundingBorderWidth="0.5dp" />
+    <TextView android:textSize="17.0sp" android:textColor="@color/Mannor_ConstTextInverse" android:ellipsize="end" android:id="@id/tv_app_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:lines="1" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_tag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+        <include android:id="@id/tag_1" layout="@layout/mannor_landpage_converse_card_item" />
+        <include android:id="@id/tag_2" layout="@layout/mannor_landpage_converse_card_item" />
+        <include android:id="@id/tag_3" layout="@layout/mannor_landpage_converse_card_item" />
+    </LinearLayout>
+    <TextView android:textSize="15.0sp" android:textColor="@color/Mannor_ConstTextInverse4" android:gravity="center" android:id="@id/tv_status" android:background="@color/Mannor_Primary" android:layout_width="match_parent" android:layout_height="44.0dp" android:layout_marginTop="12.0dp" android:layout_marginBottom="24.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+</LinearLayout>

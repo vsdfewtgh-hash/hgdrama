@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="14.0dp" android:width="49.0dp" android:viewportWidth="49.0" android:viewportHeight="14.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$shape_one_sale_card_tag_bg__0" android:pathData="M1.944,3.408C2.238,1.449 3.92,0 5.9,0H47.198C47.809,0 48.278,0.544 48.187,1.148L46.773,10.592C46.48,12.551 44.798,14 42.817,14H1.52C0.908,14 0.44,13.457 0.531,12.852L1.944,3.408Z" android:fillType="evenOdd" />
+    <path android:fillColor="@drawable/$shape_one_sale_card_tag_bg__1" android:pathData="M1.944,3.408C2.238,1.449 3.92,0 5.9,0H47.198C47.809,0 48.278,0.544 48.187,1.148L46.773,10.592C46.48,12.551 44.798,14 42.817,14H1.52C0.908,14 0.44,13.457 0.531,12.852L1.944,3.408Z" android:fillType="evenOdd" />
+</vector>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.component.shortvideo.impl.feedtab.PullToRefreshDetectLayout android:id="@id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/fragment_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/refresh_layout" android:layout_width="wrap_content" android:layout_height="22.0dp">
+        <TextView android:theme="@style/fqbase_BoldText" android:textSize="16.0sp" android:textColor="@color/color_white" android:id="@id/refresh_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pull_to_refresh_content" />
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/refresh_icon" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+    <com.dragon.read.component.seriessdk.ui.speed.SpeedTipsView android:layout_gravity="bottom" android:id="@id/speed_tips_view" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</com.dragon.read.component.shortvideo.impl.feedtab.PullToRefreshDetectLayout>

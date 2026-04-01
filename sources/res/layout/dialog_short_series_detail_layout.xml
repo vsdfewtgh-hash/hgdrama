@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.swipeback.SwipeBackLayout android:id="@id/swipeBackLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:isEdgeSwipeOnly="false" app:track_edge="top"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/content_view" android:background="@drawable/bg_dialog_reply_details" android:layout_width="match_parent" android:layout_height="match_parent" app:skinTintBgColor="@color/skin_color_bg_dialog_ff_dark" app:skinTintBgLightColor="@color/skin_color_bg_dialog_ff_light">
+        <ImageView android:layout_gravity="left|top" android:id="@id/img_back" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="20.0dp" android:src="@null" android:layout_marginStart="16.0dp" app:skinTintColor="@color/skin_color_black_dark" app:skinTintLightColor="@color/skin_color_black_light" />
+    </FrameLayout>
+</com.dragon.read.widget.swipeback.SwipeBackLayout>

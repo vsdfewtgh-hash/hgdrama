@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/bottom_layout_more" android:background="@drawable/fqbase_shape_bookmall_more_bg" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:layout_gravity="center_vertical" android:id="@id/bottom_more" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/more_book_detail_info" android:layout_marginEnd="4.0dp" app:scaleTextHeight="40.0dp" />
+        <com.dragon.read.base.basescale.ScaleLayout android:layout_gravity="center_vertical" android:layout_width="5.0dp" android:layout_height="8.0dp">
+            <ImageView android:id="@id/bottom_more_icon" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@mipmap/fqbase_icon_arrow_black" app:skinTintColor="@color/skin_tint_color_CCFFFFFF" app:skinTintMode="@integer/skin_tint_change" />
+        </com.dragon.read.base.basescale.ScaleLayout>
+    </LinearLayout>
+</FrameLayout>

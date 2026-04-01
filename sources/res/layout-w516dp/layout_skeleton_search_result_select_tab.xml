@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.skeleton.SkeletonFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/pad_fit_margin_side_16" android:paddingEnd="@dimen/pad_fit_margin_side_16">
+        <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="52.0dp" android:layout_height="14.0dp" />
+        <View android:background="@color/transparent" android:layout_width="16.0dp" android:layout_height="14.0dp" />
+        <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="52.0dp" android:layout_height="14.0dp" />
+        <View android:background="@color/transparent" android:layout_width="16.0dp" android:layout_height="14.0dp" />
+        <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="52.0dp" android:layout_height="14.0dp" />
+        <View android:background="@color/transparent" android:layout_width="16.0dp" android:layout_height="14.0dp" />
+        <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="52.0dp" android:layout_height="14.0dp" />
+        <View android:background="@color/transparent" android:layout_width="16.0dp" android:layout_height="14.0dp" />
+        <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="52.0dp" android:layout_height="14.0dp" />
+        <View android:background="@color/transparent" android:layout_width="16.0dp" android:layout_height="14.0dp" />
+        <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="52.0dp" android:layout_height="14.0dp" />
+        <View android:background="@color/transparent" android:layout_width="16.0dp" android:layout_height="14.0dp" />
+        <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="52.0dp" android:layout_height="14.0dp" />
+        <View android:background="@color/transparent" android:layout_width="16.0dp" android:layout_height="14.0dp" />
+        <View android:background="@drawable/skin_bg_skeleton_radius_4_light" android:layout_width="52.0dp" android:layout_height="14.0dp" />
+    </LinearLayout>
+</com.dragon.read.widget.skeleton.SkeletonFrameLayout>

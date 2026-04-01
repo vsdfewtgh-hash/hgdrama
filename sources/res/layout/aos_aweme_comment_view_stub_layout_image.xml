@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.awemeopen.infra.base.image.AoImageView android:id="@id/image" android:visibility="gone" android:layout_width="166.0dp" android:layout_height="166.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

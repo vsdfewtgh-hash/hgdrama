@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/tags_container_layout" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.social.ui.SocialRecyclerView android:id="@id/content_tags_list" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" />
+    <ImageView android:layout_gravity="start" android:id="@id/left_mask" android:background="@drawable/icon_topic_post_tag_mask_left" android:layout_width="16.0dp" android:layout_height="28.0dp" app:skinTintBgColor="@color/skin_tint_color_FF0E0E0E" />
+    <ImageView android:layout_gravity="end" android:id="@id/right_mask" android:background="@drawable/icon_topic_post_tag_mask_right" android:layout_width="16.0dp" android:layout_height="28.0dp" app:skinTintBgColor="@color/skin_tint_color_FF0E0E0E" />
+</FrameLayout>

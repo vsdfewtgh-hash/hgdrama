@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/recommend_content" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_16" android:textColor="@color/white" android:id="@id/comic_recommend_title_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="16.0dp" android:text="@string/comic_detail_recommend" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" style="@style/fqbase_BoldText" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/comic_recommend_title_tv">
+        <com.dragon.read.widget.FixParentRecyclerView android:id="@id/comic_recommend_recyclerview" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <View android:layout_gravity="left" android:id="@id/comic_detail_recommend_list_left_shadow" android:layout_width="20.0dp" android:layout_height="170.0dp" android:scaleType="fitXY" android:contentDescription="@null" />
+        <View android:layout_gravity="right" android:id="@id/comic_detail_recommend_list_right_shadow" android:layout_width="20.0dp" android:layout_height="170.0dp" android:scaleType="fitXY" android:contentDescription="@null" />
+    </FrameLayout>
+</RelativeLayout>

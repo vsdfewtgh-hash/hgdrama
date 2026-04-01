@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center_horizontal" android:id="@id/mask_blur_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+    <View android:background="@color/color_000000_50" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/mask_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/series_purchase_video_title" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/immersive_white_70" android:gravity="center" android:id="@id/mask_subtitle_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0sp" android:text="@string/series_purchase_video_lock_info" />
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/mask_price_purchase_btn" android:background="@drawable/mask_for_purchase_video_buy_bg" android:layout_width="178.0dp" android:layout_height="44.0dp" android:layout_marginTop="24.0dp" />
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/mask_video_book_btn" android:background="@drawable/mask_for_purchase_video_book_bg" android:layout_width="178.0dp" android:layout_height="44.0dp" android:layout_marginTop="12.0dp" android:text="@string/series_purchase_video_book" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

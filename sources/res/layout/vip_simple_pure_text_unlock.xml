@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="190.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="top" android:id="@id/gradient_view" android:layout_width="match_parent" android:layout_height="124.0dp" />
+    <View android:layout_gravity="bottom" android:id="@id/card" android:background="@color/skin_color_bg_card_ff_light" android:layout_width="match_parent" android:layout_height="68.0dp" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:layout_gravity="center|bottom" android:id="@id/tv_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="49.0dp" />
+    <LinearLayout android:layout_gravity="center|bottom" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="82.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@color/color_D7A461" android:id="@id/tv_top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/continue_read" />
+        <ImageView android:layout_gravity="center_vertical" android:layout_width="4.0dp" android:layout_height="7.0dp" android:layout_marginLeft="7.0dp" android:src="@drawable/icon_entrance" android:scaleType="fitXY" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/enter_episode_btn" android:background="@drawable/enter_episode_btn_background" android:paddingLeft="17.0dp" android:paddingRight="17.0dp" android:layout_width="wrap_content" android:layout_height="30.0dp" android:text="@string/book_mall_end_mask_play_all" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/full_screen_btn" android:background="@drawable/circle_full_screen_icon_background" android:padding="5.0dp" android:visibility="gone" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginLeft="12.0dp" android:src="@drawable/full_screen_icon" android:scaleType="fitXY" />
+</LinearLayout>

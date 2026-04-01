@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ss.android.videoshop.layer.progressbar.SSProgressBar android:id="@id/video_bottom_progressbar" android:background="@null" android:visibility="gone" android:layout_width="match_parent" android:layout_height="2.0dp" android:max="@integer/video_progress_max" android:minHeight="1.0dp" app:progress_height="2.0dp" app:thumb_radius="0.0dp" app:thumb_radius_on_dragging="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:id="@id/adlp_hop_wait_layout" android:background="@drawable/adlp_hop_tip_layout_bg" android:paddingLeft="10.0dp" android:paddingTop="16.0dp" android:paddingRight="10.0dp" android:paddingBottom="16.0dp" android:layout_width="108.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:id="@id/adlp_hop_wait_tip_progress" android:layout_width="24.0dp" android:layout_height="24.0dp" style="@style/Widget.AppCompat.ProgressBar" />
+    <TextView android:textSize="16.0dp" android:textColor="@android:color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/adlp_hop_wait_hint" />
+</LinearLayout>

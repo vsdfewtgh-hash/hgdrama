@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:id="@id/dialog_content" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/container" android:background="@drawable/fqbase_bg_pull_black_dialog" android:padding="@dimen/fqbase_dp_20" android:layout_width="210.0dp" android:layout_height="wrap_content" app:skinTintBgColor="@color/skin_color_bg_dialog_ff_dark">
+            <ImageView android:id="@id/iv_expression" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/fqbase_ic_pull_black_expression" android:layout_marginStart="21.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <TextView android:textSize="@dimen/fqbase_sp_14" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pull_black_dialog_title" android:layout_marginStart="3.0dp" app:layout_constraintBottom_toBottomOf="@id/iv_expression" app:layout_constraintStart_toEndOf="@id/iv_expression" app:layout_constraintTop_toTopOf="@id/iv_expression" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/fqbase_dp_16" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/iv_expression" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <ImageView android:id="@id/iv_arrow" android:layout_width="15.0dp" android:layout_height="5.0dp" android:src="@drawable/fqbase_ic_arrow_pull_black_dialog" android:rotationX="180.0" app:skinTintColor="@color/skin_color_bg_dialog_ff_dark" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</FrameLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.polaris.secondfloor.subpage.SecondFloorRootLayout android:id="@id/second_floor_container" android:background="@color/color_FAFAFA" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.polaris.secondfloor.LoadingAndNetWorkErrorPage android:id="@id/second_floor_loading_layout" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/second_floor_content_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.viewpager2.widget.ViewPager2 android:orientation="vertical" android:id="@id/second_floor_view_pager" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/second_floor_profit_area" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/second_floor_profit_area" android:layout_width="match_parent" android:layout_height="44.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <ImageView android:id="@id/second_floor_back_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/polaris_skin_icon_back_light" android:layout_marginStart="16.0dp" />
+            <com.dragon.read.polaris.widget.FlipNumberView android:gravity="center" android:id="@id/second_floor_gold_coin_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/color_000000_70" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/coin_unit" android:layout_marginStart="4.0dp" />
+            <com.dragon.read.polaris.widget.FlipNumberView android:gravity="center" android:id="@id/second_floor_cash_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="32.0dp" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/color_000000_70" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/polaris_yuan" android:layout_marginStart="4.0dp" />
+        </LinearLayout>
+    </FrameLayout>
+</com.dragon.read.polaris.secondfloor.subpage.SecondFloorRootLayout>

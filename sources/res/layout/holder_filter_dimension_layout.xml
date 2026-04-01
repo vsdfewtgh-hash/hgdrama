@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/pad_fit_text_size_16" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:id="@id/dimension_name" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/expand_layout" android:visibility="invisible" android:clickable="false" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginEnd="@dimen/pad_fit_margin_side_16" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/pad_fit_text_size_14" android:textStyle="normal" android:textColor="@color/skin_color_black_light" android:id="@id/expand_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/expand_more" />
+        <View android:layout_gravity="center" android:id="@id/filter_down_arrow" android:background="@drawable/skin_filter_dialog_expand_arrow_light" android:layout_width="16.0dp" android:layout_height="8.0dp" />
+    </LinearLayout>
+    <com.dragon.read.widget.flow.FixedFlowLayout android:id="@id/list_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/pad_fit_item_divider_16" app:itemHorizontalMargins="@dimen/pad_fit_item_divider_10" app:itemVerticalMargins="@dimen/pad_fit_item_divider_10" app:layout_constraintTop_toBottomOf="@id/dimension_name" app:maxLines="100" />
+</androidx.constraintlayout.widget.ConstraintLayout>

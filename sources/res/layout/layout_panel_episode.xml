@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="right" android:background="@drawable/episode_panel_background" android:layout_width="554.0dp" android:layout_height="match_parent" />
+    <androidx.recyclerview.widget.RecyclerView android:layout_gravity="right" android:id="@id/episode_list" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginTop="2.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="4.0dp" />
+</FrameLayout>

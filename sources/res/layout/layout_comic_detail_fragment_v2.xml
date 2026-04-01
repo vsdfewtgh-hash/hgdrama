@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/comic_frg" android:background="@color/comic_reader_normal_color" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.component.comic.impl.comic.detail.widget.CoverMaskImageViewV2 android:id="@id/comic_detail_top_mask" android:layout_width="match_parent" android:layout_height="@dimen/comic_mask_iv_height" />
+    <View android:id="@id/comic_detail_info_blank" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/comic_mask_iv_height" />
+    <androidx.core.widget.NestedScrollView android:id="@id/comic_detail_page_scroll" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.dragon.read.component.comic.impl.comic.detail.widget.ComicDetailHeaderView android:id="@id/comic_detail_header" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <LinearLayout android:orientation="vertical" android:id="@id/comic_detail_content" android:paddingBottom="100.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.dragon.read.component.comic.impl.comic.detail.widget.HorizonCatalogView android:id="@id/comic_detail_catalog" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" />
+                <com.dragon.read.component.comic.impl.comic.detail.widget.ComicRecommendView android:id="@id/comic_detail_recommend" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" app:parentScene="detail" />
+                <com.dragon.read.component.comic.impl.comic.detail.widget.ComicOriginalBookView android:id="@id/comic_detail_original" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" app:parentScene="detail" />
+                <com.dragon.read.component.comic.impl.comic.detail.widget.ComicSimilarBookView android:id="@id/comic_detail_similar" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" app:parentScene="detail" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <RelativeLayout android:layout_gravity="bottom" android:id="@id/comic_detail_start_reader" android:background="@drawable/comic_detail_bottom_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="44.0dp" android:layout_marginBottom="24.0dp">
+            <View android:id="@id/comic_detail_reader_btn_mask" android:background="@drawable/shape_radius_22dp" android:layout_width="250.0dp" android:layout_height="44.0dp" android:layout_centerInParent="true" />
+            <Button android:textSize="16.0sp" android:textColor="@color/white" android:ellipsize="end" android:id="@id/comic_detail_reader_btn" android:background="@drawable/comic_start_reader_bg" android:layout_width="250.0dp" android:layout_height="44.0dp" android:text="@string/comic_detail_start_reader" android:maxLines="1" android:layout_centerInParent="true" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" style="@style/fqbase_BoldText" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom" android:id="@id/add_bookshelf_and_start_reading_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" app:layout_constraintHorizontal_chainStyle="spread_inside">
+        <FrameLayout android:id="@id/add_bookshelf_layout" android:layout_width="0.0dp" android:layout_height="44.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toLeftOf="@id/start_reading_layout">
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="16.0sp" android:textStyle="bold" android:layout_gravity="center" android:id="@id/add_bookshelf_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/comic_add_to_book_shelf_agree" />
+        </FrameLayout>
+        <androidx.cardview.widget.CardView android:id="@id/start_reading_layout" android:layout_width="0.0dp" android:layout_height="44.0dp" android:layout_marginStart="15.0dp" app:cardCornerRadius="22.0dp" app:cardElevation="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/add_bookshelf_layout" app:layout_constraintRight_toRightOf="parent">
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/color_FFFFFF" android:gravity="center" android:layout_gravity="center" android:id="@id/start_reading_tv" android:layout_width="match_parent" android:layout_height="44.0dp" android:text="@string/comic_detail_start_reader" />
+            <ImageView android:layout_gravity="left" android:layout_width="54.0dp" android:layout_height="44.0dp" android:src="@drawable/fqbase_fg_comic_start_reading_left" />
+            <ImageView android:layout_gravity="right" android:layout_width="54.0dp" android:layout_height="44.0dp" android:src="@drawable/fqbase_fg_comic_start_reading_right" />
+        </androidx.cardview.widget.CardView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.dragon.read.component.comic.impl.comic.detail.widget.ComicDetailTitle android:id="@id/comic_title_action_bar" android:background="@color/transparent" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="44.0dp" />
+    <FrameLayout android:id="@id/loading_status_parent" android:background="@color/white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.dragon.read.widget.CommonErrorView android:id="@id/comic_detail_page_net_error" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.dragon.read.widget.DragonLoadingFrameLayout android:layout_gravity="center" android:id="@id/comic_detail_page_loading" android:focusable="false" android:focusableInTouchMode="false" android:visibility="gone" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <FrameLayout android:id="@id/comic_detail_loading_status_back_parent" android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="start" android:id="@id/comic_detail_loading_status_back" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="44.0dp" android:src="@drawable/comic_ic_nav_back_b" android:contentDescription="@string/comic_recommend" android:alpha="1.0" android:paddingStart="0.0dp" android:paddingEnd="13.0dp" android:layout_marginStart="20.0dp" />
+        </FrameLayout>
+    </FrameLayout>
+    <View android:id="@id/comic_detail_total_dark_mask" android:background="@color/color_000000_40" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

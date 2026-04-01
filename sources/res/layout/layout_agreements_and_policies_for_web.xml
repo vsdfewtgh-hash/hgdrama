@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:visibility="visible" android:layout_width="20.0dp" android:layout_height="32.0dp" android:paddingEnd="6.0dp">
+        <androidx.appcompat.widget.AppCompatCheckBox android:textSize="12.0sp" android:layout_gravity="end|center" android:id="@id/check_box_agreement_normal" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:button="@drawable/fqbase_bg_checkbox_agreement_light" />
+    </FrameLayout>
+    <TextView android:textSize="12.0sp" android:textColor="@color/color_000000_40" android:textColorHighlight="@color/transparent" android:gravity="center_horizontal" android:id="@id/tv_login_some_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.5dp" android:lineSpacingExtra="7.0dp" />
+</androidx.appcompat.widget.LinearLayoutCompat>

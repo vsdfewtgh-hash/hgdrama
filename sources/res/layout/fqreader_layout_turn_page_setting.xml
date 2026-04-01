@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginBottom="12.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.reader.ui.ReaderScaleTextView android:textSize="12.0sp" android:id="@id/page_turning_mode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/page_turning" android:includeFontPadding="false" android:layout_marginEnd="16.0dp" />
+    <com.dragon.read.ui.menu.MultipleOptionsView android:orientation="horizontal" android:id="@id/mo_page_turn" android:layout_width="0.0dp" android:layout_height="32.0dp" android:layout_weight="1.0" />
+    <FrameLayout android:id="@id/wrapper_split_mode" android:background="@drawable/fqreader_bg_more_bg" android:layout_width="96.0dp" android:layout_height="32.0dp" android:layout_marginStart="20.0dp">
+        <com.dragon.read.widget.reddot.CommonRedDotTextView android:textSize="13.0sp" android:gravity="center" android:layout_gravity="center" android:id="@id/split_mode_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:drawablePadding="6.0dp" android:drawableEnd="@drawable/fqbase_icon_social_forward" />
+    </FrameLayout>
+</LinearLayout>

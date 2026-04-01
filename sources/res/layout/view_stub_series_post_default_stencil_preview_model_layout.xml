@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.NovelStrokeTextView android:textSize="@dimen/fqbase_sp_14" android:textStyle="bold" android:textColor="@color/color_black" android:id="@id/default_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" app:stvEnableStroke="true" app:stvStrokeColor="@color/transparent" app:stvStrokeDarkColor="@color/color_white" app:stvStrokeWidth="0.20000005dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

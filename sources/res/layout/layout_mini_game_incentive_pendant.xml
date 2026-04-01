@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="60.0dp" android:layout_height="64.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center|top" android:id="@id/iv_pendant_bg" android:layout_width="60.0dp" android:layout_height="60.0dp" android:src="@drawable/mini_game_incentive_pendant_bg" />
+    <ProgressBar android:layout_gravity="center|top" android:id="@id/pb_timer" android:layout_width="84.0dp" android:layout_height="84.0dp" android:layout_marginTop="-12.0dp" android:max="100" android:progress="100" android:indeterminate="false" android:progressDrawable="@drawable/mini_game_incentive_pendant_progress_ring" style="?android:progressBarStyleHorizontal" />
+    <ImageView android:layout_gravity="start|top" android:id="@id/iv_hourglass" android:layout_width="44.0dp" android:layout_height="55.0dp" android:layout_marginTop="6.5dp" android:src="@drawable/mini_game_incentive_pendant_hourglass" android:layout_marginStart="8.0dp" />
+    <TextView android:textSize="12.0sp" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="start|top" android:id="@id/tv_timer" android:background="@drawable/mini_game_incentive_pendant_btn" android:layout_width="56.0dp" android:layout_height="20.0dp" android:layout_marginTop="44.0dp" android:text="@string/_01_00" android:includeFontPadding="false" android:layout_marginStart="2.0dp" />
+</FrameLayout>

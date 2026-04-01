@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/feed_mask" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.base.basescale.ScaleImageView android:layout_width="24.0dp" android:layout_height="1.0dp" android:src="@drawable/skin_icon_staggered_infinite_title_shadow_light" android:scaleType="fitXY" android:layout_marginEnd="8.0dp" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/skin_color_black_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bookshelf_feed_header_view_less_book_text" />
+    <com.dragon.read.base.basescale.ScaleImageView android:layout_width="24.0dp" android:layout_height="1.0dp" android:src="@drawable/skin_icon_staggered_infinite_title_shadow_light" android:scaleType="fitXY" android:rotation="180.0" android:layout_marginStart="8.0dp" />
+</LinearLayout>

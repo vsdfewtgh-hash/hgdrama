@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/layout_recommend_tag" android:paddingTop="12.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" app:layout_constraintTop_toBottomOf="@id/select_tag_container"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="16.0sp" android:textColor="@color/skin_color_black_light" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/common_tag" style="@style/fqbase_BoldText" />
+    <com.dragon.read.widget.flow.ButtonLayout android:id="@id/tag_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" app:horizontal_space="8.0dp" app:vertical_space="12.0dp" />
+</LinearLayout>

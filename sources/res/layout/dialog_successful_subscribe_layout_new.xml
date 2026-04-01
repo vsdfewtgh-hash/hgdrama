@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:id="@id/content_view" android:background="@color/skin_color_bg_card_ff_light" android:layout_width="279.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.base.skin.skinview.SkinLayout android:layout_width="279.0dp" android:layout_height="140.0dp">
+        <FrameLayout android:background="#c7e0cf" android:layout_width="279.0dp" android:layout_height="140.0dp">
+            <ImageView android:layout_gravity="center|bottom" android:layout_width="186.0dp" android:layout_height="108.0dp" android:src="@drawable/icon_shelf_booklist_tip" />
+        </FrameLayout>
+    </com.dragon.read.base.skin.skinview.SkinLayout>
+    <TextView android:textSize="@dimen/fqbase_sp_17" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:text="@string/successful_subscribe" />
+    <TextView android:textSize="@dimen/fqbase_sp_15" android:textColor="@color/skin_color_gray_70_light" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/msg_line_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/successful_subscribe_bookshelf_tip_new" android:layout_marginStart="26.0dp" android:layout_marginEnd="26.0dp" />
+    <View android:background="@color/skin_color_gray_08_light" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="24.0dp" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_16" android:textStyle="bold" android:textColor="@color/skin_color_orange_brand_light" android:gravity="center_horizontal" android:id="@id/i_know_btn" android:paddingTop="14.0dp" android:paddingBottom="18.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/iknow" />
+</LinearLayout>

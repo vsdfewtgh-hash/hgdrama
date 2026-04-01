@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/adlp_debug_panel_layout" android:background="@drawable/adlp_bg_debug_panel" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/adlp_white" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/adlp_debug_title" android:padding="4.0dp" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/adlp_debug_title_collapsed" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/adlp_white" android:gravity="center" android:orientation="vertical" android:id="@id/adlp_debug_info_content" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="4.0dp" android:paddingEnd="4.0dp" />
+</LinearLayout>

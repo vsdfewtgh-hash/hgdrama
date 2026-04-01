@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="start|center" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="25.0dp">
+        <View android:id="@id/view_top_right_line1" android:layout_width="0.5dp" android:layout_height="18.0dp" android:layout_marginBottom="8.0dp" />
+        <TextView android:textSize="14.0sp" android:id="@id/tv_right_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/reader_final_scroll_text" android:maxEms="1" />
+        <View android:id="@id/view_top_right_line2" android:layout_width="0.5dp" android:layout_height="18.0dp" android:layout_marginTop="8.0dp" />
+    </LinearLayout>
+</LinearLayout>

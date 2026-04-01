@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_top_arrow" android:layout_width="12.0dp" android:layout_height="8.0dp" android:src="@drawable/skin_icon_high_freq_top_arrow_light" android:scaleType="fitXY" app:layout_constraintBottom_toTopOf="@id/content_container" app:layout_constraintStart_toStartOf="parent" />
+    <FrameLayout android:id="@id/content_container" android:background="@drawable/skin_bg_high_freq_bg_light" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</merge>

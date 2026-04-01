@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:id="@id/scroll_view" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="64.0dp">
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_report" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp">
+                <TextView android:textSize="16.0sp" android:id="@id/text_title_report_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:text="@string/report_spam_type" style="@style/BoldText" />
+                <com.dragon.read.widget.flow.ButtonLayout android:id="@id/layout_reason_type" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="15.0dp" app:horizontal_space="10.0dp" app:vertical_space="16.0dp" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_report_reason" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="20.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp">
+                <TextView android:textSize="16.0sp" android:id="@id/tv_report_reason_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:text="@string/report_spam_description" style="@style/BoldText" />
+                <EditText android:textSize="14.0sp" android:textColor="@color/color_000000" android:textColorHint="@color/color_error_text_hint" android:gravity="top" android:id="@id/et_report_reason" android:background="@drawable/fqbase_bg_edit_text_gray" android:paddingTop="11.0dp" android:paddingBottom="11.0dp" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="132.0dp" android:hint="@string/report_spam_hint_text" android:maxLines="4" android:lineSpacingExtra="8.0dp" android:inputType="textMultiLine" android:textCursorDrawable="@drawable/fqbase_shape_base_cursor" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/container_top" android:background="@drawable/fqbase_shape_dialog_change_profile" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="64.0dp">
+        <ImageView android:id="@id/iv_report_close" android:padding="8.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@null" android:layout_marginStart="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/color_000000" android:gravity="center_horizontal" android:id="@id/text_report_dialog_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/report_spam" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/BoldText" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/color_4D000000" android:id="@id/tv_report_submit" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/submit" android:layout_marginEnd="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <View android:id="@id/view_line" android:background="@color/color_E8E8E8" android:layout_width="match_parent" android:layout_height="0.5dp" app:layout_constraintBottom_toBottomOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

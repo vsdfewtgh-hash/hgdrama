@@ -1,0 +1,66 @@
+{
+  "apis": [
+    {
+      "url": "https://api.fqnovel.com/luckycat/novel/v2/task/page",
+      "method": "GET",
+      "expireMs": 30000,
+      "requestIgnoreCache": 1,
+      "clearCacheBeforeRequest": 1,
+      "headers": {
+        "Content-Type": {
+          "type": "static",
+          "value": "application/json"
+        },
+        "Accept": {
+          "type": "static",
+          "value": "application/json"
+        }
+      },
+      "params": {
+        "act_version": {
+          "type": "static",
+          "value": 83
+        },
+        "page": {
+          "type": "query",
+          "value": "page"
+        },
+        "task_rules_byteconf_key": {
+          "type": "static",
+          "value": "task_resource__task_page"
+        },
+        "app_install_status_map": {
+          "type": "query",
+          "value": "app_install_status_map"
+        },
+        "app_widget_guide_reverse": {
+          "type": "query",
+          "value": "app_widget_guide_reverse"
+        }
+      }
+    },
+    {
+      "url": "https://api.fqnovel.com/luckycat/novel/v1/v_lab/get_ab_info",
+      "method": "GET",
+      "expireMs": 30000,
+      "requestIgnoreCache": 1,
+      "clearCacheBeforeRequest": 1,
+      "headers": {
+        "Content-Type": {
+          "type": "static",
+          "value": "application/json"
+        },
+        "Accept": {
+          "type": "static",
+          "value": "application/json"
+        }
+      },
+      "params": {
+        "act_version": {
+          "type": "static",
+          "value": 83
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/video_danmaku_land_publish_entrance_edit_radius" />
+    <solid android:color="@color/immersive_white_20" />
+    <padding android:left="12.0dp" android:top="6.0dp" android:right="12.0dp" android:bottom="6.0dp" />
+</shape>

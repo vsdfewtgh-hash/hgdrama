@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_rectangle_radius_6" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="12.0dp" android:paddingEnd="8.0dp" app:skinTintBgColor="@color/skin_color_gray_03_dark" app:skinTintBgLightColor="@color/skin_color_gray_03_light">
+        <ImageView android:id="@id/album_icon" android:layout_width="@dimen/fqbase_dp_16" android:layout_height="@dimen/fqbase_dp_16" android:src="@drawable/icon_video_album_v2" app:skinTintColor="@color/skin_color_black_dark" app:skinTintLightColor="@color/skin_color_black_light" />
+        <TextView android:textSize="@dimen/fqbase_dp_12" android:textColor="@color/skin_color_black_light" android:gravity="center_vertical" android:id="@id/album_title" android:layout_width="wrap_content" android:layout_height="20.0dp" android:maxLines="1" />
+        <View android:background="@drawable/global_next10" android:layout_width="10.0dp" android:layout_height="10.0dp" android:layout_marginStart="8.0dp" app:skinTintBgColor="@color/skin_color_black_dark" app:skinTintBgLightColor="@color/skin_color_black_light" />
+        <View android:id="@id/create_album_divider_line" android:background="@color/skin_color_gray_10_light" android:visibility="gone" android:layout_width="0.5dp" android:layout_height="@dimen/fqbase_dp_16" android:layout_marginStart="@dimen/fqbase_dp_12" />
+    </LinearLayout>
+</FrameLayout>

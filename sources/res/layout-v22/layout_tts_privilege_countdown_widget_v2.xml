@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/ll_countdown_widget" android:background="@drawable/shape_tts_privilege_countdown_time_v2" android:paddingLeft="10.0dp" android:paddingTop="6.5dp" android:paddingRight="10.0dp" android:paddingBottom="6.5dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="10.0dp" android:paddingVertical="6.5dp">
+        <ImageView android:id="@id/ll_icon" android:background="@drawable/audio_tts_privilege_countdown" android:layout_width="19.0dp" android:layout_height="19.0dp" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/color_FFFFFF_60" android:id="@id/tv_left_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dp" />
+        <View android:id="@id/ll_divider" android:background="@color/color_FFFFFF_15" android:layout_width="0.5dp" android:layout_height="16.0dp" android:layout_marginStart="8.0dp" />
+        <LinearLayout android:id="@id/ll_open_privilege" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dp">
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/color_FFFFFF" android:id="@id/tv_open_privilege" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tts_privilege_free_get_tts_time" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_arrow" android:layout_width="6.0dp" android:layout_height="10.0dp" android:src="@drawable/ic_tts_left_time_arrow_white" android:layout_marginStart="4.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

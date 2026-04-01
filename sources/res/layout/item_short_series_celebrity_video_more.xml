@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/outer_layout" android:background="@drawable/bg_short_series_celebrity_video_more_outer" android:layout_width="@dimen/short_series_celebrity_video_cover_width" android:layout_height="@dimen/short_series_celebrity_video_cover_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/inner_layout" android:background="@drawable/bg_short_series_celebrity_video_more_inner" android:layout_width="50.0dp" android:layout_height="50.0dp">
+        <View android:layout_gravity="center" android:id="@id/iv_arrow" android:background="@drawable/skin_short_series_celebrity_video_more_light" android:layout_width="6.0dp" android:layout_height="12.0dp" />
+    </FrameLayout>
+    <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_40_light" android:ellipsize="end" android:layout_gravity="center_horizontal" android:id="@id/tv_more_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:maxLines="1" style="@style/fqbase_BoldText" />
+</LinearLayout>

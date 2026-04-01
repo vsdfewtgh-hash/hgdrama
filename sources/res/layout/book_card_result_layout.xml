@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/content_view" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/book_card_mask_bg" android:background="@color/color_80000000" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/result_view_content" android:background="@drawable/fqbase_bg_rectangle_radius_12_fafafa" android:layout_width="match_parent" android:layout_height="wrap_content" app:skinTintBgColor="@color/skin_color_bg_fa_dark">
+        <FrameLayout android:id="@id/tv_select_title_bar" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/close_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="16.0dp" android:src="@null" android:layout_marginStart="20.0dp" app:skinTintColor="@color/skin_color_black_dark" />
+            <TextView android:textSize="17.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/tv_select_count" android:layout_width="match_parent" android:layout_height="56.0dp" android:text="@string/select_book_result_title" app:layout_constraintBottom_toTopOf="@id/divider_top" style="@style/fqbase_BoldText" />
+        </FrameLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</FrameLayout>

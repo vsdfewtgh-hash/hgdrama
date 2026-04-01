@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/skin_bg_new_book_mall_cell_light" android:paddingTop="20.0dp" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="16.0sp" android:textColor="@color/color_FF000000" android:ellipsize="end" android:id="@id/cell_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="301.0dp" android:singleLine="true" android:includeFontPadding="false" app:layout_constraintRight_toLeftOf="@id/cell_more" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.google.android.flexbox.FlexboxLayout android:id="@id/recommend_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" app:justifyContent="space_between" />
+</LinearLayout>

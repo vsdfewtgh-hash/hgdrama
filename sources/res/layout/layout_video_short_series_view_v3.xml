@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipChildren="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/root" android:background="@drawable/skin_video_short_card_bg_light" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleImageView android:layout_width="117.0dp" android:layout_height="30.0dp" android:layout_marginTop="22.0dp" android:src="@drawable/skin_video_short_card_title_light" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="18.0sp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/cell_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:maxLines="1" android:layout_marginStart="16.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/BoldText" />
+        <LinearLayout android:id="@id/layoutMore" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="16.0dp" app:layout_constraintBottom_toBottomOf="@id/cell_name" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/cell_name">
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:layout_gravity="center_vertical" android:id="@id/cell_more_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/more" android:includeFontPadding="false" android:layout_marginEnd="4.0dp" />
+            <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="center_vertical" android:id="@id/cell_more_icon" android:layout_width="4.0dp" android:layout_height="7.0dp" android:src="@drawable/fqbase_icon_video_short_series_arrow_in_light" app:skinTintColor="@color/skin_color_black_dark" app:skinTintLightColor="@color/skin_color_black_light" />
+        </LinearLayout>
+        <com.dragon.read.widget.OverScrollLayout android:id="@id/over_scroll_layout" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/cell_name">
+            <com.dragon.read.widget.OverScrollRecyclerView android:id="@id/rcv_video_list" android:paddingBottom="20.0dp" android:fadingEdgeLength="@dimen/fqbase_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:requiresFadingEdge="horizontal" />
+        </com.dragon.read.widget.OverScrollLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

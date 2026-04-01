@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/fqbase_shape_dialog_change_profile" android:layout_width="match_parent" android:layout_height="wrap_content" app:skinTintBgColor="@color/skin_color_bg_dialog_ff_dark" app:skinTintBgMode="@integer/skin_tint_change"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/dialog_simple_font" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="@dimen/fqbase_sp_16" android:textStyle="bold" android:textColor="@color/skin_color_short_story_303030_light" android:gravity="center" android:id="@id/simple_dialog_title" android:layout_width="match_parent" android:layout_height="64.0dp" android:text="@string/short_store_bottom_dialog_font" />
+        <View android:id="@id/simple_dialog_title_line" android:background="@color/skin_color_000000_08_light" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_below="@id/simple_dialog_title" />
+        <LinearLayout android:orientation="vertical" android:id="@id/simple_dialog_title_ll" android:layout_width="match_parent" android:layout_height="108.0dp" android:layout_below="@id/simple_dialog_title_line">
+            <TextView android:textSize="14.0sp" android:textColor="@color/color_999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="11.0dp" android:text="@string/app_scale_standard" android:layout_marginStart="64.0dp" />
+            <com.dragon.read.reader.menu.view.TextSectionSeekBar android:id="@id/simple_dialog_sb_font" android:background="@null" android:layout_width="match_parent" android:layout_height="34.0dp" android:layout_marginBottom="32.0dp" android:maxHeight="24.0dp" android:progressDrawable="@drawable/bg_seekbar" android:minHeight="24.0dp" android:thumb="@drawable/fqbase_process_white" android:thumbOffset="11.0dp" android:layout_marginStart="22.0dp" android:layout_marginEnd="22.0dp" android:splitTrack="false" app:textShow="true" />
+        </LinearLayout>
+        <View android:id="@id/simple_dialog_sb_font_line" android:background="@color/skin_color_000000_08_light" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_below="@id/simple_dialog_title_ll" />
+        <TextView android:textSize="@dimen/fqbase_sp_16" android:textColor="@color/skin_color_short_story_303030_light" android:gravity="center" android:id="@id/simple_dialog_dismiss" android:layout_width="match_parent" android:layout_height="54.0dp" android:layout_marginBottom="14.0dp" android:text="@string/close" android:layout_below="@id/simple_dialog_sb_font_line" />
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

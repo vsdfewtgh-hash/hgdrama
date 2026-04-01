@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.hybrid.webview.base.CustomFrameLayout android:id="@id/webview_place_holder_root_view" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_decorate_header" android:visibility="gone" android:layout_width="134.0dp" android:layout_height="134.0dp" />
+    </FrameLayout>
+    <com.dragon.read.hybrid.webview.base.ReadingWebViewPlaceHolder android:id="@id/operation_content_view" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</com.dragon.read.hybrid.webview.base.CustomFrameLayout>

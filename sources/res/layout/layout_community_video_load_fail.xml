@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="16.0sp" android:textColor="@color/color_immersive_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/css_video_load_fail" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/color_immersive_white" android:gravity="center" android:id="@id/tv_click_to_retry" android:background="@drawable/bg_video_load_fail_retry" android:layout_width="72.0dp" android:layout_height="28.0dp" android:layout_marginTop="12.0dp" android:text="@string/click_to_retry" />
+    </LinearLayout>
+</merge>

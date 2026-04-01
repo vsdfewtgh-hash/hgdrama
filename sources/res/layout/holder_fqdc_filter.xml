@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/filter_container_bg" android:tag="layout/holder_fqdc_filter_0" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.compose.ui.platform.ComposeView android:id="@id/compose_container" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.dragon.read.widget.RoundCornerFrameLayout android:id="@id/filter_container" android:background="@color/color_F6F6F6" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.dragon.read.component.biz.impl.hybrid.ui.view.FqdcFilterLayout android:id="@id/filter_layout" android:layout_width="match_parent" android:layout_height="wrap_content" app:fqdcForbidSkin="false" app:layout_constraintTop_toTopOf="parent" />
+        <com.dragon.read.component.biz.impl.hybrid.ui.view.FqdcFilterLayout android:id="@id/filter_layout_without_skin" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:fqdcForbidSkin="true" app:layout_constraintTop_toTopOf="parent" />
+    </com.dragon.read.widget.RoundCornerFrameLayout>
+</FrameLayout>

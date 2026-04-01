@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="28.0dp" android:width="28.0dp" android:viewportWidth="28.0" android:viewportHeight="28.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$icon_mine_unchecked_v607_dark__0" android:pathData="M14,15.66C16.982,15.66 19.4,13.243 19.4,10.26C19.4,7.278 16.982,4.86 14,4.86C11.018,4.86 8.6,7.278 8.6,10.26C8.6,13.243 11.018,15.66 14,15.66ZM8.068,17.819C10.184,17.255 12.622,17.117 14,17.117C15.378,17.117 17.816,17.255 19.931,17.819C20.986,18.1 22.014,18.501 22.792,19.085C23.584,19.679 24.165,20.504 24.165,21.592L24.165,21.804C24.165,22.99 23.204,23.95 22.019,23.95H5.981C4.796,23.95 3.835,22.99 3.835,21.804V21.592C3.835,20.504 4.416,19.679 5.208,19.085C5.986,18.501 7.014,18.1 8.068,17.819Z" android:strokeAlpha="0.7" android:fillAlpha="0.7" android:fillType="evenOdd" />
+</vector>

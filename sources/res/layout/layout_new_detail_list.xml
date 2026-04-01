@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/skin_color_bg_dialog_ff_light" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="15.0sp" android:textColor="@color/skin_color_gray_40_light" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/catalog_header_title" android:layout_width="match_parent" android:layout_height="50.0dp" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" />
+    <com.dragon.read.widget.list.PinnedHeaderListView android:theme="@style/NewCatalogListViewSlider" android:id="@id/catalog_list" android:background="@color/transparent" android:paddingBottom="20.0dp" android:scrollbars="vertical" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:listSelector="@drawable/skin_selector_list_view_light" android:divider="@null" android:fastScrollEnabled="true" android:smoothScrollbar="true" android:fadeScrollbars="false" />
+</LinearLayout>

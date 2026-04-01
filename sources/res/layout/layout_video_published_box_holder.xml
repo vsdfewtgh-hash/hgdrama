@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/content" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.bytedance.article.common.impression.ImpressionFrameLayout android:id="@id/cover_content" android:layout_width="100.0dp" android:layout_height="200.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.read.widget.bookcover.CommonCoverStyle android:id="@id/common_book_cover" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </com.bytedance.article.common.impression.ImpressionFrameLayout>
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:gravity="start" android:id="@id/title_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:maxLines="1" app:layout_constraintEnd_toEndOf="@id/cover_content" app:layout_constraintStart_toStartOf="@id/cover_content" app:layout_constraintTop_toBottomOf="@id/cover_content" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:id="@id/scope_txt_sub" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/scope_icon" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/openplatform_auth_scope_optional_checkbox" app:layout_constraintBottom_toBottomOf="@id/scope_txt_sub" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/scope_txt_sub" />
+    <TextView android:textSize="14.0sp" android:textColor="#c0161823" android:gravity="top" android:id="@id/scope_txt" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:includeFontPadding="false" android:lineSpacingExtra="3.0dp" android:layout_marginStart="6.0dp" app:layout_constraintLeft_toRightOf="@id/scope_icon" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

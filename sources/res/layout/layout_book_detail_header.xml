@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/layout_new_detail_info" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.pages.detail.widget.TopBookRankItem android:id="@id/info_rank_item" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.dragon.read.pages.detail.widget.DetailInfoItem android:layout_gravity="bottom" android:id="@id/book_score_item" android:layout_width="114.0dp" android:layout_height="wrap_content" app:descriptionTextSize="12.0sp" app:numTextSize="20.0sp" app:unitTextSize="12.0sp" />
+    <com.dragon.read.pages.detail.widget.DetailInfoItem android:layout_gravity="bottom" android:id="@id/book_reading_item" android:layout_width="114.0dp" android:layout_height="wrap_content" android:layout_marginStart="20.0dp" app:descriptionTextSize="12.0sp" app:numTextSize="20.0sp" app:unitTextSize="12.0sp" />
+    <com.dragon.read.pages.detail.widget.DetailInfoItem android:id="@id/book_serialize_item" android:visibility="gone" android:layout_width="114.0dp" android:layout_height="wrap_content" app:descriptionTextSize="12.0sp" app:numTextSize="20.0sp" app:unitTextSize="12.0sp" />
+</LinearLayout>

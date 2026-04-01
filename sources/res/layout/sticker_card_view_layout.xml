@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:layout_marginEnd="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/sticker_panel" android:layout_width="162.0dp" android:layout_height="82.0dp">
+        <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center" android:id="@id/sticker_img" android:layout_width="134.0dp" android:layout_height="44.0dp" android:scaleType="fitXY" />
+    </FrameLayout>
+    <com.dragon.read.social.textmark.RoundTextMark android:textColor="@color/white" android:id="@id/use_state_mark" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/black" android:id="@id/sticker_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/sticker_panel" />
+    <ImageView android:id="@id/vip_icon" android:visibility="gone" android:layout_width="29.0dp" android:layout_height="16.0dp" android:layout_marginLeft="6.0dp" android:src="@drawable/skin_icon_vip_tag_light" app:layout_constraintBottom_toBottomOf="@id/sticker_name" app:layout_constraintLeft_toRightOf="@id/sticker_name" app:layout_constraintTop_toTopOf="@id/sticker_name" />
+    <com.dragon.read.social.textmark.RoundTextMark android:textColor="@color/white" android:id="@id/experience_identity_mark" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" app:layout_constraintBottom_toBottomOf="@id/sticker_name" app:layout_constraintLeft_toRightOf="@id/sticker_name" app:layout_constraintTop_toTopOf="@id/sticker_name" />
+    <View android:id="@id/stroke_view" android:background="@drawable/shape_selected_sticker_card_bg" android:visibility="gone" android:layout_width="162.0dp" android:layout_height="82.0dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

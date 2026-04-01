@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/comment_view" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/img_comment" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/community_bar_comment28" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/color_000000" android:gravity="center" android:id="@id/tv_comment" android:layout_width="wrap_content" android:layout_height="match_parent" android:fontFamily="@font/roboto_regular" android:layout_marginStart="2.0dp" />
+    </LinearLayout>
+    <com.dragon.community.common.ui.interactive.InteractiveAnimView android:layout_gravity="center" android:id="@id/custom_anim_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" app:countShowPosition="@integer/count_position_right" app:interactiveIconSize="28.0dp" />
+</LinearLayout>

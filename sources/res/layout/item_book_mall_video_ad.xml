@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/video_view_layout" android:layout_width="match_parent" android:layout_height="188.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.read.novelvideo.SimpleVideoView android:id="@id/video_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/player_fallback_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/ad_bottom_layout" android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/video_view_layout">
+        <com.dragon.read.base.basescale.ScaleLayout android:id="@id/ad_cover_layout" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginStart="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.facebook.drawee.view.SimpleDraweeView android:id="@id/ad_cover" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" app:placeholderImageScaleType="fitXY" app:roundedCornerRadius="6.0dp" />
+        </com.dragon.read.base.basescale.ScaleLayout>
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/color_FFFA6725" android:gravity="center" android:id="@id/ad_button" android:background="@drawable/bg_free_to_read_b" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="14.0dp" android:paddingEnd="14.0dp" android:layout_marginEnd="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/fqbase_BoldText" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_16" android:textColor="@color/color_FF000000" android:ellipsize="end" android:id="@id/ad_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" android:paddingStart="13.0dp" app:layout_constraintBottom_toBottomOf="@id/ad_cover_layout" app:layout_constraintLeft_toRightOf="@id/ad_cover_layout" app:layout_constraintRight_toLeftOf="@id/ad_button" app:layout_constraintTop_toTopOf="@id/ad_cover_layout" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

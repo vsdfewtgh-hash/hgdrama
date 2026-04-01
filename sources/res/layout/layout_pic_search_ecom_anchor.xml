@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/pic_search_ecom_anchor" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/anchor_point" android:layout_width="14.0dp" android:layout_height="14.0dp" android:src="@drawable/pic_search_com_anchor_point" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/tag_content_container" android:background="@drawable/pic_search_ecom_anchor_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" android:layout_marginStart="4.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/anchor_point" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleImageView android:layout_gravity="center_vertical" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/pic_search_ecom_anchor_scan" android:scaleType="fitCenter" android:layout_marginEnd="2.0dp" />
+        <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="12.0dp" android:textColor="@color/color_FFFFFF" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/anchor_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="4.0dp" android:lines="1" android:includeFontPadding="false" />
+        <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleImageView android:layout_gravity="center_vertical" android:layout_width="8.0dp" android:layout_height="8.0dp" android:src="@drawable/pic_search_ecom_anchor_arrow" android:scaleType="fitCenter" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

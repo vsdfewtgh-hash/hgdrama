@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.ad.feedback.ui.RoundCornerTextView android:textSize="14.0sp" android:textColor="@color/color_000000_70" android:gravity="center" android:layout_gravity="center" android:id="@id/feed_back_detail_text_view" android:layout_width="100.0dp" android:layout_height="36.0dp" android:layout_marginTop="16.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:text_view_bg_color="@color/color_181818_03" app:text_view_corner_radius="8.0dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

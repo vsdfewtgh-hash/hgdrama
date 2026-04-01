@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/notification_layout" android:background="@color/im_notification_background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/text_container" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/im_notification_title_color" android:ellipsize="end" android:id="@id/notification_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        <TextView android:textColor="@color/im_notification_content_color" android:ellipsize="end" android:id="@id/notification_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="1.5dp" android:lineSpacingMultiplier="1.0" />
+    </LinearLayout>
+    <ViewFlipper android:layout_gravity="center" android:id="@id/notification_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:adjustViewBounds="true" android:flipInterval="200" android:autoStart="true" />
+</LinearLayout>

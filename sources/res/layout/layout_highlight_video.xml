@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.component.audio.impl.ui.widget.VideoDisplayLayout android:layout_gravity="center_horizontal" android:id="@id/highlight_video_display_layout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.component.audio.impl.ui.video.VideoWrapperView android:id="@id/highlight_video_view" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/highlight_video_cover_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/immersive_white" android:gravity="center" android:id="@id/tv_error_content" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/aigc_video_play_failed" />
+        <FrameLayout android:layout_gravity="end|bottom" android:id="@id/btn_scale_video" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginBottom="8.0dp" android:layout_marginEnd="8.0dp">
+            <ImageView android:layout_gravity="center" android:id="@id/iv_expand_video" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/audio_icon_expand_video" />
+            <ImageView android:layout_gravity="center" android:id="@id/iv_collapse_video" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/audio_icon_collapse_video" android:alpha="0.0" />
+        </FrameLayout>
+    </com.dragon.read.component.audio.impl.ui.widget.VideoDisplayLayout>
+    <TextView android:layout_gravity="center_horizontal" android:id="@id/btn_start_listen_book" android:paddingLeft="24.0dp" android:paddingTop="8.0dp" android:paddingRight="24.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="20.0dp" android:text="@string/start_listen_book" />
+</LinearLayout>

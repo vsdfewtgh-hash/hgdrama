@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/back" android:background="@drawable/bg_audio_player_back" android:paddingLeft="6.0dp" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:clickable="true" android:layout_width="40.0dp" android:layout_height="32.0dp" android:src="@drawable/icon_selector_audio_player_back" android:paddingVertical="6.0dp" />
+    <FrameLayout android:background="#33ffffff" android:layout_width="1.0dp" android:layout_height="32.0dp">
+        <View android:layout_gravity="center_vertical" android:background="#4dffffff" android:layout_width="0.5dp" android:layout_height="13.0dp" />
+    </FrameLayout>
+    <ImageView android:id="@id/exit" android:background="@drawable/bg_audio_player_exit" android:paddingTop="6.0dp" android:paddingRight="6.0dp" android:paddingBottom="6.0dp" android:clickable="true" android:layout_width="40.0dp" android:layout_height="32.0dp" android:src="@drawable/icon_selector_audio_player_exit" android:paddingVertical="6.0dp" />
+</LinearLayout>

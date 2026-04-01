@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/fl_btn_jump" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/color_FFFFFF" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_action" android:background="@drawable/skin_bg_ec_coupon_receive_button_light" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:maxLines="1" android:includeFontPadding="false" android:paddingHorizontal="16.0dp" />
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/color_FFFFFF" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_action_new_style" android:background="@drawable/skin_bg_round_ec_btn_style_new_light" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:maxLines="1" android:includeFontPadding="false" android:paddingHorizontal="16.0dp" />
+    </FrameLayout>
+    <com.dragon.read.component.biz.impl.ui.EcTipsTagView android:id="@id/tag_button_tips" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:translationY="12.0dp" app:layout_constraintBottom_toTopOf="@id/fl_btn_jump" app:layout_constraintEnd_toEndOf="@id/fl_btn_jump" />
+</merge>

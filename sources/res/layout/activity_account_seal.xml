@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.bytedance.accountseal.view.SealWebView android:id="@id/container" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ImageView android:layout_gravity="center" android:id="@id/loading" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/loading_ic" />
+</FrameLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:background="@color/color_949494" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:id="@id/sk_comment_head" android:background="@drawable/fqbase_bg_detail_top_bottom" android:layout_width="match_parent" android:layout_height="12.0dp" android:layout_marginTop="32.0dp" app:layout_constraintTop_toBottomOf="@id/sk_book_list" />
+    </FrameLayout>
+    <com.dragon.read.widget.skeleton.SkeletonFrameLayout android:layout_width="match_parent" android:layout_height="52.0dp" app:skeleton_baseAlpha="1.0" app:skeleton_baseColor="@color/color_F0F0F0" app:skeleton_highlightAlpha="1.0" app:skeleton_highlightColor="@color/skeleton_highlight_color" app:skeleton_mask="true" app:skeleton_radius="4.0dp" app:skeleton_shimmerEnable="true">
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <View android:id="@id/sk_all_comment" android:background="@drawable/fqbase_bg_skeleton_radius_4" android:layout_width="80.0dp" android:layout_height="12.0dp" android:layout_marginTop="14.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+        </FrameLayout>
+    </com.dragon.read.widget.skeleton.SkeletonFrameLayout>
+    <View android:id="@id/sk_divider_comment" android:background="@color/color_gray_08" android:layout_width="match_parent" android:layout_height="0.5dp" />
+</LinearLayout>

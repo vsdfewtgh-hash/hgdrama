@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_code_view_container" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.dragon.read.widget.captchaview.SingleCodeView android:id="@id/scv_captcha_0" android:layout_width="30.0dp" android:layout_height="match_parent" app:layout_constraintHorizontal_chainStyle="spread_inside" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toLeftOf="@id/scv_captcha_1" />
+        <com.dragon.read.widget.captchaview.SingleCodeView android:id="@id/scv_captcha_1" android:layout_width="30.0dp" android:layout_height="match_parent" app:layout_constraintLeft_toRightOf="@id/scv_captcha_0" app:layout_constraintRight_toLeftOf="@id/scv_captcha_2" />
+        <com.dragon.read.widget.captchaview.SingleCodeView android:id="@id/scv_captcha_2" android:layout_width="30.0dp" android:layout_height="match_parent" app:layout_constraintLeft_toRightOf="@id/scv_captcha_1" app:layout_constraintRight_toLeftOf="@id/scv_captcha_3" />
+        <com.dragon.read.widget.captchaview.SingleCodeView android:id="@id/scv_captcha_3" android:layout_width="30.0dp" android:layout_height="match_parent" app:layout_constraintLeft_toRightOf="@id/scv_captcha_2" app:layout_constraintRight_toRightOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <EditText android:id="@id/et_transparent_edit" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:maxLength="4" android:digits="0123456789" android:inputType="number" android:textCursorDrawable="@color/transparent" />
+</FrameLayout>

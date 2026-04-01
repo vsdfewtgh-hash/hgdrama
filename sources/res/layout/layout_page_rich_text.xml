@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/layout_container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.story.impl.feeds.view.UgcStoryContainerLayout android:id="@id/content_container" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.bdtext.richtext.PageView android:id="@id/text_content" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </com.dragon.read.story.impl.feeds.view.UgcStoryContainerLayout>
+    <com.dragon.read.story.impl.feeds.audio.sync.ui.StoryAudioPlayAnchorView android:id="@id/audio_playing" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="@id/content_container" app:layout_constraintTop_toTopOf="@id/content_container" />
+    <View android:id="@id/load_shade" android:visibility="gone" android:layout_width="match_parent" android:layout_height="98.0dp" app:layout_constraintBottom_toBottomOf="@id/content_container" />
+    <include android:id="@id/loading_status" android:layout_width="match_parent" android:layout_height="117.0dp" android:layout_marginTop="12.0dp" app:layout_constraintTop_toBottomOf="@id/content_container" layout="@layout/layout_ugc_story_loading_view" />
+    <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="@color/color_gold_brand" android:id="@id/page_num" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginStart="8.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <View android:id="@id/fold_shade" android:visibility="gone" android:layout_width="match_parent" android:layout_height="28.0dp" app:layout_constraintBottom_toBottomOf="parent" />
+    <com.dragon.read.story.impl.feeds.view.StoryListenAudioFloatButton android:id="@id/listen_audio_btn" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:translationY="12.0dp" android:layout_marginEnd="4.0dp" app:layout_constraintBottom_toTopOf="@id/expand_view" app:layout_constraintEnd_toEndOf="parent" />
+    <com.dragon.read.story.impl.feeds.view.UgcStoryExpandBoxView android:id="@id/expand_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp" android:layout_marginEnd="4.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

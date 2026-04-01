@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:id="@id/dlg_root" android:paddingLeft="35.0dp" android:paddingRight="35.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/dlg_wrapper" android:background="@drawable/user_agreement_round_corner_bg" android:layout_width="272.0dp" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/title_container_rl" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="19.0dp" android:textColor="@color/color_222222" android:id="@id/tv_user_agreement_title" android:paddingTop="28.0dp" android:paddingBottom="20.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/kindly_remind_title" android:includeFontPadding="false" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <ScrollView android:scrollbarStyle="outsideOverlay" android:id="@id/scroll_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" android:layout_marginBottom="20.0dp">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0dp" android:textColor="#505050" android:id="@id/tv_yz_disagree_dlg_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/kindly_remind_content" android:maxLines="5" android:lineSpacingExtra="8.0dp" />
+            </RelativeLayout>
+        </ScrollView>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="12.0dp" android:textColor="@color/color_CACACA" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_yz_disagree_and_quit" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/exit_app" />
+            <TextView android:textSize="16.0dp" android:textColor="#f9f9f9" android:gravity="center" android:id="@id/tv_yz_check_privacy" android:background="@drawable/user_agreement_dialog_ok_btn_v2" android:layout_width="match_parent" android:layout_height="44.0dp" android:text="@string/read_privacy" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

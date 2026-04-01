@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="335.0dp" android:viewportWidth="335.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$bg_author_reward_fans_detail__0" android:pathData="M0,4C0,1.791 1.791,0 4,0L331,0C333.209,0 335,1.791 335,4V44C335,46.209 333.209,48 331,48H4C1.791,48 0,46.209 0,44L0,4Z" android:fillType="evenOdd" />
+</vector>

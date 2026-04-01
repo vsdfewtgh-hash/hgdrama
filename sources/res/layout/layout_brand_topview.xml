@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/ad_root" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:id="@id/frame_video_ad_container" android:layout_width="match_parent" android:layout_height="match_parent">
+            <View android:id="@id/splash_bg" android:background="@drawable/layer_splash_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <com.facebook.drawee.view.SimpleDraweeView android:id="@id/splash_image" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+            <com.facebook.drawee.view.SimpleDraweeView android:id="@id/first_frame" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+            <ImageView android:id="@id/splash_gif" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/frame_container" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.0">
+            <View android:layout_gravity="top" android:background="@drawable/shape_brand_splash_top_gradient_style" android:layout_width="match_parent" android:layout_height="141.0dp" />
+            <View android:layout_gravity="right" android:background="@drawable/shape_brand_splash_right_gradient_style" android:layout_width="106.0dp" android:layout_height="match_parent" android:alpha="0.6" />
+            <View android:layout_gravity="bottom" android:background="@drawable/shape_brand_splash_bottom_gradient_style" android:layout_width="match_parent" android:layout_height="375.0dp" />
+            <RelativeLayout android:id="@id/top_element_container" android:layout_width="match_parent" android:layout_height="26.0dp" android:layout_marginLeft="16.0dp" android:layout_marginTop="12.0dp" android:layout_marginRight="16.0dp">
+                <TextView android:textSize="10.0sp" android:textColor="@color/color_FFFFFF_80" android:gravity="center" android:id="@id/ad_static_text" android:background="@drawable/fqbase_shape_ad_static_text_bg" android:layout_width="24.0dp" android:layout_height="14.0dp" android:text="@string/ad" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                <ImageView android:id="@id/voice_icon" android:visibility="gone" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginLeft="12.0dp" android:src="@drawable/icon_mute_brand" android:layout_toRightOf="@id/ad_static_text" android:layout_centerInParent="true" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/color_FFFFFF" android:gravity="center" android:id="@id/text_feedback" android:background="@drawable/shape_ad_feedback_button_bg" android:layout_width="40.0dp" android:layout_height="26.0dp" android:text="@string/feedback" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <LinearLayout android:layout_gravity="right|center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dp">
+                <TextView android:textColor="@color/color_FFFFFF" android:layout_gravity="center" android:id="@id/count_down_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:ems="1" android:shadowColor="@color/color_33000000" android:shadowDx="0.0" android:shadowDy="1.0" android:shadowRadius="1.0" />
+                <com.facebook.drawee.view.SimpleDraweeView android:id="@id/arrow" android:visibility="gone" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_marginTop="4.0dp" />
+            </LinearLayout>
+            <androidx.cardview.widget.CardView android:layout_gravity="center|bottom" android:id="@id/action_card_view" android:layout_width="343.0dp" android:layout_height="164.0dp" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="48.0dp" app:cardBackgroundColor="@color/color_000000_60" app:cardCornerRadius="6.0dp" app:cardElevation="0.0dp">
+                <com.facebook.drawee.view.SimpleDraweeView android:id="@id/image_ad" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" app:placeholderImage="@drawable/image_default" app:roundedCornerRadius="4.0dp" />
+                <LinearLayout android:orientation="vertical" android:layout_width="225.0dp" android:layout_height="44.0dp" android:layout_marginLeft="76.0dp" android:layout_marginTop="18.0dp">
+                    <TextView android:textSize="15.0sp" android:textColor="@color/color_E5FFFFFF" android:gravity="top" android:id="@id/ad_title" android:layout_width="match_parent" android:layout_height="20.0dp" android:layout_marginBottom="4.0dp" android:singleLine="true" />
+                    <LinearLayout android:orientation="horizontal" android:id="@id/ad_label" android:layout_width="match_parent" android:layout_height="20.0dp">
+                        <TextView android:textSize="13.0sp" android:textColor="@color/color_FFFFFF_70" android:gravity="top" android:id="@id/ad_label1" android:layout_width="wrap_content" android:layout_height="20.0dp" android:singleLine="true" />
+                        <View android:layout_gravity="center" android:id="@id/line1" android:background="@color/color_FFFFFF_70" android:visibility="gone" android:layout_width="0.5dp" android:layout_height="12.0dp" android:layout_marginLeft="6.0dp" android:layout_marginRight="6.0dp" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/color_FFFFFF_70" android:gravity="top" android:id="@id/ad_label2" android:layout_width="wrap_content" android:layout_height="20.0dp" android:singleLine="true" />
+                        <View android:layout_gravity="center" android:id="@id/line2" android:background="@color/color_FFFFFF_70" android:visibility="gone" android:layout_width="0.5dp" android:layout_height="12.0dp" android:layout_marginLeft="6.0dp" android:layout_marginRight="6.0dp" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/color_FFFFFF_70" android:gravity="top" android:id="@id/ad_label3" android:layout_width="wrap_content" android:layout_height="20.0dp" android:singleLine="true" />
+                    </LinearLayout>
+                </LinearLayout>
+                <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/action_area" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textSize="16.0sp" android:textColor="@color/color_FFFFFF" android:gravity="center" android:id="@id/button" android:background="@drawable/shape_brand_topview_button_bg" android:layout_width="279.0dp" android:layout_height="34.0dp" android:layout_marginTop="72.0dp" />
+                </FrameLayout>
+                <View android:id="@id/line" android:background="@color/color_FFFFFF_20" android:layout_width="311.0dp" android:layout_height="0.5dp" android:layout_marginLeft="16.0dp" android:layout_marginTop="116.0dp" android:layout_marginRight="16.0dp" />
+                <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/legally_container" android:paddingRight="16.0dp" android:visibility="gone" android:layout_width="311.0dp" android:layout_height="26.0dp" android:layout_marginLeft="16.0dp" android:layout_marginBottom="16.0dp">
+                    <TextView android:textSize="9.0sp" android:textColor="@color/color_FFFFFF_50" android:id="@id/ad_developer_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" />
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="9.0sp" android:textColor="@color/color_FFFFFF_50" android:id="@id/ad_app_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+                        <View android:layout_gravity="center_vertical" android:id="@id/v_divide_function" android:background="@color/color_FFFFFF_50" android:layout_width="1.0dp" android:layout_height="8.0dp" android:layout_marginLeft="3.0dp" android:layout_marginRight="3.0dp" />
+                        <TextView android:textSize="9.0sp" android:textColor="@color/color_FFFFFF_50" android:id="@id/ad_app_function" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/compliance_function" android:singleLine="true" />
+                        <View android:layout_gravity="center_vertical" android:background="@color/color_FFFFFF_50" android:layout_width="1.0dp" android:layout_height="8.0dp" android:layout_marginLeft="3.0dp" android:layout_marginRight="3.0dp" />
+                        <TextView android:textSize="9.0sp" android:textColor="@color/color_FFFFFF_50" android:id="@id/ad_permission_list" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/compliance_permission" android:singleLine="true" />
+                        <View android:layout_gravity="center_vertical" android:background="@color/color_FFFFFF_50" android:layout_width="1.0dp" android:layout_height="8.0dp" android:layout_marginLeft="3.0dp" android:layout_marginRight="3.0dp" />
+                        <TextView android:textSize="9.0sp" android:textColor="@color/color_FFFFFF_50" android:id="@id/ad_privacy_policy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/compliance_privacy" android:singleLine="true" />
+                        <View android:layout_gravity="center_vertical" android:id="@id/v_divide_record" android:background="@color/color_FFFFFF_50" android:layout_width="1.0dp" android:layout_height="8.0dp" android:layout_marginLeft="3.0dp" android:layout_marginRight="3.0dp" />
+                        <TextView android:textSize="9.0sp" android:textColor="@color/color_FFFFFF_50" android:id="@id/ad_record_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/compliance_record" android:singleLine="true" />
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </FrameLayout>
+    </androidx.cardview.widget.CardView>
+</RelativeLayout>

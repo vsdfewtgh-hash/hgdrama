@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/pic_view" android:layout_width="match_parent" android:layout_height="178.0dp" app:actualImageScaleType="fitXY" app:placeholderImage="@color/skin_color_double_seek_bar_border_light" />
+    <View android:id="@id/title_in_cover_bg" android:layout_width="match_parent" android:layout_height="100.0dp" />
+    <View android:id="@id/mask_view" android:background="@color/skin_color_mask_CC000000_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="178.0dp" />
+    <com.dragon.read.widget.tv.RemoveLastSpacingTextView android:textSize="@dimen/fqbase_sp_16" android:textStyle="bold" android:textColor="@color/skin_color_white_light" android:ellipsize="end" android:id="@id/title_in_cover" android:paddingTop="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="3" android:shadowColor="@color/color_40000000" android:shadowRadius="1.0" android:lineSpacingExtra="3.0dp" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" />
+</FrameLayout>

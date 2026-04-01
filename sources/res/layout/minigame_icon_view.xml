@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:id="@id/minigame_icon_container" android:layout_width="44.0dp" android:layout_height="44.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="9.0sp" android:textColor="@color/skin_color_000000_70_light" android:gravity="center" android:layout_gravity="center" android:id="@id/fixed_minigame_icon" android:layout_width="36.0dp" android:layout_height="36.0dp" android:text="@string/mini_game_title" android:drawableTop="@drawable/skin_icon_bookmall_minigame_light" />
+    <FrameLayout android:layout_gravity="center" android:id="@id/specific_minigame_icon_container" android:layout_width="28.0dp" android:layout_height="28.0dp">
+        <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center" android:id="@id/specific_minigame_icon" android:layout_width="28.0dp" android:layout_height="28.0dp" android:scaleType="fitXY" app:roundedCornerRadius="6.0dp" />
+        <View android:layout_gravity="center" android:id="@id/specific_minigame_icon_mask" android:background="@drawable/bg_specific_minigame_icon_mask" android:layout_width="28.0dp" android:layout_height="28.0dp" />
+    </FrameLayout>
+</FrameLayout>

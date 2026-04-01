@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/comic_catalog_layout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/layout_comic_reader_catalog_title_v2" />
+        <com.dragon.read.component.comic.impl.comic.ui.widget.catalog.ComicCatalogRecyclerViewLayout android:id="@id/comic_catalog_recycler_view_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <View android:layout_gravity="bottom" android:id="@id/comic_catalog_panel_line" android:layout_width="match_parent" android:layout_height="0.5dp" style="@style/menu_dialog_divider" />
+</FrameLayout>

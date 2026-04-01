@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/skin_color_bg_ff_light" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.CommonTitleBar android:id="@id/title_bar" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="44.0dp" app:ctb_leftIcon="@null" app:ctb_paddingHorizontal="16.0dp" app:ctb_titleText="@string/con_silent" app:enableScale="false" />
+    <com.dragon.read.plugin.im.recycler.IMRecyclerView android:id="@id/recycler_view" android:paddingBottom="32.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="6.0dp" />
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_author_area" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/sdv_author_avatar" android:layout_width="18.0dp" android:layout_height="18.0dp" app:placeholderImage="@drawable/fqbase_icon_default_avatar_new" app:placeholderImageScaleType="fitXY" app:roundAsCircle="true" app:roundingBorderColor="@color/color_000000_06" app:roundingBorderPadding="0.5dp" app:roundingBorderWidth="0.5dp" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/color_303030_70" android:ellipsize="end" android:id="@id/tv_author_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="105.0dp" android:maxLines="1" android:layout_marginStart="4.0dp" />
+    </LinearLayout>
+    <com.dragon.read.social.follow.ui.ReaderMenuHeaderFollowView android:id="@id/follow_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6.0dp" app:disableScale="true" />
+</LinearLayout>

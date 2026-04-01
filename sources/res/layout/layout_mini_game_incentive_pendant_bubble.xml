@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:textColor="#ffffff" android:id="@id/tv_bubble_text" android:background="@drawable/shape_mini_game_incentive_pendant_bubble_bg" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/game_center_pendant_bubble_task_not_done" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/iv_bubble_arrow" android:layout_width="11.0dp" android:layout_height="5.0dp" android:src="@drawable/ic_game_center_pendant_popup" android:layout_marginEnd="24.5dp" app:layout_constraintEnd_toEndOf="@id/tv_bubble_text" app:layout_constraintTop_toBottomOf="@id/tv_bubble_text" />
+</androidx.constraintlayout.widget.ConstraintLayout>

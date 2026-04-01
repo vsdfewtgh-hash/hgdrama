@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom" android:id="@id/half_login_fragment" android:layout_width="match_parent" android:layout_height="349.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/bg_image" android:background="@color/white" android:layout_width="match_parent" android:layout_height="50.0dp" app:layout_constraintBottom_toBottomOf="parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/radius_container" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/background_layer_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/texture_layer_container" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.facebook.drawee.view.SimpleDraweeView android:id="@id/texture_layer_img" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/content_layer_container" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.dragon.read.component.biz.impl.mine.login.RecallLoginMainView android:id="@id/main_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <com.dragon.read.component.biz.impl.mine.login.ReacallLoginAgreementCheckView android:id="@id/sub_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.brandbutton.BrandTextButton android:textSize="14.0sp" android:textColor="@color/color_white" android:gravity="center" android:id="@id/subscribe_button" android:layout_width="match_parent" android:layout_height="match_parent" app:brandStyleType="@integer/fqbase_brand_gradient" app:buttonCornerRadius="22.0dp" style="@style/fqbase_BoldText"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

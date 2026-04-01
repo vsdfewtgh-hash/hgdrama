@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:background="@color/transparent" android:layout_width="271.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/sdv_image" android:layout_width="270.0dp" android:layout_height="336.0dp" android:scaleType="fitXY" app:roundedCornerRadius="6.0dp" app:skinDarkMask="@color/skin_dark_mask_default" />
+    <ImageView android:id="@id/iv_close" android:background="?selectableItemBackgroundBorderless" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginTop="32.0dp" android:src="@drawable/skin_dialog_close_icon_light" />
+</LinearLayout>

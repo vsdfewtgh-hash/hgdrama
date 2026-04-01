@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/comic_catalog_layout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/comic_catalog_layout_real" android:background="@drawable/fqbase_bg_dialog_book_comment" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/layout_comic_reader_catalog_title_v3" />
+        <com.dragon.read.widget.tab.SlidingTabLayout android:id="@id/tab_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" app:tl_app_scale="false" app:tl_indicator_color="@color/color_FF000000" app:tl_indicator_height="2.0dp" app:tl_indicator_isTranslation="true" app:tl_indicator_width="16.0dp" app:tl_select_text_bold="true" app:tl_select_textsize="16.0sp" app:tl_tab_bottom_padding="10.0dp" app:tl_tab_divider="34.0dp" app:tl_tab_top_padding="13.0dp" app:tl_textBold="true" app:tl_textSelectColor="@color/color_FF000000" app:tl_textsize="16.0sp" app:tl_underline_color="@color/color_000000_1A" />
+        <View android:id="@id/v3_line_between_title_and_view_pager" android:background="@color/color_303030" android:layout_width="match_parent" android:layout_height="0.5dp" android:alpha="0.08" />
+        <androidx.viewpager.widget.ViewPager android:id="@id/view_pager" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </LinearLayout>
+    <View android:layout_gravity="bottom" android:id="@id/comic_catalog_panel_line" android:layout_width="match_parent" android:layout_height="0.5dp" style="@style/menu_dialog_divider" />
+</FrameLayout>

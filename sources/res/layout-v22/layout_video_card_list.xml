@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.EdgeGradientLayout android:id="@id/edge_mask" android:layout_width="0.0dp" android:layout_height="wrap_content" app:fqbase_edge_position="right" app:layout_constraintEnd_toStartOf="@id/ll_view_all" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.read.component.shortvideo.pictext.base.ElasticNoSwipeBackRecyclerView android:id="@id/rv_video_card_list" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </com.dragon.read.widget.EdgeGradientLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_view_all" android:paddingLeft="12.0dp" android:paddingTop="0.0dp" android:paddingRight="12.0dp" android:paddingBottom="0.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="12.0dp" android:paddingVertical="0.0dp" app:layout_constraintBottom_toBottomOf="@id/edge_mask" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/edge_mask">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:gravity="center_horizontal" android:id="@id/tv_view_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/series_post_video_card_view_all" android:includeFontPadding="false" android:lineHeight="14.0dp" />
+        <com.dragon.read.base.basescale.ScaleImageView android:id="@id/iv_view_all_arrow" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/skin_ic_series_post_quote_video_arrow_right_light" app:skinTintColor="@color/skin_color_gray_20_dark" app:skinTintLightColor="@color/skin_color_gray_20_light" />
+    </LinearLayout>
+</merge>

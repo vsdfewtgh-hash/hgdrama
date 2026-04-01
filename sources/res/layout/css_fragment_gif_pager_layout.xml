@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.community.common.ui.recyclerview.CSSRecyclerView android:id="@id/emoji_pager_recycler_view" android:paddingTop="4.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="16.0dp" android:paddingEnd="6.0dp" />
+    <TextView android:textSize="12.0sp" android:gravity="center" android:layout_gravity="bottom" android:id="@id/collection_emoticon_tip" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="20.0dp" android:text="@string/tip_long_press_add_emoticon" />
+    <LinearLayout android:orientation="vertical" android:id="@id/add_emoticon_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/add_emoticon_btn" android:layout_width="59.0dp" android:layout_height="59.0dp" android:layout_marginTop="42.0dp" android:src="@drawable/icon_add_emoticon" />
+        <TextView android:textSize="16.0sp" android:layout_gravity="center_horizontal" android:id="@id/upload_user_emoticon_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/tip_upload_emoticon" />
+        <TextView android:textSize="12.0sp" android:layout_gravity="center_horizontal" android:id="@id/collection_emoticon_bottom_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/tip_long_press_add_emoticon" />
+    </LinearLayout>
+    <com.dragon.community.saas.ui.view.commonlayout.SaaSLoadingView android:layout_gravity="center|top" android:id="@id/saas_loading_view" android:paddingTop="77.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <LinearLayout android:gravity="center|top" android:orientation="vertical" android:id="@id/error_layout" android:paddingTop="80.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="14.0sp" android:gravity="center" android:id="@id/login_button" android:visibility="gone" android:layout_width="88.0dp" android:layout_height="36.0dp" android:layout_marginBottom="16.0dp" android:text="@string/login_now" android:includeFontPadding="false" style="@style/BoldText" />
+        <TextView android:textSize="14.0sp" android:ellipsize="end" android:gravity="center" android:id="@id/error_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/expand_more_fail" android:maxLines="1" />
+    </LinearLayout>
+</FrameLayout>

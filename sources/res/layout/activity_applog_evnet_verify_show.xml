@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="验证结果:" />
+        <TextView android:id="@id/text_toast" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <View android:background="#505050" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <TextView android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="parameter:" />
+        <TextView android:id="@id/text_param" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <View android:background="#505050" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <TextView android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="原始数据:" />
+        <TextView android:id="@id/text_json" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" />
+        <View android:background="#505050" android:layout_width="match_parent" android:layout_height="1.0dp" />
+    </LinearLayout>
+</ScrollView>

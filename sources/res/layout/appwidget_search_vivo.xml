@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bg_app_widget_search_vivo" android:scaleType="fitXY" />
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:layout_marginBottom="14.0dp" android:layout_marginStart="14.0dp" android:layout_marginEnd="14.0dp">
+        <RelativeLayout android:id="@id/ly_search" android:background="@drawable/bg_appwidget_search_edit" android:layout_width="match_parent" android:layout_height="48.0dp">
+            <ImageView android:id="@id/iv_app_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/aboutme_img_logo_widget_search" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/search_widget_hint_word" android:ellipsize="end" android:id="@id/tv_widget_search_cue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_widget_search_book_or_author_name_vivo" android:singleLine="true" android:layout_centerVertical="true" android:layout_marginStart="4.0dp" android:layout_toStartOf="@id/iv_search_icon" android:layout_toEndOf="@id/iv_app_icon" />
+            <ImageView android:id="@id/iv_search_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/icon_app_widget_search" android:layout_centerVertical="true" android:layout_marginEnd="12.0dp" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <TextView android:textSize="16.0sp" android:textColor="@color/appwidget_default_text_color" android:id="@id/tv_no_information" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="29.0dp" android:text="@string/app_widget_no_information" android:layout_below="@id/ly_search" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/appwidget_default_text_color" android:ellipsize="end" android:id="@id/tv_search_text_1" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:maxLines="1" android:layout_below="@id/ly_search" android:layout_alignStart="@id/ly_search" android:layout_alignEnd="@id/ly_search" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/appwidget_default_text_color" android:ellipsize="end" android:id="@id/tv_search_text_2" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:maxLines="1" android:layout_below="@id/tv_search_text_1" android:layout_alignStart="@id/ly_search" android:layout_alignEnd="@id/ly_search" />
+    </RelativeLayout>
+</RelativeLayout>

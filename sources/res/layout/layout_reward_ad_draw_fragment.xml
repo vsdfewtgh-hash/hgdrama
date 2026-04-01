@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="center|bottom" android:id="@id/draw_loading_container" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <androidx.viewpager2.widget.ViewPager2 android:orientation="vertical" android:id="@id/viewpager" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/draw_extra_component_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

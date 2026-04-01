@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/content_stub_trisection" android:layout="@layout/css_layout_button_content_trisection" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/content_stub_dislike" android:layout="@layout/css_layout_button_content_dislike" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/content_stub_middle" android:layout="@layout/css_layout_button_content_middle" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/publish_stub" android:layout="@layout/css_layout_button_publish" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/publish_stub_v2" android:layout="@layout/css_layout_button_publish_v2" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/book_content_stub_list" android:layout="@layout/css_layout_button_book_content_list" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/book_content_stub_detail" android:layout="@layout/css_layout_button_book_content_detail" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/book_publish_stub" android:layout="@layout/css_layout_button_book_publish" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/video_stub_dislike" android:layout="@layout/css_layout_button_video_content_dislike" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/video_stub_only_like" android:layout="@layout/css_layout_button_video_only_like" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/video_stub_only_boost_like" android:layout="@layout/css_layout_button_video_only_boost_like" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/content_stub_dislike_with_comment" android:layout="@layout/css_layout_button_content_dislike_with_comment" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/content_stub_choose_book" android:layout="@layout/css_layout_button_choose_book" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/content_stub_choose_book_v2" android:layout="@layout/css_layout_button_choose_book_v2" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</merge>

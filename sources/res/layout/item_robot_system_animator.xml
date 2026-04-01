@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.blurview.BlurView android:id="@id/update_root_view" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="64.0dp" app:blurOverlayColor="@color/color_333333_30"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:layout_gravity="top" android:id="@id/top_line_1" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <View android:layout_gravity="top" android:id="@id/top_line_2" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="2.0dp" />
+    <View android:layout_gravity="bottom" android:id="@id/bottom_line_1" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <View android:layout_gravity="bottom" android:id="@id/bottom_line_2" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginBottom="2.0dp" />
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/content_layout" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="64.0dp">
+        <FrameLayout android:layout_gravity="center_vertical" android:clipChildren="false" android:layout_width="50.0dp" android:layout_height="50.0dp">
+            <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center" android:id="@id/system_anim_lottie" android:layout_width="140.0dp" android:layout_height="140.0dp" android:layout_marginTop="10.0dp" android:fillAfter="true" />
+        </FrameLayout>
+        <TextView android:textSize="12.0sp" android:textColor="@color/color_FFFFFF_70" android:layout_gravity="center_vertical" android:id="@id/tv_content_msg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/white" android:layout_gravity="center_vertical" android:id="@id/tv_sub_info_msg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dp" />
+    </LinearLayout>
+</com.dragon.read.widget.blurview.BlurView>

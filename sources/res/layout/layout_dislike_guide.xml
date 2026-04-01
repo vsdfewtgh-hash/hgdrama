@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/guide_root_layout" android:background="@drawable/bg_watch_preference_guide" android:layout_width="match_parent" android:layout_height="54.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="start|center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="20.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="112.0dp">
+        <ImageButton android:id="@id/btn_check" android:background="@drawable/bg_circle_black" android:padding="2.0dp" android:layout_width="14.0dp" android:layout_height="14.0dp" android:src="@drawable/skin_dislike_icon_tick" android:scaleType="centerInside" android:adjustViewBounds="true" android:layout_marginEnd="8.0dp" android:backgroundTint="@null" android:backgroundTintMode="src_in" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/tv_tips_text" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/watch_dislike_guide_tips" android:maxLines="1" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="end|center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="20.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_orange_brand_light" android:gravity="center_vertical" android:id="@id/tv_setting_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/select_dislike_reason" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_guide_close_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/skin_dislike_right_arrow_light" android:layout_marginStart="4.0dp" />
+    </LinearLayout>
+</FrameLayout>

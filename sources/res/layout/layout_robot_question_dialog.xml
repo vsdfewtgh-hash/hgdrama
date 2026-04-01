@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="12.0dp" android:paddingEnd="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/rl_robot_dialog_tips" android:background="@drawable/bg_robot_tips" android:layout_width="36.0dp" android:layout_height="36.0dp" android:layout_marginBottom="11.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent">
+        <ImageView android:id="@id/tips_icon" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/community_robot_guide" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_robot_guide" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginRight="4.0dp" android:layout_marginBottom="12.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" app:layout_constraintBottom_toTopOf="@id/rl_robot_dialog_tips" app:layout_constraintLeft_toLeftOf="parent">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/tv_robot_guide_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/robot_question_guide_title" android:singleLine="true" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_robot_change_container" android:paddingLeft="16.0dp" android:paddingTop="17.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <ImageView android:id="@id/iv_robot_change_icon" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/icon_robot_guide_change" />
+            <TextView android:textSize="14.0sp" android:id="@id/tv_robot_cell_change" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/robot_try_change" android:layout_marginStart="2.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_question_item_container" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_robot_guide_title">
+            <TextView android:textSize="14.0sp" android:id="@id/tv_robot_guide_item1" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" />
+            <TextView android:textSize="14.0sp" android:id="@id/tv_robot_guide_item2" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" />
+            <TextView android:textSize="14.0sp" android:id="@id/tv_robot_guide_item3" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" />
+        </LinearLayout>
+        <ImageView android:id="@id/iv_question_item_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_robot_guide_title" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

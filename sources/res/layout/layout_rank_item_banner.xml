@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleSimpleDraweeView android:layout_gravity="center_horizontal" android:id="@id/cover" android:paddingBottom="4.0dp" android:layout_width="44.0dp" android:layout_height="66.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:placeholderImage="@null" app:placeholderImageScaleType="centerCrop" app:roundedCornerRadius="4.0dp" />
+    <FrameLayout android:id="@id/icon_layout" android:layout_width="22.0dp" android:layout_height="22.0dp" android:layout_marginTop="5.0dp" app:layout_constraintStart_toEndOf="@id/cover" app:layout_constraintTop_toTopOf="@id/name_tv">
+        <com.dragon.read.base.basescale.ScaleSimpleDraweeView android:textColor="@color/color_FF000000" android:gravity="center" android:layout_gravity="center|top" android:id="@id/icon" android:layout_width="12.0dp" android:layout_height="12.0dp" />
+    </FrameLayout>
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/name_tv" android:layout_width="107.0dp" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:maxLines="2" app:layout_constraintStart_toEndOf="@id/icon_layout" app:layout_constraintTop_toTopOf="parent" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:ellipsize="end" android:id="@id/subInfo_tv" android:layout_width="107.0dp" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:maxLines="1" app:layout_constraintStart_toStartOf="@id/name_tv" app:layout_constraintTop_toBottomOf="@id/name_tv" />
+</com.bytedance.article.common.impression.ImpressionConstraintLayout>

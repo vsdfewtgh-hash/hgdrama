@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center_vertical" android:id="@id/root_container" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.FixRecyclerView android:id="@id/list_view" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <View android:layout_gravity="start" android:id="@id/left_mask_view" android:background="@drawable/skin_shape_filter_mask_light" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="30.0dp" android:rotation="180.0" />
+    <View android:layout_gravity="end" android:id="@id/mask_view" android:background="@drawable/skin_shape_filter_mask_light" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="30.0dp" />
+    <FrameLayout android:layout_gravity="end" android:id="@id/launch_layout" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleImageView android:id="@id/right_shadow_view" android:layout_width="58.0dp" android:layout_height="30.0dp" android:src="@drawable/skin_widget_tag_filter_right_shadow_light" app:isDisableScale="true" />
+        <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="end|center" android:id="@id/launch_button" android:layout_width="8.0dp" android:layout_height="12.0dp" android:layout_marginTop="7.0dp" android:layout_marginBottom="7.0dp" android:src="@drawable/skin_widget_tag_filter_down_arrow_dark" android:layout_marginEnd="16.0dp" app:isDisableScale="true" />
+        <com.dragon.read.widget.RoundedTextView android:textSize="@dimen/fqbase_sp_10" android:textColor="@color/skin_color_white_light" android:gravity="center" android:layout_gravity="end|center" android:id="@id/count_view" android:background="@color/skin_color_orange_brand_light" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" android:layout_marginEnd="16.0dp" app:isDisableScale="true" app:radiusIsHalfHeight="true" />
+        <ViewStub android:layout_gravity="center" android:id="@id/launch_text_layout_stub" android:layout="@layout/widget_tag_filter_launch_text_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+</FrameLayout>

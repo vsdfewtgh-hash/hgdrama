@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="bottom" android:orientation="horizontal" android:background="#00000000" android:layout_width="match_parent" android:layout_height="44.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/multiple_hint_layout_content" android:background="@drawable/skin_linear_gradient_black_up_down_light" android:layout_width="match_parent" android:layout_height="44.0dp">
+        <View android:id="@id/multiple_arrow_view" android:background="@drawable/grey_up_arrow" android:layout_width="16.0dp" android:layout_height="16.0dp" />
+        <TextView android:textSize="12.0sp" android:id="@id/multiple_hint_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bottom_hint" />
+    </LinearLayout>
+</LinearLayout>

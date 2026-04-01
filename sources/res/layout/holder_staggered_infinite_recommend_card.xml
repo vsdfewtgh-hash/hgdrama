@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/skin_color_bg_card_ff_light" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/bg_top" android:layout_width="match_parent" android:layout_height="190.0dp" android:src="@drawable/bg_infinite_recommend_query_or_book" android:scaleType="fitXY" app:layout_constraintTop_toTopOf="parent" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/cell_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:maxLines="1" android:includeFontPadding="false" android:layout_marginStart="10.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/fqbase_BoldText" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/content_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:nestedScrollingEnabled="false" app:layout_constraintTop_toBottomOf="@id/cell_name" />
+</androidx.constraintlayout.widget.ConstraintLayout>

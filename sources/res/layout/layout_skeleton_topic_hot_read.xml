@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/color_949494" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@color/color_FFFFFF_20" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="24.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+    <com.dragon.read.widget.skeleton.SkeletonFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" app:skeleton_baseAlpha="0.08" app:skeleton_baseColor="@color/color_FFFFFF" app:skeleton_highlightAlpha="1.0" app:skeleton_highlightColor="@color/skeleton_highlight_color_weak" app:skeleton_mask="true" app:skeleton_radius="4.0dp" app:skeleton_shimmerEnable="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:id="@id/sk_hot_read" android:layout_width="80.0dp" android:layout_height="12.0dp" android:layout_marginTop="24.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/sk_book_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:paddingStart="20.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/sk_hot_read">
+                <include android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/layout_skeleton_book_w68" />
+                <include android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" layout="@layout/layout_skeleton_book_w68" />
+                <include android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" layout="@layout/layout_skeleton_book_w68" />
+                <include android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" layout="@layout/layout_skeleton_book_w68" />
+                <include android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" layout="@layout/layout_skeleton_book_w68" />
+                <include android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" layout="@layout/layout_skeleton_book_w68" />
+                <include android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" layout="@layout/layout_skeleton_book_w68" />
+                <include android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" layout="@layout/layout_skeleton_book_w68" />
+                <include android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" layout="@layout/layout_skeleton_book_w68" />
+                <include android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" layout="@layout/layout_skeleton_book_w68" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.dragon.read.widget.skeleton.SkeletonFrameLayout>
+</LinearLayout>

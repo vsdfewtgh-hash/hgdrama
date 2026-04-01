@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:gravity="center_horizontal" android:orientation="horizontal" android:paddingLeft="12.0dp" android:paddingTop="6.0dp" android:paddingRight="12.0dp" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="12.0dp" android:paddingVertical="6.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.DraweeView android:id="@id/cover_iv" android:layout_width="56.0dp" android:layout_height="80.0dp" android:layout_marginStart="4.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.dragon.read.widget.tag.TagLayout android:id="@id/tag_layout" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginStart="16.0dp" app:layout_constraintStart_toEndOf="@id/cover_iv" app:layout_constraintTop_toTopOf="parent" />
+    <com.dragon.read.base.basescale.ScaleTextView android:id="@id/like_tv" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginStart="16.0dp" app:layout_constraintStart_toEndOf="@id/cover_iv" app:layout_constraintTop_toBottomOf="@id/tag_layout" />
+</androidx.constraintlayout.widget.ConstraintLayout>

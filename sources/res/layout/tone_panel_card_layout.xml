@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:orientation="vertical" android:id="@id/tone_tab_layout_scroll" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/tone_card_layout_frame" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/audio_tone_card_voice_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp">
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_16" android:textColor="@color/skin_color_black_light" android:id="@id/audio_tone_voice_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/audio_voice_title" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" style="@style/fqbase_BoldText" />
+            <androidx.recyclerview.widget.RecyclerView android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/tone_card_voice_recycler" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/audio_tone_card_ai_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_16" android:textColor="@color/skin_color_black_light" android:id="@id/audio_tone_ai_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="16.0dp" style="@style/fqbase_BoldText" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/audio_tone_gold_coin" android:background="@drawable/fqbase_icon_gold_coin_tip" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginStart="6.0dp" />
+                <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_color_gray_40_light" android:layout_gravity="center_vertical" android:id="@id/tv_change_tone_task" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="2.0dp" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/tone_card_ai_recycler" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/audio_tone_card_offline_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_16" android:textColor="@color/skin_color_black_light" android:id="@id/audio_tone_offline_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/audio_offline_title" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" style="@style/fqbase_BoldText" />
+            <androidx.recyclerview.widget.RecyclerView android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/tone_card_offline_recycler" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

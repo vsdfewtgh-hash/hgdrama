@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionLinearLayout android:orientation="vertical" android:layout_width="68.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="center_horizontal" android:background="@drawable/fqbase_book_item_shadow" android:paddingBottom="4.0dp" android:layout_width="60.0dp" android:layout_height="90.0dp">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_book_cover" android:layout_width="60.0dp" android:layout_height="85.0dp" android:scaleType="centerCrop" app:placeholderImage="@color/white" app:roundedCornerRadius="3.0dp" />
+        <View android:background="@drawable/shadow_user_import_recommend_book_cover_top" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <ImageView android:layout_gravity="end|top" android:id="@id/iv_exclusive" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fqbase_ic_recommend_book_exclusive" android:layout_marginEnd="4.0dp" />
+    </FrameLayout>
+    <TextView android:textSize="12.0sp" android:textColor="@color/color_FF000000" android:ellipsize="end" android:gravity="start" android:layout_gravity="center_horizontal" android:id="@id/tv_book_name" android:layout_width="60.0dp" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:maxLines="2" android:includeFontPadding="false" android:lineSpacingExtra="1.0dp" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/color_66000000" android:ellipsize="end" android:gravity="start" android:layout_gravity="center_horizontal" android:id="@id/tv_book_desc" android:layout_width="60.0dp" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:maxLines="1" android:includeFontPadding="false" />
+</com.bytedance.article.common.impression.ImpressionLinearLayout>

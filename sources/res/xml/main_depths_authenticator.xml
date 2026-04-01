@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<account-authenticator android:label="@string/depths_account_label_main" android:icon="@drawable/depths_account_icon" android:accountType="@string/main_depths_account_type" android:smallIcon="@drawable/depths_account_icon"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

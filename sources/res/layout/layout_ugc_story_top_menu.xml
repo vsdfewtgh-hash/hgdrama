@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/menu_container" android:layout_width="match_parent" android:layout_height="@dimen/post_title_bar_height"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/bg_menu" android:background="@color/color_bg_ff" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/layout_menu" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/img_back" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/icon_global_back24" android:layout_marginStart="@dimen/fqbase_social_margin_horizontal" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <FrameLayout android:id="@id/layout_menu_option" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/img_more" app:layout_constraintTop_toTopOf="parent">
+            <ViewStub android:id="@id/layout_menu_option_stub" android:layout="@layout/layout_ugc_story_details_menu" android:layout_width="match_parent" android:layout_height="24.0dp" />
+        </FrameLayout>
+        <ImageView android:id="@id/img_more" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/global_more24" android:layout_marginEnd="@dimen/fqbase_social_margin_horizontal" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

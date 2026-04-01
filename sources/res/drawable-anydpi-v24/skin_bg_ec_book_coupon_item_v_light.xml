@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="112.0dp" android:width="83.0dp" android:viewportWidth="83.0" android:viewportHeight="112.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="#fa6725" android:pathData="M6,0C2.69,0 0,2.69 0,6V68C0,71.31 2.69,74 6,74C2.69,74 0,76.69 0,80V106C0,109.31 2.69,112 6,112H77C80.31,112 83,109.31 83,106V80C83,76.69 80.31,74 77,74C80.31,74 83,71.31 83,68V6C83,2.69 80.31,0 77,0H6Z" android:fillAlpha="0.1" android:fillType="evenOdd" />
+    <path android:fillColor="@drawable/$skin_bg_ec_book_coupon_item_v_light__0" android:pathData="M6,0C2.69,0 0,2.69 0,6V68C0,71.31 2.69,74 6,74C2.69,74 0,76.69 0,80V106C0,109.31 2.69,112 6,112H77C80.31,112 83,109.31 83,106V80C83,76.69 80.31,74 77,74C80.31,74 83,71.31 83,68V6C83,2.69 80.31,0 77,0H6Z" android:fillType="evenOdd" />
+</vector>

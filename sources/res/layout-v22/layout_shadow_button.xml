@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.social.ui.ShadowViewGroup android:id="@id/shadow_view" android:layout_width="wrap_content" android:layout_height="56.0dp" app:shadowColor="#14000000"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.RoundCornerLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/round_corner_frame_layout" android:background="@color/skin_color_dialog_bg_FFFFFF_light" android:paddingLeft="14.0dp" android:paddingRight="14.0dp" android:layout_width="wrap_content" android:layout_height="36.0dp" android:paddingHorizontal="14.0dp" app:fqbase_ll_cornerRadius="18.0dp">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:layout_gravity="center" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="4.0dp" />
+        <com.dragon.read.base.basescale.ScaleImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@null" app:skinTintColor="@color/skin_color_black_dark" />
+    </com.dragon.read.widget.RoundCornerLinearLayout>
+</com.dragon.read.social.ui.ShadowViewGroup>

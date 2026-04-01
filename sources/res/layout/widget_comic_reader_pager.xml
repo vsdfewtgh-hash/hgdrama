@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/comic_reader_pager_root" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="@dimen/comic_reader_header_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/comic_action_bar_container" android:background="@color/comic_reader_normal_color" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/comic_action_bar" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/comic_reader_header_height" android:minHeight="@dimen/comic_reader_header_height" android:paddingStart="0.0dp" android:paddingEnd="16.0dp">
+            <ImageView android:id="@id/comic_back_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/comic_ic_nav_back_b" android:layout_centerVertical="true" android:contentDescription="@string/simple_short_store_recommend" android:paddingStart="20.0dp" android:paddingEnd="8.0dp" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/black" android:ellipsize="end" android:gravity="start|center" android:id="@id/comic_chapter_title" android:layout_width="wrap_content" android:layout_height="match_parent" android:maxLines="1" android:layout_marginEnd="50.0dp" android:layout_toStartOf="@id/comic_more_button_layout" android:layout_toEndOf="@id/comic_back_button" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/comic_more_button_layout" android:layout_width="wrap_content" android:layout_height="24.0dp" android:layout_centerVertical="true" android:layout_alignParentEnd="true">
+                <TextView android:textSize="16.0sp" android:textColor="@color/color_303030" android:ellipsize="end" android:gravity="center" android:id="@id/comic_add_bookshelf_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/comic_add_to_book_shelf_agree" android:maxLines="1" />
+                <ImageView android:layout_gravity="center" android:id="@id/comic_iv_detail" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/comic_title_detail_icon" android:contentDescription="@string/simple_short_store_recommend" android:layout_marginStart="22.0dp" />
+                <ImageView android:layout_gravity="center" android:id="@id/comic_iv_more" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/skin_more_vertical_light" android:layout_marginStart="16.0dp" />
+            </LinearLayout>
+        </RelativeLayout>
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="end|top" android:id="@id/download_tip_container" android:background="@drawable/bg_comic_download_tip_day" android:visibility="gone" android:clipChildren="false" android:layout_width="144.0dp" android:layout_height="43.0dp" android:layout_marginTop="38.0dp" android:layout_marginEnd="16.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@color/white" android:layout_gravity="center|top" android:id="@id/download_tip_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:text="@string/comic_download_tip" />
+    </FrameLayout>
+</FrameLayout>

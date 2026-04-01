@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/skin_color_bold_light" android:layout_gravity="center_vertical" android:id="@id/tv_create_album" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/user_work_create_album" />
+    <View android:layout_gravity="center_vertical" android:background="@color/skin_color_gray_10_light" android:layout_width="0.5dp" android:layout_height="14.0dp" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/skin_color_bold_light" android:layout_gravity="center_vertical" android:id="@id/tv_manage_album" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/user_work_manage_album" />
+</LinearLayout>

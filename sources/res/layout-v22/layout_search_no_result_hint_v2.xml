@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@color/skin_search_no_result_bg_light" android:paddingLeft="30.0dp" android:paddingTop="8.0dp" android:paddingRight="30.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="30.0dp" android:paddingVertical="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/pad_fit_text_size_12" android:textColor="@color/skin_color_black_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/search_feed_entrance_text" />
+    <com.dragon.read.base.basescale.ScaleImageView android:background="@drawable/fqbase_icon_arrow_4_7_black" android:layout_width="4.0dp" android:layout_height="7.0dp" android:layout_marginStart="@dimen/pad_fit_item_divider_8" app:skinTintBgColor="@color/skin_color_gray_70_dark" app:skinTintBgLightColor="@color/skin_color_gray_70_light" />
+</LinearLayout>

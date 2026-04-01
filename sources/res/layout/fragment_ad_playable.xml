@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <com.dragon.read.hybrid.webview.ReadingWebView android:id="@id/playable_web" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:id="@id/playable_close" android:background="@drawable/icon_ad_playable_close" android:layout_width="28.0dp" android:layout_height="28.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="16.0dp" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <ViewStub android:id="@id/ad_playable_layout" android:layout="@layout/activity_ad_playable_native_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

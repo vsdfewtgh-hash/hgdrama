@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="#00000000" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:layout_gravity="top" android:orientation="horizontal" android:id="@id/view_top_tip" android:background="#f0f0f0" android:layout_width="match_parent" android:layout_height="148.0dp" android:translationY="-148.0dp" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:background="#f0f0f0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:translationY="-42.0dp">
+        <View android:id="@id/view_top_tip_line1" android:background="#66000000" android:layout_width="12.0dp" android:layout_height="0.5dp" android:layout_marginEnd="8.0dp" />
+        <TextView android:textSize="14.0sp" android:textColor="#66000000" android:layout_gravity="center_horizontal" android:id="@id/tv_top_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/reader_first_scroll_text" />
+        <View android:id="@id/view_top_tip_line2" android:background="#66000000" android:layout_width="12.0dp" android:layout_height="0.5dp" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+    <View android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/view_bottom_tip" android:background="#f0f0f0" android:layout_width="match_parent" android:layout_height="148.0dp" android:translationY="148.0dp" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center|bottom" android:background="#f0f0f0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:translationY="42.0dp">
+        <View android:id="@id/view_bottom_tip_line1" android:background="#66000000" android:layout_width="12.0dp" android:layout_height="0.5dp" android:layout_marginEnd="8.0dp" />
+        <TextView android:textSize="14.0sp" android:textColor="#66000000" android:id="@id/tv_bottom_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/reader_final_scroll_text" />
+        <View android:id="@id/view_bottom_tip_line2" android:background="#66000000" android:layout_width="12.0dp" android:layout_height="0.5dp" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+    <View android:layout_gravity="start" android:orientation="vertical" android:id="@id/view_left_tip" android:background="#f0f0f0" android:layout_width="164.0dp" android:layout_height="match_parent" android:translationX="-164.0dp" />
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="start|center" android:orientation="vertical" android:background="#f0f0f0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:translationX="-49.0dp">
+        <View android:id="@id/view_left_tip_line1" android:background="#66000000" android:layout_width="0.5dp" android:layout_height="18.0dp" android:layout_marginBottom="8.0dp" />
+        <TextView android:textSize="14.0sp" android:textColor="#66000000" android:gravity="center_horizontal" android:id="@id/tv_left_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/reader_first_scroll_text" android:maxEms="1" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <View android:id="@id/view_left_tip_line2" android:background="#66000000" android:layout_width="0.5dp" android:layout_height="18.0dp" android:layout_marginTop="8.0dp" />
+    </LinearLayout>
+    <View android:layout_gravity="end" android:orientation="vertical" android:id="@id/view_right_tip" android:background="#f0f0f0" android:layout_width="164.0dp" android:layout_height="match_parent" android:translationX="164.0dp" />
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="end|center" android:orientation="vertical" android:background="#f0f0f0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:translationX="49.0dp">
+        <View android:id="@id/view_top_right_line1" android:background="#66000000" android:layout_width="0.5dp" android:layout_height="18.0dp" android:layout_marginBottom="8.0dp" />
+        <TextView android:textSize="14.0sp" android:textColor="#66000000" android:id="@id/tv_right_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/reader_final_scroll_text" android:maxEms="1" />
+        <View android:id="@id/view_top_right_line2" android:background="#66000000" android:layout_width="0.5dp" android:layout_height="18.0dp" android:layout_marginTop="8.0dp" />
+    </LinearLayout>
+</FrameLayout>

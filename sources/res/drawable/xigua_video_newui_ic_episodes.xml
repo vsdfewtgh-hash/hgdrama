@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="20.0dp" android:width="20.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#ffffff" android:pathData="M10.5,10L21.5,10A0.5,0.5 0,0 1,22 10.5L22,21.5A0.5,0.5 0,0 1,21.5 22L10.5,22A0.5,0.5 0,0 1,10 21.5L10,10.5A0.5,0.5 0,0 1,10.5 10z" android:strokeColor="#ffffff" android:strokeWidth="1.0" />
+    <path android:fillColor="#00000000" android:pathData="M10.5,26L21.5,26A0.5,0.5 0,0 1,22 26.5L22,37.5A0.5,0.5 0,0 1,21.5 38L10.5,38A0.5,0.5 0,0 1,10 37.5L10,26.5A0.5,0.5 0,0 1,10.5 26z" android:strokeColor="#ffffff" android:strokeWidth="1.0" android:strokeAlpha="0.8" android:fillAlpha="0.8" />
+    <path android:fillColor="#00000000" android:pathData="M10.5,26L21.5,26A0.5,0.5 0,0 1,22 26.5L22,37.5A0.5,0.5 0,0 1,21.5 38L10.5,38A0.5,0.5 0,0 1,10 37.5L10,26.5A0.5,0.5 0,0 1,10.5 26z" android:strokeColor="#ffffff" android:strokeWidth="1.0" android:strokeAlpha="0.8" android:fillAlpha="0.8" />
+    <path android:fillColor="#00000000" android:pathData="M26.5,10L37.5,10A0.5,0.5 0,0 1,38 10.5L38,21.5A0.5,0.5 0,0 1,37.5 22L26.5,22A0.5,0.5 0,0 1,26 21.5L26,10.5A0.5,0.5 0,0 1,26.5 10z" android:strokeColor="#ffffff" android:strokeWidth="1.0" android:strokeAlpha="0.8" android:fillAlpha="0.8" />
+    <path android:fillColor="#00000000" android:pathData="M26.5,10L37.5,10A0.5,0.5 0,0 1,38 10.5L38,21.5A0.5,0.5 0,0 1,37.5 22L26.5,22A0.5,0.5 0,0 1,26 21.5L26,10.5A0.5,0.5 0,0 1,26.5 10z" android:strokeColor="#ffffff" android:strokeWidth="1.0" android:strokeAlpha="0.8" android:fillAlpha="0.8" />
+    <path android:fillColor="#00000000" android:pathData="M26.5,26L37.5,26A0.5,0.5 0,0 1,38 26.5L38,37.5A0.5,0.5 0,0 1,37.5 38L26.5,38A0.5,0.5 0,0 1,26 37.5L26,26.5A0.5,0.5 0,0 1,26.5 26z" android:strokeColor="#ffffff" android:strokeWidth="1.0" android:strokeAlpha="0.8" android:fillAlpha="0.8" />
+    <path android:fillColor="#00000000" android:pathData="M26.5,26L37.5,26A0.5,0.5 0,0 1,38 26.5L38,37.5A0.5,0.5 0,0 1,37.5 38L26.5,38A0.5,0.5 0,0 1,26 37.5L26,26.5A0.5,0.5 0,0 1,26.5 26z" android:strokeColor="#ffffff" android:strokeWidth="1.0" android:strokeAlpha="0.8" android:fillAlpha="0.8" />
+</vector>

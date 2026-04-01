@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="splash_logo_bottom">48.0dp</dimen>
+    <dimen name="splash_logo_left">72.0dp</dimen>
+    <dimen name="splash_slogan_left">72.0dp</dimen>
+    <dimen name="splash_slogan_top">280.0dp</dimen>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="59.5dp" android:width="175.0dp" android:viewportWidth="350.0" android:viewportHeight="119.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <path android:fillColor="@drawable/$skin_no_ads_inspire_card_gold_dark__0" android:pathData="M0,0h350v120h-350z" />
+        <path android:fillColor="#d1a757" android:pathData="M0,0h350v120h-350z" />
+        <path android:fillColor="@drawable/$skin_no_ads_inspire_card_gold_dark__1" android:pathData="M-62,-7H98.22L219,155H14L-62,-7Z" />
+        <path android:fillColor="@drawable/$skin_no_ads_inspire_card_gold_dark__2" android:pathData="M0,75h350v45h-350z" android:strokeAlpha="0.15" android:fillAlpha="0.15" />
+    </group>
+</vector>

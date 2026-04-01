@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/container_more_settings" android:background="#ffffff" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.CommonTitleBar android:id="@id/more_settings_title" android:layout_width="match_parent" android:layout_height="44.0dp" app:ctb_isOverStatusBar="true" app:ctb_leftIcon="@null" app:ctb_titleText="@string/comic_more_settings" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20.0dp" android:paddingEnd="20.0dp">
+        <com.dragon.read.component.comic.impl.comic.ui.widget.settings.ComicSettingsDoubleClickZoomLayout android:id="@id/landing_view_double_click" android:layout_width="match_parent" android:layout_height="@dimen/comic_settings_landing_view_item_height" />
+        <com.dragon.read.component.comic.impl.comic.ui.widget.settings.ComicSettingsLandingViewVolumeTurnPageLayout android:id="@id/landing_view_volume_turn_page" android:layout_width="match_parent" android:layout_height="@dimen/comic_settings_landing_view_item_height" />
+        <com.dragon.read.component.comic.impl.comic.ui.widget.settings.ComicSettingsLandingViewClickTurnPageLayout android:id="@id/landing_view_click_turn_page" android:layout_width="match_parent" android:layout_height="@dimen/comic_settings_landing_view_item_height" />
+        <com.dragon.read.component.comic.impl.comic.ui.widget.settings.ComicSettingsLandingViewPeripheralLayout android:id="@id/landing_view_peripheral" android:layout_width="match_parent" android:layout_height="@dimen/comic_settings_landing_view_item_height" />
+    </LinearLayout>
+</LinearLayout>

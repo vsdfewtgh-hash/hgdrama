@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/reader_black_theme_bg" />
+                    <size android:height="27.0dp" android:width="57.0dp" />
+                    <corners android:radius="16.0dp" />
+                    <stroke android:width="0.5dp" android:color="#1ab7b7b7" />
+                </shape>
+            </item>
+            <item android:gravity="center" android:drawable="@drawable/fqreader_icon_theme_moon_v2" />
+        </layer-list>
+    </item>
+</selector>

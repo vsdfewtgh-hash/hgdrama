@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/root_view" android:background="@drawable/openplatform_dux_bg_toast" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/aweme_open_task_center_dux_popup_toast_layout">
+        <com.bytedance.sdk.open.aweme.ui.DoubleColorBallAnimationView android:id="@id/doubleballtoast" android:layout_width="32.0dp" android:layout_height="32.0dp" />
+        <TextView android:textSize="14.0dp" android:textColor="#fff" android:gravity="center" android:id="@id/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" android:text="加载中" />
+    </LinearLayout>
+    <RelativeLayout android:gravity="center" android:id="@id/close_btn" android:padding="8.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@id/root_view" android:layout_alignRight="@id/root_view" android:layout_alignEnd="@id/root_view">
+        <ImageView android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/openplatform_ic_s_s_xmark_outlined_12" android:tint="#57ffffff" android:cropToPadding="true" />
+    </RelativeLayout>
+</RelativeLayout>

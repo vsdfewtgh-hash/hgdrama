@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.community.common.ui.interactive.InteractiveStaticView android:id="@id/forward_view" android:layout_width="wrap_content" android:layout_height="wrap_content" app:stateCountShowPosition="@integer/count_position_none" app:stateIconSize="28.0dp" />
+    <com.dragon.community.common.ui.interactive.InteractiveStaticView android:id="@id/comment_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="24.0dp" app:stateCountShowPosition="@integer/count_position_none" app:stateIconSize="28.0dp" />
+    <com.dragon.community.common.ui.interactive.InteractiveAnimView android:id="@id/digg_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="24.0dp" app:countShowPosition="@integer/count_position_none" app:interactiveIconSize="28.0dp" />
+</LinearLayout>

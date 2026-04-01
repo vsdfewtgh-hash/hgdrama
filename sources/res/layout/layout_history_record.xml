@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root_container" android:background="@drawable/skin_shape_dialog_bg_light" android:layout_width="match_parent" android:layout_height="match_parent" app:skinTintBgColor="@color/skin_color_bg_card_ff_dark"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/history_player_title_bar" android:layout_width="match_parent" android:layout_height="56.0dp">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/im_back" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@null" android:layout_marginStart="16.0dp" app:skinTintBgColor="@color/skin_color_black_dark" />
+        <TextView android:textColor="@color/skin_color_black_light" android:layout_gravity="center" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/audio_play_history_record" style="@style/audio_page_dialog_title" />
+    </FrameLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.read.widget.CommonErrorView android:id="@id/layout_empty" android:background="@color/skin_color_bg_ff_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="100.0dp" />
+    <com.dragon.read.widget.DragonLoadingFrameLayout android:id="@id/loading_layout" android:background="@color/skin_color_bg_ff_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_tips_banner" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="5.0dp" android:layout_marginRight="10.0dp">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/tips_banner_text_color" android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="权限使用说明" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/tips_banner_text_color" android:id="@id/content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="当您使用APP时，会在发送站内消息、播放音乐时访问通知权限。不授权上述权限，不影响APP其他功能使用。" android:letterSpacing="0.04" />
+    </LinearLayout>
+</FrameLayout>

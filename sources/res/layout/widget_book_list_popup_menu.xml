@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_book_list_popup_menu" android:paddingTop="24.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:skinTintBgColor="@color/skin_tint_color_282828" app:skinTintBgMode="@integer/skin_tint_change"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/layout_popup_menu_more" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.pages.bookshelf.PopupMenuItem android:id="@id/btn_topping" android:paddingTop="11.0dp" android:paddingBottom="9.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="8.0dp" android:paddingEnd="19.0dp" app:enableScale="true" app:menu_icon="@drawable/icon_bookshelf_topping" app:menu_icon_height="20.0dp" app:menu_icon_width="20.0dp" app:menu_text="@string/topping_book_list" />
+        <View android:layout_gravity="center_horizontal" android:id="@id/line" android:background="@color/color_FFEDEEF0" android:layout_width="108.0dp" android:layout_height="0.5dp" />
+        <com.dragon.read.pages.bookshelf.PopupMenuItem android:id="@id/btn_unsubscribe" android:paddingTop="11.0dp" android:paddingBottom="9.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="8.0dp" android:paddingEnd="19.0dp" app:enableScale="true" app:menu_icon="@drawable/skin_icon_unsubscribe_light" app:menu_icon_height="20.0dp" app:menu_icon_width="20.0dp" app:menu_text="@string/unsubscribe" />
+    </LinearLayout>
+</LinearLayout>

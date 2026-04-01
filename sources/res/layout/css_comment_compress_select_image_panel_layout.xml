@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.community.common.ui.scale.CSSScaleFrameLayout android:id="@id/root_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.community.common.ui.image.ShapedSimpleDraweeView android:id="@id/image" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_marginTop="8.0dp" android:scaleType="fitXY" android:layout_marginEnd="8.0dp" app:roundedCornerRadius="4.0dp" app:shape_radius="4.0dp" />
+    <com.dragon.community.common.ui.scale.CSSScaleView android:background="@drawable/bg_comment_compress_select" android:layout_width="48.0dp" android:layout_height="20.0dp" android:layout_marginTop="8.0dp" android:layout_marginEnd="8.0dp" />
+    <FrameLayout android:layout_gravity="end|top" android:id="@id/clear_img_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.community.common.ui.scale.CSSScaleImageView android:layout_gravity="start|bottom" android:id="@id/clear_img" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginTop="12.0dp" android:src="@drawable/icon_comment_compress_select_image_delete" android:layout_marginEnd="12.0dp" />
+    </FrameLayout>
+</com.dragon.community.common.ui.scale.CSSScaleFrameLayout>

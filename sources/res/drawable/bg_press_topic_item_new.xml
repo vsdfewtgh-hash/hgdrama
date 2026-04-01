@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <padding android:left="@dimen/pad_fit_margin_side_16" android:top="@dimen/pad_fit_item_divider_16" android:right="@dimen/pad_fit_margin_side_16" android:bottom="@dimen/pad_fit_item_divider_16" />
+            <solid android:color="@color/color_07000000" />
+        </shape>
+    </item>
+    <item>
+        <color android:color="@color/white" />
+    </item>
+</selector>

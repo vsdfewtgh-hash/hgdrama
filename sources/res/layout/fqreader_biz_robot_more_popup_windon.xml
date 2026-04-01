@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="158.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/more_mean_layout" android:background="@drawable/fqbase_bg_skeleton_radius_8" android:layout_width="158.0dp" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="16.0dp" android:textColor="@color/skin_color_black_light" android:id="@id/item_reset_robot" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/reset_robot" android:drawableLeft="@drawable/skin_icon_robot_restart_24_light" android:drawablePadding="6.0dp" />
+        <View android:id="@id/view_line" android:background="@color/skin_color_gray_08_light" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+        <TextView android:textSize="16.0dp" android:textColor="@color/skin_color_black_light" android:id="@id/item_instructions_for_use" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/instructions_for_use" android:drawableLeft="@drawable/skin_icon_robot_info_24_light" android:drawablePadding="6.0dp" />
+        <View android:id="@id/view_line_1" android:background="@color/skin_color_gray_08_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+        <TextView android:textSize="16.0dp" android:textColor="@color/skin_color_black_light" android:id="@id/item_report" android:padding="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/report_and_feedback" android:drawableLeft="@drawable/skin_icon_robot_report_24_light" android:drawablePadding="6.0dp" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:id="@id/desc_scroll_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.dragon.community.generate.view.holder.AiImageDescLayoutV2 android:id="@id/desc_layout_ai_image" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@id/style_layout_ai_image" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.0" app:layout_constraintVertical_chainStyle="packed" />
+            <com.dragon.community.generate.view.holder.AiImageStyleLayout android:id="@id/style_layout_ai_image" android:paddingBottom="59.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/desc_layout_ai_image" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:gravity="center|top" android:orientation="vertical" android:id="@id/container_create_ai_image_btn" android:layout_width="match_parent" android:layout_height="59.0dp" app:layout_constraintBottom_toBottomOf="parent">
+        <View android:background="@color/color_1E2023_06" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:gravity="center" android:id="@id/create_ai_image" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="174.0dp" android:layout_height="wrap_content" android:layout_marginTop="11.0dp" android:text="@string/create_image" />
+    </LinearLayout>
+</merge>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <stroke android:width="@dimen/exciting_video_sdk_voice_stroke_width" android:color="@color/exciting_video_voice_stroke_color" />
+    <corners android:radius="@dimen/exciting_video_sdk_corner_radius" />
+    <solid android:color="@color/exciting_video_voice_bg_color" />
+</shape>

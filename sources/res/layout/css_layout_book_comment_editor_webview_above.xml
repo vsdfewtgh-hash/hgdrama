@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.community.common.ui.CommonStarView android:id="@id/star_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" app:enableClick="true" app:starEmptyDrawable="@drawable/global_star_default28" app:starFullDrawable="@drawable/global_star_default28" app:starHeight="25.0dp" app:starMargin="4.0dp" app:starWidth="26.0dp" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/color_orange_brand" android:id="@id/tv_score_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:layout_marginBottom="16.0dp" />
+</LinearLayout>

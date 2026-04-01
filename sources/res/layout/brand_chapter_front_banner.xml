@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="69.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/card_image" android:layout_width="37.0dp" android:layout_height="37.0dp" android:layout_centerVertical="true" app:cardCornerRadius="4.0dp" app:cardElevation="0.0dp">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/imageAdLogo" android:layout_width="37.0dp" android:layout_height="37.0dp" app:placeholderImage="@drawable/fqbase_ad_icon_place_holder" />
+    </androidx.cardview.widget.CardView>
+    <com.dragon.read.ad.brand.ui.BrandChapterFrontCreativityButton android:textSize="12.0sp" android:textColor="@color/color_FFFFFF" android:gravity="center" android:id="@id/creativeButton" android:background="@drawable/brand_chapter_ad_button_color" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="28.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="9.0dp" android:layout_marginRight="10.0dp" android:layout_toLeftOf="@id/creativeButton" android:layout_toRightOf="@id/card_image" android:layout_centerVertical="true">
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/reader_green_theme_text_color" android:ellipsize="end" android:id="@id/textTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/reader_green_theme_text_color" android:ellipsize="end" android:id="@id/textDescription" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:maxLines="1" android:includeFontPadding="false" />
+    </LinearLayout>
+</RelativeLayout>

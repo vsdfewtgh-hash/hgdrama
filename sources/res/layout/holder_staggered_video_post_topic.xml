@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/skin_bg_staggered_video_post_topic_light" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:id="@id/cell_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginStart="10.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:gravity="center" android:id="@id/layout_reload" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="10.0dp" app:layout_constraintBottom_toBottomOf="@id/cell_name" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/cell_name">
+        <com.dragon.read.base.basescale.ScaleImageView android:layout_width="14.0dp" android:layout_height="14.0dp" android:src="@drawable/skin_icon_staggered_post_topic_reload_light" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:id="@id/btn_reload" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/have_a_change" android:includeFontPadding="false" android:layout_marginStart="2.0dp" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="10.0dp" android:layout_marginBottom="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/cell_name" />
+</androidx.constraintlayout.widget.ConstraintLayout>

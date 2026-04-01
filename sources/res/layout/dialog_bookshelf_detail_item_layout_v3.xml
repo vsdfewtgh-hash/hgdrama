@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="84.0dp" android:layout_height="70.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/content_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="13.0dp" android:layout_weight="1.0" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="center_horizontal" android:id="@id/item_image" android:layout_width="24.0dp" android:layout_height="24.0dp" app:scaleStatus="300" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_10" android:textColor="@color/skin_color_black_light" android:layout_gravity="center_horizontal" android:id="@id/item_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:alpha="0.4" app:scaleStatus="300" />
+    </LinearLayout>
+    <com.dragon.read.widget.glimmer.RoundedView android:id="@id/notice_bubble" android:background="@color/skin_color_orange_brand_light" android:visibility="gone" android:layout_width="6.0dp" android:layout_height="6.0dp" app:layout_constraintEnd_toEndOf="@id/content_layout" app:layout_constraintTop_toTopOf="@id/content_layout" app:rounded_view_half_of_height="true" />
+</androidx.constraintlayout.widget.ConstraintLayout>

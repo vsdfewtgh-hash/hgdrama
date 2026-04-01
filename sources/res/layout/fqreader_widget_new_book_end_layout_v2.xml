@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root_view" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/view_top_background" android:layout_width="match_parent" android:layout_height="340.0dp" />
+    <com.dragon.read.reader.ui.refresh.ReaderSwipeRefreshLayout android:enabled="false" android:id="@id/layout_reader_swipe_refresh" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="71.0dp">
+        <com.dragon.read.ui.nested.ReaderNestedFrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.dragon.read.reader.bookend.BookEndScrollView android:orientation="vertical" android:id="@id/sv_book_end_container" android:background="@color/transparent" android:focusable="false" android:scrollbars="none" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent">
+                <com.dragon.read.reader.bookend.BookEndBusinessView android:id="@id/book_end_business_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+            </com.dragon.read.reader.bookend.BookEndScrollView>
+        </com.dragon.read.ui.nested.ReaderNestedFrameLayout>
+    </com.dragon.read.reader.ui.refresh.ReaderSwipeRefreshLayout>
+    <com.dragon.read.reader.bookend.BookEndTitleBarContainer android:id="@id/title_bar_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.dragon.read.reader.bookend.BookEndFloatingContainer android:gravity="end|bottom" android:id="@id/layout_floating" android:paddingBottom="46.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingEnd="12.0dp" />
+</FrameLayout>

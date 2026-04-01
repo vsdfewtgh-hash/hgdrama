@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/content_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:minHeight="200.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.widget.DragonLoadingFrameLayout android:gravity="center" android:layout_gravity="center" android:id="@id/loading_layout" android:layout_width="match_parent" android:layout_height="200.0dp" />
+    <com.dragon.read.widget.CommonErrorView android:layout_gravity="center" android:id="@id/error_view" android:layout_width="match_parent" android:layout_height="200.0dp" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/color_gray_40" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_ready_hint" android:layout_width="match_parent" android:layout_height="200.0dp" android:text="@string/rank_search_ready_hint" />
+</FrameLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="66.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_flip_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleLayout android:layout_width="11.0dp" android:layout_height="40.0dp">
+            <com.dragon.read.widget.NavigateMoreView android:id="@id/flip_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </com.dragon.read.base.basescale.ScaleLayout>
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="11.0sp" android:textColor="@color/skin_color_gray_30_light" android:id="@id/flip_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:ems="1" android:layout_marginStart="8.0dp" android:layout_marginEnd="@dimen/fqbase_dp_16" app:x2c_textColor="@color/skin_color_gray_30_light" />
+    </LinearLayout>
+</FrameLayout>

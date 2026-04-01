@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/header_container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <com.dragon.read.widget.refresh.SuperSwipeRefreshLayout android:id="@id/swipe_refresh_layout" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <com.dragon.read.component.biz.impl.hybrid.ui.HybridRecyclerView android:id="@id/hybrid_rv" android:layout_width="match_parent" android:layout_height="match_parent" />
+            </FrameLayout>
+        </com.dragon.read.widget.refresh.SuperSwipeRefreshLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/footer_container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/full_card_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/title_bar" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+        <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="center_vertical" android:id="@id/iv_back_icon" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/global_back24" android:layout_marginStart="16.0dp" app:skinTintColor="@color/skin_color_FF000000_light" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/skin_color_FF000000_light" android:layout_gravity="center" android:id="@id/tv_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fqbase_icon_back" />
+    </FrameLayout>
+</merge>

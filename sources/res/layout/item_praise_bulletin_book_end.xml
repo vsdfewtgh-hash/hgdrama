@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/user_avatar" android:layout_width="24.0dp" android:layout_height="24.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:placeholderImage="@drawable/community_icon_default_avatar" app:placeholderImageScaleType="fitXY" app:roundAsCircle="true" app:roundingBorderColor="@color/skin_color_gray_06_light" app:roundingBorderWidth="0.5dp" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/reader_global_text_40_white" android:ellipsize="end" android:id="@id/bulletin_text" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="6.0dp" app:layout_constraintBottom_toBottomOf="@id/user_avatar" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/user_avatar" app:layout_constraintTop_toTopOf="@id/user_avatar" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root_layout" android:background="@drawable/bg_share_card_forum" android:layout_width="match_parent" android:layout_height="64.0dp" android:paddingStart="12.0dp" android:paddingEnd="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/layout_cover_new" android:layout_width="50.0dp" android:layout_height="40.5dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:id="@id/img_forum_cover_mask" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/bg_forum_cover_mask" android:layout_marginStart="10.0dp" />
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_forum_cover" android:layout_width="40.0dp" android:layout_height="40.0dp" app:actualImageScaleType="centerCrop" app:placeholderImage="@null" app:placeholderImageScaleType="centerCrop" app:roundAsCircle="true" />
+        <ImageView android:layout_gravity="bottom" android:id="@id/bg_forum_turn_page" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/forum_turn_page" />
+    </FrameLayout>
+    <TextView android:textSize="14.0sp" android:textColor="@color/color_000000" android:id="@id/tv_forum_title" android:layout_width="0.0dp" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@id/layout_forum_tags" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/layout_cover_new" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" />
+    <com.dragon.read.widget.tag.TagLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_forum_tags" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:alpha="0.4" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="@id/tv_forum_title" app:layout_constraintTop_toBottomOf="@id/tv_forum_title" />
+</androidx.constraintlayout.widget.ConstraintLayout>

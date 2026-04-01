@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="20.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:text="Interactive Game Debug" />
+    <EditText android:id="@id/et_series_id" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="7598083889650732057" android:hint="剧集id" android:inputType="number" />
+    <EditText android:id="@id/et_chapter_index" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:text="0" android:hint="第几章" android:inputType="number" />
+    <Button android:id="@id/btn_launch" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="安排上" android:textAllCaps="false" />
+</LinearLayout>

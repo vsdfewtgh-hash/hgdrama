@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root_container" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:id="@id/header_panel" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:background="@drawable/linear_gradient_sticker_header" android:layout_width="match_parent" android:layout_height="315.0dp" />
+            <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="left|top" android:id="@id/sticker_left_crown_icon" android:layout_width="254.0dp" android:layout_height="162.0dp" />
+            <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="right|top" android:id="@id/sticker_right_crown_icon" android:layout_width="161.0dp" android:layout_height="171.0dp" />
+        </FrameLayout>
+        <com.dragon.read.widget.CommonTitleBar android:id="@id/title_bar" android:layout_width="match_parent" android:layout_height="44.0dp" app:ctb_leftIcon="@null" app:ctb_titleText="@string/sticker_manage_page_title" app:layout_constraintTop_toTopOf="parent" />
+        <com.dragon.read.social.sticker.StickerUserCard android:id="@id/sticker_user_card" android:layout_width="match_parent" android:layout_height="118.0dp" android:layout_marginLeft="20.0dp" android:layout_marginTop="108.0dp" android:layout_marginRight="20.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <View android:id="@id/user_card_left_ribbons" android:background="@null" android:layout_width="50.0dp" android:layout_height="27.0dp" android:layout_marginLeft="7.0dp" android:layout_marginTop="100.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="@id/sticker_user_card" />
+        <View android:id="@id/user_card_right_ribbons" android:background="@null" android:layout_width="90.0dp" android:layout_height="55.0dp" android:layout_marginTop="78.0dp" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="@id/sticker_user_card" />
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/stricker_title_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:text="@string/stricker_title_tips_title" android:drawablePadding="10.0dp" android:drawableStart="@null" android:drawableEnd="@null" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/sticker_user_card" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/sticker_list" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="20.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="10.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/stricker_title_tips" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout android:layout_gravity="center|bottom" android:id="@id/sticker_bottom_btn_panel" android:background="@null" android:visibility="gone" android:layout_width="216.0dp" android:layout_height="60.0dp" android:layout_marginBottom="2.0dp">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/sticker_bottom_btn" android:layout_width="172.0dp" android:layout_height="wrap_content" android:layout_marginLeft="22.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="22.0dp" android:text="@string/sticker_bottom_btn_txt" />
+    </FrameLayout>
+</FrameLayout>

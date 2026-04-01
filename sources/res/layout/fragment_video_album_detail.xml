@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/scroll_container" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/appbar_layout" android:background="@color/transparent" android:fadingEdge="none" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp">
+        <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/collapsing_toolbar_layout" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/fqbase_common_tool_bar_height" app:layout_scrollFlags="scroll|exitUntilCollapsed">
+            <com.dragon.read.component.shortvideo.impl.albumdetail.VideoAlbumHeaderLayout android:id="@id/header_layout" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+    <FrameLayout android:id="@id/episode_container" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/action_layout" android:background="@drawable/bg_album_action_container" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="56.0dp" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/collect_layout" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <com.dragon.read.base.basescale.ScaleImageView android:id="@id/collect_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:gravity="center" android:id="@id/collect_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/collect_album" style="@style/fqbase_BoldText" />
+        </LinearLayout>
+        <Space android:layout_width="14.0dp" android:layout_height="wrap_content" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/play_layout" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <com.dragon.read.base.basescale.ScaleImageView android:id="@id/play_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@null" android:scaleType="centerInside" />
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:id="@id/play_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/continue_to_play" style="@style/fqbase_BoldText" />
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout android:orientation="horizontal" android:id="@id/title_bar_wrapper" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.dragon.read.widget.CommonTitleBar android:layout_gravity="top" android:id="@id/title_bar" android:layout_width="match_parent" android:layout_height="@dimen/fqbase_common_tool_bar_height" app:ctb_leftIcon="@drawable/icon_album_back" app:ctb_titleText="经典影视解说合集" />
+    </FrameLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="match_parent" app:cardBackgroundColor="@color/transparent" app:cardCornerRadius="4.0dp" app:cardElevation="0.0dp">
+        <View android:id="@id/view_bg" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:id="@id/iv_veins" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/fqbase_video_episodes_layer_item_veins" />
+        <TextView android:theme="@style/BoldText" android:textSize="16.0sp" android:textColor="@color/color_FFFFFF" android:layout_gravity="center" android:id="@id/tv_episode_index" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.airbnb.lottie.LottieAnimationView android:layout_gravity="end|top" android:id="@id/animator" android:visibility="gone" android:layout_width="10.0dp" android:layout_height="10.0dp" android:layout_marginTop="6.0dp" android:layout_marginEnd="6.0dp" app:lottie_autoPlay="false" app:lottie_fileName="video_playing_orange.json" app:lottie_loop="true" />
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

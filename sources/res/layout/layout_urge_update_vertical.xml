@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_urge_update" android:background="@drawable/urge_update_background" android:layout_width="121.0dp" android:layout_height="52.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/img_urge_update" android:layout_width="38.0dp" android:layout_height="24.0dp" android:src="@drawable/icon_urge_update" />
+    <com.dragon.read.social.urgeupdate.UrgeFlipper android:id="@id/vf_flipper" android:visibility="gone" android:layout_width="38.0dp" android:layout_height="24.0dp" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/color_FFFFFF_70" android:ellipsize="end" android:gravity="center" android:id="@id/tv_urge_update" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" />
+</LinearLayout>

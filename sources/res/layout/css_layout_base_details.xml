@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/content_container" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toTopOf="@id/bottom_reply_publish_layout" app:layout_constraintTop_toBottomOf="@id/title_bar_layout" />
+    <com.dragon.community.common.ui.titlebar.TitleBarLayout android:id="@id/title_bar_layout" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent" />
+    <com.dragon.community.common.contentdetail.content.view.DetailCommentPublishView android:id="@id/bottom_reply_publish_layout" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" />
+    <com.dragon.community.common.ui.base.LeftSlideGuideView android:id="@id/left_slide_guide_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</merge>

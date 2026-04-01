@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_root" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fresco="http://schemas.android.com/apk/res-auto" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="19.0dp" android:textColor="#1f2129" android:ellipsize="end" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:includeFontPadding="false" android:layout_alignParentTop="true" />
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/std_bottom_layer_view" android:layout_width="match_parent" android:layout_height="192.0dp" android:layout_marginTop="8.0dp" android:layout_below="@id/tv_title" app:placeholderImage="@color/Mannor_ex1_5" app:placeholderImageScaleType="fitXY" app:roundWithOverlayColor="@color/Mannor_bg_1" app:roundedCornerRadius="2.0dp" app:roundingBorderColor="@color/Mannor_n_black_6" app:roundingBorderWidth="0.5dp" />
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/std_top_layer_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="192.0dp" android:layout_marginTop="8.0dp" android:layout_below="@id/tv_title" android:layout_centerHorizontal="true" app:placeholderImageScaleType="fitXY" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_below="@id/std_bottom_layer_view">
+        <FrameLayout android:id="@id/fl_dislike_container" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_ad_label_and_source" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="8.0dp" android:layout_toLeftOf="@id/fl_dislike_container" android:layout_centerVertical="true">
+            <FrameLayout android:id="@id/fl_ad_label_container" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dp" android:layout_marginEnd="8.0dp" />
+            <TextView android:textSize="12.0dp" android:textColor="#979aa8" android:ellipsize="end" android:id="@id/tv_ad_source" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

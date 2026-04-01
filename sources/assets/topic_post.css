@@ -1,0 +1,59 @@
+h1 {
+  font-family: PingFang SC;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 32px;
+  padding-left: 16px;
+  padding-right: 16px;
+  theme-color: color1#1;
+}
+
+p {
+  font-family: PingFang SC;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  padding-left: 16px;
+  padding-right: 16px;
+  theme-color: color1#1;
+}
+p+p {
+  margin-top: 16px;
+}
+.materials {
+  padding: 0;          /* 清除容器默认内边距 */
+  text-align: center;  /* 水平居中核心语句 */
+}
+p + .materials {
+  margin-top: 16px;
+}
+/* 通用间距控制 */
+.material-img + .material-img, .material-book + .material-book {
+  margin-top: 12px;
+}
+/* 清除首尾边距 */
+.material-img:first-child {
+  margin-top: 0 !important;
+}
+.material-img:last-child {
+  margin-bottom: 0 !important;
+}
+.material-img + .material-book {
+  margin-top: 16px;
+}
+a {
+  theme-color: color2#1;
+  text-decoration: none;
+}
+.image-carousel-class {
+  margin-bottom: 16px;
+}
+.topic-entrance-class {
+  margin-bottom: 12px;
+  text-align: center;
+}
+.bottom-info-class {
+  margin-top: 8px;
+  margin-bottom: 16px;
+  text-align: center;
+}

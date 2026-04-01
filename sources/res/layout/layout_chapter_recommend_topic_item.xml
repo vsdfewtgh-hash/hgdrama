@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionConstraintLayout android:id="@id/layout_test" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.ScaleBookCover android:id="@id/book_cover" android:layout_width="64.0dp" android:layout_height="90.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textSize="14.0sp" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:maxLines="2" android:lines="2" app:layout_constraintLeft_toLeftOf="@id/book_cover" app:layout_constraintRight_toRightOf="@id/book_cover" app:layout_constraintTop_toBottomOf="@id/book_cover" />
+</com.bytedance.article.common.impression.ImpressionConstraintLayout>

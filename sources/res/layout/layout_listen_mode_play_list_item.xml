@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="96.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/cover_layout" android:layout_width="56.0dp" android:layout_height="80.0dp" android:layout_marginStart="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/video_cover" android:layout_width="match_parent" android:layout_height="match_parent" app:roundedCornerRadius="6.0dp" />
+        <View android:id="@id/playing_mask" android:background="@drawable/bg_play_list_item_mask" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <FrameLayout android:layout_gravity="center" android:id="@id/playing_anim_layout" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" />
+    </FrameLayout>
+    <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/video_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="4.0dp" android:layout_marginRight="16.0dp" android:maxLines="2" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/cover_layout" app:layout_constraintTop_toTopOf="@id/cover_layout" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:ellipsize="end" android:id="@id/video_intro" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:maxLines="1" app:layout_constraintEnd_toEndOf="@id/video_title" app:layout_constraintStart_toStartOf="@id/video_title" app:layout_constraintTop_toBottomOf="@id/video_title" />
+</androidx.constraintlayout.widget.ConstraintLayout>

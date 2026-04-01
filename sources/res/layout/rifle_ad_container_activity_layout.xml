@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.ies.android.rifle.views.ad.RifleOpenURLHintLayout android:id="@id/rifle_root_view" android:background="@drawable/rifle_ad_bg_titlebar" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.bytedance.ies.android.rifle.views.ad.RifleGradualChangeLinearLayout android:orientation="vertical" android:id="@id/rifle_ll_gradual_change" android:layout_width="match_parent" android:layout_height="match_parent">
+        <Space android:id="@id/rifle_nav_bar_divide" android:layout_width="match_parent" android:layout_height="@dimen/title_bar_height" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                <FrameLayout android:id="@id/rifle_container_layout" android:layout_width="match_parent" android:layout_height="match_parent" />
+                <com.bytedance.ies.android.rifle.views.statusview.RifleStatusView android:id="@id/rifle_error_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/rifle_bottom_bar_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </com.bytedance.ies.android.rifle.views.ad.RifleGradualChangeLinearLayout>
+    <View android:layout_gravity="top" android:id="@id/rifle_title_shadow" android:background="@drawable/rifle_bg_titlebar_immersive" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="174.0dp" />
+    <FrameLayout android:id="@id/rifle_title_bar_container" android:background="@drawable/rifle_bg_browser_title" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="17.0sp" android:textStyle="bold" android:gravity="center" android:layout_gravity="center" android:id="@id/rifle_bg_browser_title" android:background="@android:color/white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/title_bar_height" android:textAlignment="center" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/rifle_download_bar" android:background="@android:color/white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="58.0dp">
+        <View android:layout_gravity="top" android:background="#26ffffff" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <TextView android:textColor="@android:color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/rifle_download_status" android:background="@drawable/rifle_download_btn_bg_blue" android:layout_width="335.0dp" android:layout_height="40.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" android:text="Download" style="@style/rifle_font_size_30" />
+        <TextView android:textSize="13.0dp" android:textColor="@android:color/white" android:layout_gravity="left|bottom" android:id="@id/rifle_debug_tag" android:background="@color/Primary" android:paddingLeft="7.0dp" android:paddingTop="4.0dp" android:paddingRight="7.0dp" android:paddingBottom="4.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginBottom="10.0dp" android:text="RifleWeb" />
+    </FrameLayout>
+    <ViewStub android:id="@id/rifle_debug_tool" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</com.bytedance.ies.android.rifle.views.ad.RifleOpenURLHintLayout>

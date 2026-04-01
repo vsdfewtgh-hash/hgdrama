@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="193.0dp" android:width="12.0dp" android:viewportWidth="12.0" android:viewportHeight="193.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M0 0H12V193H0V0Z" />
+        <group android:pivotX="6.0" android:pivotY="96.5" android:scaleX="1.437" android:scaleY="1.437" android:rotation="-180.0" android:translateX="0.718" android:translateY="0.5">
+            <path android:fillColor="@drawable/$skin_push_res_card_mask_new_light__0" android:pathData="M0 0V193H12V0" />
+        </group>
+    </group>
+</vector>

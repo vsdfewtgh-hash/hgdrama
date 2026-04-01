@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/book_comment_panel" android:layout_width="match_parent" android:layout_height="80.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.social.pagehelper.bookdetail.view.BookScoreLayout android:layout_gravity="center_vertical" android:id="@id/book_score_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.dragon.read.pages.detail.widget.DetailInfoItem android:layout_gravity="center_vertical" android:id="@id/layout_read_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="57.0dp" android:layout_marginEnd="15.0dp" app:descriptionText="正在阅读" app:descriptionTextColor="@color/color_FFFFFF_40" app:descriptionTextSize="12.0sp" app:layout_constraintLeft_toRightOf="@id/guideline_vertical" app:numTextColor="@color/color_FFFFFF_80" app:numTextSize="24.0sp" app:unitTextColor="@color/color_FFFFFF_80" app:unitTextSize="12.0sp" />
+</LinearLayout>

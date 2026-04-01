@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/skin_color_white_light" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBox android:id="@id/check_box" android:background="@null" android:clickable="false" android:layout_width="14.0dp" android:layout_height="14.0dp" android:button="@drawable/selector_interest_category" android:layout_marginStart="10.0dp" style="?android:borderlessButtonStyle" />
+    <TextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/color_B2000000" android:ellipsize="end" android:id="@id/category_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:layout_marginBottom="6.0dp" android:maxLines="1" android:layout_marginStart="4.0dp" android:layout_marginEnd="10.0dp" />
+</com.bytedance.article.common.impression.ImpressionLinearLayout>

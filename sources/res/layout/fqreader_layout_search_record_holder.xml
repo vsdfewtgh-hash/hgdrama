@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/reader_global_text_70_white" android:ellipsize="end" android:id="@id/reader_search_record_holder_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

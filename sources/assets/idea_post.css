@@ -1,0 +1,37 @@
+h1 {
+  font-family: PingFang SC;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 32px;
+  padding-left: 16px;
+  padding-right: 16px;
+  theme-color: color1#1;
+  margin-bottom: 8px;
+}
+
+p {
+  font-family: PingFang SC;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  padding-left: 16px;
+  padding-right: 16px;
+  theme-color: color1#1;
+}
+
+p+p {
+  margin-top: 16px;
+}
+
+div+.material-book {
+    margin-top: 16px;
+}
+/* 通用间距控制 */
+.material-book + .material-book {
+  margin-top: 8px;
+}
+
+a {
+  theme-color: color2#1;
+  text-decoration: none;
+}

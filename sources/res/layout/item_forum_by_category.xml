@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.social.pagehelper.bookshelf.tab.ui.RecommendForumCellLayout android:id="@id/group_container" android:layout_width="match_parent" android:layout_height="232.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/tv_recommend_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:maxLines="1" style="@style/fqbase_BoldText" />
+        <View android:id="@id/divider_title_and_content" android:background="@color/skin_color_gray_03_light" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="12.0dp" />
+        <com.dragon.read.social.ui.SocialRecyclerView android:id="@id/forum_list_container" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" />
+    </LinearLayout>
+</com.dragon.read.social.pagehelper.bookshelf.tab.ui.RecommendForumCellLayout>

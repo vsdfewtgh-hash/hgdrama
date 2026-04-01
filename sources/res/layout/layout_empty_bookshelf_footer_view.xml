@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:id="@id/feed_empty_view" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_color_gray_40_light" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="80.0dp" android:text="@string/bookshelf_no_book" />
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/content_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="120.0dp" android:layout_marginBottom="60.0dp">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/import_local_book_btn" android:background="@drawable/skin_bg_drawable_gray_button_light" android:layout_width="102.0dp" android:layout_height="36.0dp" android:text="@string/load_local_book" android:layout_marginEnd="16.0dp" />
+        <com.dragon.read.widget.brandbutton.BrandTextButton android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_color_white_light" android:gravity="center" android:id="@id/find_book_btn" android:layout_width="107.0dp" android:layout_height="36.0dp" android:text="@string/go_to_bookstore_for_book" app:brandStyleType="@integer/fqbase_brand_pure" app:buttonCornerRadius="@dimen/large_brand_button_radius" app:buttonScaled="true" app:heightPercentRadius="@dimen/fqbase_height_percent_radius" />
+    </LinearLayout>
+</merge>

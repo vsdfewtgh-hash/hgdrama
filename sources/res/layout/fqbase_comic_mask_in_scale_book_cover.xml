@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.ComicMaskLayout android:layout_gravity="bottom" android:id="@id/comic_mask_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:cornerRadius="2.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

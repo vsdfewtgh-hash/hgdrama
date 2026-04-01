@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.community.common.ui.scale.CSSScaleFrameLayout android:id="@id/root_view" android:visibility="gone" android:layout_width="64.0dp" android:layout_height="76.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.community.common.ui.image.ShapedSimpleDraweeView android:id="@id/image" android:layout_width="64.0dp" android:layout_height="64.0dp" android:scaleType="fitXY" app:roundedCornerRadius="4.0dp" app:shape_radius="4.0dp" />
+    <com.dragon.community.common.ui.scale.CSSScaleView android:background="@drawable/bg_comment_select" android:layout_width="64.0dp" android:layout_height="20.0dp" />
+    <com.dragon.community.common.ui.scale.CSSScaleImageView android:layout_gravity="end" android:id="@id/clear_img" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/icon_comment_select_image_delete" />
+</com.dragon.community.common.ui.scale.CSSScaleFrameLayout>

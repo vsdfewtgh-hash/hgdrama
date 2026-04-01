@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root" android:background="@color/skin_color_F6F6F6_light" android:layout_width="wrap_content" android:layout_height="@dimen/book_mall_video_infinite_filter_header_height"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_selector_tag_filter_item_text_light" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tag_name" android:background="@drawable/skin_selector_filter_item_bg_light" android:paddingLeft="14.0dp" android:paddingTop="5.0dp" android:paddingRight="14.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="30.0dp" android:includeFontPadding="false" android:paddingHorizontal="14.0dp" android:paddingVertical="5.0dp" />
+    <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center_vertical" android:id="@id/tag_image_view" android:layout_width="wrap_content" android:layout_height="30.0dp" app:actualImageScaleType="fitXY" app:roundedCornerRadius="@dimen/book_mall_video_tag_margin_value" />
+</FrameLayout>

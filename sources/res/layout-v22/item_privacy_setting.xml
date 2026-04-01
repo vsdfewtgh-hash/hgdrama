@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="20.0dp" android:paddingTop="16.0dp" android:paddingRight="20.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="20.0dp" android:paddingVertical="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="15.0sp" android:textColor="@color/skin_color_black_light" android:id="@id/title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="24.0dp" />
+    <com.dragon.read.widget.SwitchButtonV2 android:id="@id/privacy_switch" android:layout_width="36.0dp" android:layout_height="20.0dp" app:sb2_animator_duration="300" app:sb2_button_color="@color/skin_color_white_light" app:sb2_checked_color="@color/skin_color_orange_brand_light" app:sb2_enable_animator="true" app:sb2_enable_vibrate="false" app:sb2_uncheck_color="@color/skin_color_cccccc_light" />
+</LinearLayout>

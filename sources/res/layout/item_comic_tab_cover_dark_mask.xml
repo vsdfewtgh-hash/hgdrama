@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.drawee.view.SimpleDraweeView android:id="@id/comic_tab_cover_dark_mask" android:tag="layout/item_comic_tab_cover_dark_mask_0" android:layout_width="match_parent" android:layout_height="match_parent" app:placeholderImage="@color/skin_dark_mask_default"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

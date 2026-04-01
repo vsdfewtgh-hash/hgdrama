@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/id_gif_parent" android:focusable="false" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/bottom_cover" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ImageView android:id="@id/iv_detail" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="end|top" android:id="@id/hand_view" android:layout_width="@dimen/hand_width" android:layout_height="@dimen/hand_height" app:lottie_autoPlay="true" app:lottie_imageAssetsFolder="images/" app:lottie_loop="true" />
+</FrameLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp">
+        <TextView android:gravity="center" android:id="@id/verify_log_random_one_true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="随机一个正确事件" />
+        <TextView android:gravity="center" android:id="@id/verify_log_random_one_false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="随机一个错误事件" />
+        <TextView android:gravity="center" android:id="@id/verify_log_random_all_true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="随机一个事件的所有正确属性" />
+        <TextView android:gravity="center" android:id="@id/verify_log_random_all_false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="随机一个事件的所有错误属性" />
+        <TextView android:gravity="center" android:id="@id/verify_log_random_double_true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="随机一个双发事件" />
+        <TextView android:gravity="center" android:id="@id/verify_log_v1_in" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="v1 in" />
+        <TextView android:gravity="center" android:id="@id/verify_log_v1_notin" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="v1 not in" />
+        <TextView android:gravity="center" android:id="@id/verify_log_v3_in" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="v3 in" />
+        <TextView android:gravity="center" android:id="@id/verify_log_v3_notin" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="v3 not in" />
+    </LinearLayout>
+</LinearLayout>

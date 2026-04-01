@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/skin_mask" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/content_container_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/dialog_panel" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@id/comment_bottom_editor_toolbar">
+            <View android:id="@id/header_space_panel" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" />
+            <FrameLayout android:id="@id/container_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/header_space_panel" android:layout_alignBottom="@id/et_comment" />
+            <View android:id="@id/divide_line" android:background="@color/color_000000_10" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_below="@id/header_space_panel" />
+            <TextView android:textSize="14.0sp" android:gravity="start" android:id="@id/tv_book_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="16.0dp" android:layout_below="@id/divide_line" />
+            <com.dragon.read.widget.PasteEditText android:textSize="@dimen/comment_edit_text_size" android:textColor="@color/color_000000" android:textColorHint="@color/color_000000_40" android:gravity="top" android:id="@id/et_comment" android:background="@drawable/fqbase_bg_rectangle_radius_4" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:maxHeight="140.0dp" android:minHeight="56.0dp" android:includeFontPadding="false" android:layout_below="@id/tv_book_title" android:textCursorDrawable="@drawable/shape_social_comment_edit_cursor" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+        </RelativeLayout>
+        <com.dragon.read.social.base.CommentBottomEditorToolBar android:id="@id/comment_bottom_editor_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</FrameLayout>

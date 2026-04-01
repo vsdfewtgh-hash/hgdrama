@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="12.0sp" android:layout_gravity="center_vertical" android:id="@id/tv_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/img_forward" android:layout_width="4.0dp" android:layout_height="7.0dp" android:src="@drawable/icon_topic_post_tag_forward" android:layout_marginStart="4.0dp" android:layout_marginEnd="2.0dp" />
+</merge>

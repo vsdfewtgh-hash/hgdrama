@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="start|top" android:id="@id/delete_iv" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/icon_control_view_delete" android:scaleType="fitXY" />
+    <ImageView android:layout_gravity="end|top" android:id="@id/edit_iv" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/icon_control_view_edit" android:scaleType="fitXY" />
+    <ImageView android:layout_gravity="end|bottom" android:id="@id/shaping_iv" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/icon_control_view_shaping" android:scaleType="fitXY" />
+    <ImageView android:layout_gravity="start|bottom" android:id="@id/clone_iv" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/icon_control_view_clone" android:scaleType="fitXY" />
+</FrameLayout>

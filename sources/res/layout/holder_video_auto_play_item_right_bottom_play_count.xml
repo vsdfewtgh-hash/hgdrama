@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/bg_view" android:background="@drawable/fqbase_bg_video_auto_play_item_bottom_shadow_v2" android:layout_width="match_parent" android:layout_height="30.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintLeft_toLeftOf="parent" />
+    <com.dragon.read.base.basescale.ScaleImageView android:id="@id/play_count_view" android:visibility="gone" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/skin_bg_video_auto_play_bottom_info_play_icon_light" android:layout_marginEnd="2.0dp" app:layout_constraintBottom_toBottomOf="@id/info_tv" app:layout_constraintEnd_toStartOf="@id/info_tv" app:layout_constraintTop_toTopOf="@id/info_tv" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_white_light" android:id="@id/info_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" android:layout_marginEnd="6.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

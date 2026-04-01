@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/tt_video_ad_covers" android:background="#ff1a1a1a" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fresco="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/tt_video_ad_finish_cover_image" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:tint="#7f000000" android:tintMode="src_over" />
+    <RelativeLayout android:id="@id/tt_video_ad_cover_center_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/tt_video_ad_logo_image" android:layout_width="44.0dp" android:layout_height="44.0dp" android:scaleType="centerInside" android:layout_centerHorizontal="true" fresco:roundAsCircle="true" fresco:roundBottomLeft="true" fresco:roundBottomRight="true" fresco:roundTopLeft="true" fresco:roundTopRight="true" fresco:roundedCornerRadius="4.0dp" />
+        <TextView android:textSize="12.0sp" android:textColor="#ffffff" android:ellipsize="end" android:id="@id/tt_video_ad_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:layout_marginBottom="20.0dp" android:maxLines="1" android:layout_below="@id/tt_video_ad_logo_image" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="14.0sp" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tt_video_ad_button" android:background="@drawable/tt_ad_cover_btn_begin_bg" android:padding="2.0dp" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="28.0dp" android:minWidth="72.0dp" android:layout_below="@id/tt_video_ad_name" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</RelativeLayout>

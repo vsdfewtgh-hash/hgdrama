@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_gender" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.CommonTitleBar android:id="@id/title_bar" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="44.0dp" app:ctb_isOverStatusBar="false" app:ctb_leftIcon="@drawable/fqbase_icon_bookshelf_back_white" app:ctb_rightText="@string/save" />
+    <androidx.core.widget.NestedScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/layout_content" android:paddingLeft="40.0dp" android:paddingRight="40.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/title_text" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fill_in_personal_information" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="36.0dp">
+                <View android:background="@color/color_FFFFFF_20" android:layout_width="49.0dp" android:layout_height="0.5dp" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/color_FFFFFF_70" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp" android:text="@string/prefer_gender_type" />
+                <View android:background="@color/color_FFFFFF_20" android:layout_width="49.0dp" android:layout_height="0.5dp" />
+            </LinearLayout>
+            <FrameLayout android:id="@id/male_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+                <ImageView android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/icon_gender_boy_bg" android:adjustViewBounds="true" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_male_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_gender_boy_text" android:layout_marginStart="24.0dp" />
+                <CheckBox android:layout_gravity="end|center" android:id="@id/male_checkbox" android:background="@null" android:clickable="false" android:layout_width="20.0dp" android:layout_height="20.0dp" android:button="@drawable/icon_preference_checkbox" android:layout_marginEnd="28.0dp" style="?android:borderlessButtonStyle" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/female_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+                <ImageView android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/icon_gender_girl_bg" android:adjustViewBounds="true" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_female_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_gender_girl_text" android:layout_marginStart="24.0dp" />
+                <CheckBox android:layout_gravity="end|center" android:id="@id/female_checkbox" android:background="@null" android:clickable="false" android:layout_width="22.0dp" android:layout_height="22.0dp" android:button="@drawable/icon_preference_checkbox" android:layout_marginEnd="28.0dp" style="?android:borderlessButtonStyle" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/both_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+                <ImageView android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/icon_gender_both_bg" android:adjustViewBounds="true" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_gender_both_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_gender_both_text" android:layout_marginStart="24.0dp" />
+                <CheckBox android:layout_gravity="end|center" android:id="@id/both_checkbox" android:background="@null" android:clickable="false" android:layout_width="22.0dp" android:layout_height="22.0dp" android:button="@drawable/icon_preference_checkbox" android:layout_marginEnd="28.0dp" style="?android:borderlessButtonStyle" />
+            </FrameLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/transparent" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="36.0dp">
+                <View android:background="@color/color_FFFFFF_20" android:layout_width="49.0dp" android:layout_height="0.5dp" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/color_FFFFFF_70" android:id="@id/favourite_category_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp" />
+                <View android:background="@color/color_FFFFFF_20" android:layout_width="49.0dp" android:layout_height="0.5dp" />
+            </LinearLayout>
+            <com.dragon.read.widget.flow.ButtonLayout android:id="@id/favourite_category_list" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/transparent" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="36.0dp">
+                <View android:background="@color/color_FFFFFF_20" android:layout_width="49.0dp" android:layout_height="0.5dp" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/color_FFFFFF_70" android:id="@id/hated_category_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp" />
+                <View android:background="@color/color_FFFFFF_20" android:layout_width="49.0dp" android:layout_height="0.5dp" />
+            </LinearLayout>
+            <com.dragon.read.widget.flow.ButtonLayout android:id="@id/hated_category_list" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="36.0dp" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

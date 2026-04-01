@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/item_post" android:paddingTop="10.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <include android:id="@id/layout_simple_user_info" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:layout_marginBottom="6.0dp" android:layout_marginEnd="8.0dp" android:layout_toStartOf="@id/img_more" layout="@layout/layout_simple_user_info" />
+        <ImageView android:id="@id/img_more" android:padding="2.0dp" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/icon_more_vertical_black" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+        <ImageView android:id="@id/iv_dislike" android:padding="6.0dp" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/icon_forum_dislike" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <TextView android:textSize="16.0sp" android:textColor="@color/color_303030" android:ellipsize="end" android:id="@id/tv_title" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="4.0dp" android:maxLines="2" android:lineSpacingExtra="5.0dp" app:layout_constraintTop_toTopOf="parent" style="@style/fqbase_BoldText" />
+    <FrameLayout android:id="@id/layout_post" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" app:layout_constraintTop_toBottomOf="@id/tv_title" app:layout_goneMarginTop="14.0dp">
+        <com.dragon.read.social.ui.CommentTextView android:textSize="16.0sp" android:textColor="@color/color_303030_70" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:lineSpacingExtra="4.0dp" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/color_527EB0" android:gravity="end" android:layout_gravity="end|bottom" android:id="@id/tv_content_more" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/more" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/second_info" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="12.0sp" android:textColor="@color/color_303030_40" android:ellipsize="end" android:id="@id/tv_info" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:maxLines="1" app:layout_constraintTop_toBottomOf="@id/layout_post" />
+        <com.dragon.read.widget.attachment.PostBookOrPicView android:id="@id/post_book_pic_container" android:visibility="gone" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" app:pic_not_used_width="48.0dp" />
+        <ViewStub android:id="@id/stub_tag_layout" android:layout="@layout/layout_forum_content_tags" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <com.dragon.read.social.ui.InteractiveButton android:id="@id/button_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:interactiveButtonStyle="3" app:showComment="true" app:showShare="false" />
+    </LinearLayout>
+    <View android:id="@id/divider_line_forum_post" android:background="@color/color_000000_10" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="8.0dp" app:layout_constraintTop_toBottomOf="@id/second_info" />
+</LinearLayout>

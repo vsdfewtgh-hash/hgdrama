@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/fl_content" android:background="@color/color_FFFFFF" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.dragon.read.component.biz.impl.search.ui.FilterCatalogRecyclerView android:id="@id/catalog_rv" android:layout_width="84.0dp" android:layout_height="match_parent" />
+        <com.dragon.read.component.biz.impl.search.ui.FilterContentRecyclerView android:id="@id/content_rv" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </LinearLayout>
+    <com.dragon.read.widget.DragonLoadingFrameLayout android:id="@id/loading_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.read.widget.CommonErrorView android:id="@id/error_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/stub_time" android:layout="@layout/dialog_audio_tts_privilege_unlock_time" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/stub_time_limited" android:layout="@layout/dialog_audio_tts_privilege_unlock_day_limit" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/stub_day" android:layout="@layout/dialog_audio_tts_privilege_unlocked_day" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/stub_loading" android:layout="@layout/dialog_audio_tts_privilege_unlock_loading" android:layout_width="match_parent" android:layout_height="500.0dp" />
+</FrameLayout>

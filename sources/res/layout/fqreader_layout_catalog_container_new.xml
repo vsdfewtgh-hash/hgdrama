@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.recyclerview.CatalogFastScrollerRecyclerView android:id="@id/catalog_recycler_view" android:layout_width="match_parent" android:layout_height="match_parent" app:fastScrollVerticalThumbDrawable="@drawable/fqreader_selector_scroller_thumb" app:fastScrollVerticalTrackDrawable="@drawable/fqreader_selector_scroller_track" />
+    <com.dragon.read.ui.menu.caloglayout.view.MenuFloatingButton android:layout_gravity="end|bottom" android:id="@id/iv_locate" android:visibility="gone" android:layout_width="44.0dp" android:layout_height="44.0dp" android:layout_marginBottom="36.0dp" android:src="@drawable/fqreader_icon_menu_redirect_white" android:layout_marginEnd="24.0dp" />
+    <com.dragon.read.widget.CommonErrorView android:id="@id/empty_view" android:tag="@string/special_value_114" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.read.widget.DragonLoadingFrameLayout android:id="@id/loading_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

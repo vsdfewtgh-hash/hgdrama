@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_area_container" android:layout_width="match_parent" android:layout_height="52.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="15.0dp" android:textColor="#222222" android:gravity="center" android:id="@id/tv_area_name" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="16.0dp" android:layout_marginStart="16.0dp" />
+    <TextView android:textSize="15.0dp" android:textColor="#999999" android:gravity="center" android:id="@id/tv_area_code" android:layout_width="wrap_content" android:layout_height="52.0dp" android:layout_marginLeft="12.0dp" android:layout_toRightOf="@id/tv_area_name" android:layout_marginStart="12.0dp" android:layout_toEndOf="@id/tv_area_name" />
+    <View android:id="@id/divider" android:background="#f8f8f8" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginLeft="16.0dp" android:layout_marginRight="26.0dp" android:layout_alignParentBottom="true" android:layout_marginStart="16.0dp" android:layout_marginEnd="26.0dp" />
+</RelativeLayout>

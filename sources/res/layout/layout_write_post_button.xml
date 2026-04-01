@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="start|center" android:orientation="horizontal" android:id="@id/ll_write_post" android:background="@drawable/fqbase_bg_rectangle_radius_22" android:layout_width="110.0dp" android:layout_height="44.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/img_write_post" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/reader_menu_comment" android:layout_marginStart="22.0dp" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/color_global_text_white" android:id="@id/tv_write_post" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/editor_write_post" style="@style/BoldText" />
+</LinearLayout>

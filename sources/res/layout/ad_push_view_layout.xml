@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/ad_push_bg" android:layout_width="match_parent" android:layout_height="72.0dp" android:elevation="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textColor="@color/color_FA6725" android:gravity="center" android:id="@id/button" android:background="@drawable/game_center_button_background" android:visibility="gone" android:layout_width="60.0dp" android:layout_height="28.0dp" android:layout_marginRight="24.0dp" android:text="@string/download_action" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/iv_push_go_icon" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginRight="16.0dp" android:src="@drawable/ad_push_go_white_bg" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginEnd="40.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:layout_gravity="center" android:id="@id/image" android:visibility="gone" android:layout_width="53.0dp" android:layout_height="53.0dp" android:layout_marginLeft="16.0dp" android:layout_marginRight="-4.0dp" android:src="@drawable/game_push_image" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/linlay_push_text_region" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="16.0dp" android:layout_marginRight="40.0dp">
+            <TextView android:textSize="14.0sp" android:textStyle="normal" android:textColor="@color/black" android:ellipsize="end" android:layout_gravity="left" android:id="@id/tv_push_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/color_gray_40" android:ellipsize="end" android:layout_gravity="left" android:id="@id/tv_push_sub_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:maxLines="1" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

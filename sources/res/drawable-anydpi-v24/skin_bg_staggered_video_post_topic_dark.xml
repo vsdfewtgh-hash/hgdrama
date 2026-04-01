@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="232.0dp" android:width="179.0dp" android:viewportWidth="179.0" android:viewportHeight="232.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M0,0h179v232h-179z" />
+        <path android:fillColor="#1c1c1c" android:pathData="M0,0h179v232h-179z" />
+        <path android:fillColor="@drawable/$skin_bg_staggered_video_post_topic_dark__0" android:pathData="M-89,-53h338v390.67h-338z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
+    </group>
+</vector>

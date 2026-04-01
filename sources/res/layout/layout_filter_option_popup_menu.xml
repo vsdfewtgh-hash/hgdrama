@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="126.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.social.ui.ShadowViewGroup android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/layout_filter_option_menue" android:background="@drawable/skin_bg_filter_option_popup_menu_light" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/latest_layout" android:paddingLeft="@dimen/fqbase_dp_16" android:paddingRight="@dimen/fqbase_dp_16" android:layout_width="match_parent" android:layout_height="52.0dp">
+                <TextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_color_orange_brand_light" android:id="@id/latest_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/latest" />
+                <Space android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_weight="1.0" />
+                <ImageView android:id="@id/latest_selected_icon" android:layout_width="@dimen/fqbase_dp_20" android:layout_height="@dimen/fqbase_dp_20" android:src="@null" />
+            </LinearLayout>
+            <View android:layout_gravity="center_horizontal" android:background="@color/skin_color_gray_08_light" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginLeft="@dimen/fqbase_dp_16" android:layout_marginRight="@dimen/fqbase_dp_16" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/hottest_layout" android:paddingLeft="@dimen/fqbase_dp_16" android:paddingRight="@dimen/fqbase_dp_16" android:layout_width="match_parent" android:layout_height="52.0dp">
+                <TextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/skin_color_black_light" android:id="@id/hottest_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hottest" />
+                <Space android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_weight="1.0" />
+                <ImageView android:id="@id/hottest_selected_icon" android:visibility="gone" android:layout_width="@dimen/fqbase_dp_20" android:layout_height="@dimen/fqbase_dp_20" android:src="@null" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.dragon.read.social.ui.ShadowViewGroup>
+    <ImageView android:layout_gravity="end" android:layout_width="@dimen/fqbase_dp_11" android:layout_height="@dimen/fqbase_dp_6" android:layout_marginTop="@dimen/fqbase_dp_4" android:src="@null" android:layout_marginEnd="@dimen/fqbase_dp_25" app:skinTintBgMode="@integer/skin_tint_change" app:skinTintColor="@color/skin_color_bg_dialog_ff_dark" app:skinTintLightColor="@color/skin_color_bg_dialog_ff_light" />
+</FrameLayout>

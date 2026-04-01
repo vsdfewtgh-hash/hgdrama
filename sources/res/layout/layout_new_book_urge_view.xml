@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:textColor="@color/reader_global_text_white" android:gravity="center" android:id="@id/urge_button" android:background="@drawable/fqbase_bg_rectangle_radius_22" android:layout_width="match_parent" android:layout_height="match_parent" style="@style/fqbase_BoldText" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/animate_view" android:visibility="gone" android:layout_width="145.0dp" android:layout_height="142.0dp" app:layout_constraintBottom_toTopOf="@id/urge_button" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:lottie_autoPlay="false" app:lottie_loop="false" />
+</androidx.constraintlayout.widget.ConstraintLayout>

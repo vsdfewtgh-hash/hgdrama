@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleSimpleDraweeView android:id="@id/avatar_iv" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginTop="2.0dp" android:layout_marginBottom="2.0dp" android:foreground="@drawable/fg_avatar_border" app:actualImageScaleType="fitXY" app:placeholderImage="@null" app:placeholderImageScaleType="fitXY" app:roundAsCircle="true" app:roundingBorderColor="@color/immersive_white_40" app:roundingBorderPadding="0.5dp" app:roundingBorderWidth="0.5dp" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/immersive_white_70" android:ellipsize="end" android:id="@id/name_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="280.0dp" android:maxLines="1" android:layout_marginStart="4.0dp" />
+    <com.dragon.read.base.basescale.ScaleImageView android:id="@id/arrow_iv" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/icon_album_arrow" android:scaleType="fitXY" />
+</merge>

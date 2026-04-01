@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="12.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/layout_skeleton_book_w64" />
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="26.0dp" layout="@layout/layout_skeleton_book_w64" />
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="26.0dp" layout="@layout/layout_skeleton_book_w64" />
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="26.0dp" layout="@layout/layout_skeleton_book_w64" />
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="26.0dp" layout="@layout/layout_skeleton_book_w64" />
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="26.0dp" layout="@layout/layout_skeleton_book_w64" />
+</LinearLayout>

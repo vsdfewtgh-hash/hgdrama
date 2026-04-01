@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/ad_charge_top_layout" android:layout_width="102.0dp" android:layout_height="20.0dp" android:alpha="0.0" app:cardBackgroundColor="@color/black_a_60" app:cardCornerRadius="40.0dp" app:cardElevation="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/ad_charge_lightning" android:layout_width="8.0dp" android:layout_height="12.0dp" android:src="@drawable/ad_charge_top_icon" android:layout_marginStart="6.0dp" />
+        <TextView android:textSize="10.0sp" android:textColor="#2bf9c2" android:id="@id/ad_charge_top_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/watch_ad_charge_for_author" android:maxLines="1" android:includeFontPadding="false" android:layout_marginStart="2.0dp" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/charge_progress" android:background="#4d2bf9c2" android:layout_width="0.0dp" android:layout_height="match_parent" />
+</androidx.cardview.widget.CardView>

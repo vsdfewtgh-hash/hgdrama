@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/container" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.ui.menu.MenuTitleView android:id="@id/title" android:layout_width="match_parent" android:layout_height="48.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:title="@string/reader_progress" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/title" />
+    <TextView android:textSize="16.0sp" android:gravity="center" android:id="@id/tv_close" android:layout_width="match_parent" android:layout_height="56.0dp" android:text="@string/close" app:layout_constraintTop_toBottomOf="@id/rv" />
+</androidx.constraintlayout.widget.ConstraintLayout>

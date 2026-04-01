@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/fqbase_bg_dialog_book_comment" android:layout_width="match_parent" android:layout_height="wrap_content" app:skinTintBgColor="@color/skin_color_bg_dialog_ff_dark"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="15.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/bs_ad_banner_dislike" android:layout_width="match_parent" android:layout_height="56.0dp" android:text="@string/feedback_not_interest" />
+    <View android:background="@color/skin_color_1A000000_light" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <TextView android:textSize="15.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/bs_ad_banner_report" android:layout_width="match_parent" android:layout_height="60.0dp" android:text="@string/report_spam" />
+    <View android:background="@color/skin_color_1A000000_light" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <TextView android:textSize="15.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/s_ad_banner_cancel" android:layout_width="match_parent" android:layout_height="60.0dp" android:text="@string/cancel" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:dither="true" android:enterFadeDuration="0" android:exitFadeDuration="0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true" android:drawable="@drawable/skin_mine_history_third_filter_check_light" />
+    <item android:state_checked="false" android:drawable="@drawable/skin_mine_history_third_filter_uncheck_light" />
+    <item android:drawable="@drawable/skin_mine_history_third_filter_uncheck_light" />
+</selector>

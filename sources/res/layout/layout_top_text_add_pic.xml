@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_text_add_pic" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/icon_write_text_to_pic" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/color_black" android:gravity="center_vertical" android:id="@id/button_text_add_pic" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/write_text_generate_pic" android:paddingStart="2.0dp" android:paddingEnd="0.0dp" />
+</LinearLayout>

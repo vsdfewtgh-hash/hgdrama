@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/fqreader_biz_robot_ref_content_0" android:paddingLeft="8.0dp" android:paddingTop="7.0dp" android:paddingRight="8.0dp" android:paddingBottom="7.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/container" android:background="@drawable/fqbase_bg_skeleton_radius_8" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="5.0dp">
+            <LinearLayout android:id="@id/title_container" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:textColorHighlight="@android:color/transparent" android:ellipsize="end" android:id="@id/text1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" />
+                <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/skin_color_blue_link_light" android:textColorHighlight="@android:color/transparent" android:ellipsize="end" android:id="@id/text2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" app:layout_constraintLeft_toRightOf="@id/text1" app:layout_constraintTop_toTopOf="@id/text1" />
+            </LinearLayout>
+            <com.dragon.read.widget.CollapsibleTextView android:id="@id/content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:layout_constraintLeft_toLeftOf="@id/title_container" app:layout_constraintTop_toBottomOf="@id/title_container" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </FrameLayout>
+    <ImageView android:layout_gravity="bottom" android:id="@id/arrow" android:layout_width="15.0dp" android:layout_height="7.0dp" android:src="@drawable/fqreader_ai_book_weak_dialog" />
+</FrameLayout>

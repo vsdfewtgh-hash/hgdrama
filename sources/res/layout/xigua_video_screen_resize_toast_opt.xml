@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center_horizontal" android:id="@id/screen_resize_toast_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="26.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/content_5" android:gravity="center" android:id="@id/screen_resize_toast_text" android:background="@drawable/xigua_video_bg_screen_resize_toast" android:layout_width="162.0dp" android:layout_height="36.0dp" />
+</merge>

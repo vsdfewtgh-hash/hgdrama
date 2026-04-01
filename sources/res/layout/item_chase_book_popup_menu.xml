@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="12.0dp" android:paddingEnd="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:paddingTop="15.0dp" android:paddingBottom="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" app:skinTintColor="@color/skin_tint_color_CCFFFFFF" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:layout_gravity="center_vertical" android:id="@id/tv_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dp" />
+    </LinearLayout>
+    <View android:id="@id/menu_cutting_line" android:background="@color/skin_tint_color_FFEDEEF0" android:layout_width="match_parent" android:layout_height="0.5dp" app:skinTintBgColor="@color/skin_color_FFFFFF_dark" />
+</LinearLayout>

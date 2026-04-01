@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/topic_card_image_layout" android:layout_width="375.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:layout_gravity="end" android:background="@drawable/share_image_bg_topic" android:layout_width="132.0dp" android:layout_height="132.0dp" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="48.0dp">
+        <TextView android:textSize="20.0sp" android:textColor="@color/color_FFFFFF" android:ellipsize="end" android:id="@id/tv_topic_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:lineSpacingExtra="4.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" style="@style/fqbase_BoldText" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/color_FFFFFF_70" android:id="@id/tv_topic_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginStart="20.0dp" />
+        <com.dragon.read.social.share.widget.ShareForumLayout android:id="@id/layout_forum" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" app:shareType="4" />
+        <Space android:id="@id/topic_bottom_space" android:layout_width="match_parent" android:layout_height="32.0dp" />
+        <View android:id="@id/comment_top_view" android:background="@drawable/bg_detail_top_bottom_8dp" android:layout_width="match_parent" android:layout_height="8.0dp" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_comment_list" android:background="@color/color_FFFFFF" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="-0.5dp" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/bg_share_image_bottom_gray" android:layout_width="match_parent" android:layout_height="100.0dp" android:layout_marginTop="-0.5dp">
+            <TextView android:textSize="12.0sp" android:textColor="@color/color_000000_40" android:ellipsize="end" android:id="@id/bottom_text_context" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/share_image_bottom_text_qrcode" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <ImageView android:id="@id/qr_image" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginEnd="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</FrameLayout>

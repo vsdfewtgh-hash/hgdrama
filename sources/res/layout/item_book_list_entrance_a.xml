@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.base.basescale.SkinItemScaleLayout android:orientation="vertical" android:background="@drawable/fqbase_bg_empty_item" android:layout_width="64.0dp" android:layout_height="90.0dp" android:layout_marginBottom="5.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleLayout android:id="@id/white_circle" android:background="@drawable/fqbase_bg_white_circle" android:layout_width="24.0dp" android:layout_height="24.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.dragon.read.base.basescale.ScaleImageView android:id="@id/arrow" android:layout_width="9.0dp" android:layout_height="7.0dp" android:src="@drawable/icon_view_more" app:layout_constraintBottom_toBottomOf="@id/white_circle" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="@id/white_circle" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="10.0sp" android:gravity="center" android:id="@id/view_more" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/view_more" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/white_circle" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.dragon.read.base.basescale.SkinItemScaleLayout>

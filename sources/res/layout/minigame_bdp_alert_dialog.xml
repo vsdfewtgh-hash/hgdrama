@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/bdp_parentPanel" android:background="@drawable/minigame_bdp_dialog_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="200.0dp" android:layout_marginStart="40.0dp" android:layout_marginEnd="40.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/bdp_topPanel" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="start|center" android:orientation="horizontal" android:id="@id/bdp_title_template" android:paddingTop="22.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="24.0dp" android:paddingEnd="24.0dp">
+            <ImageView android:id="@id/bdp_icon" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@null" android:scaleType="fitCenter" android:layout_marginEnd="8.0dp" />
+            <TextView android:textSize="17.0sp" android:textColor="@color/bdp_ssxinzi1" android:ellipsize="end" android:id="@id/bdp_alertTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout android:id="@id/bdp_contentPanel" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/bdp_alert_dialog_item_min_hight" android:layout_weight="1.0">
+        <View android:layout_gravity="top" android:id="@id/bdp_scrollIndicatorUp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <ScrollView android:id="@id/bdp_scrollView" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="15.0sp" android:textColor="@color/bdp_ssxinzi3" android:id="@id/bdp_message" android:paddingTop="18.0dp" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="24.0dp" android:paddingEnd="24.0dp" />
+            </LinearLayout>
+        </ScrollView>
+        <View android:layout_gravity="bottom" android:id="@id/bdp_scrollIndicatorDown" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0dp" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/bdp_customPanel" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/bdp_alert_dialog_item_min_hight" android:layout_weight="1.0">
+        <FrameLayout android:id="@id/bdp_custom" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="24.0dp" android:paddingEnd="24.0dp" />
+    </FrameLayout>
+    <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:id="@id/bdp_buttonPanel" android:paddingTop="10.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="24.0dp">
+        <Button android:id="@id/bdp_button3" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/mgl_i_theme_alert_dialog_btn" />
+        <View android:visibility="invisible" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_weight="1.0" />
+        <Button android:id="@id/bdp_button2" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/mgl_i_theme_alert_dialog_btn" />
+        <Button android:id="@id/bdp_button1" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/mgl_i_theme_alert_dialog_btn" />
+    </LinearLayout>
+</LinearLayout>

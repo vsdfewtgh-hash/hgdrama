@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="16.0dp" android:layout_height="36.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/scroll_thumb" android:background="@drawable/skin_dragon_scroller_thumb_light" android:layout_width="3.0dp" android:layout_height="match_parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/scroll_direction" android:layout_width="5.0dp" android:layout_height="11.329987dp" android:src="@drawable/icon_thumb_direction" android:alpha="0.0" app:layout_constraintBottom_toBottomOf="@id/scroll_thumb" app:layout_constraintEnd_toEndOf="@id/scroll_thumb" app:layout_constraintStart_toStartOf="@id/scroll_thumb" app:layout_constraintTop_toTopOf="@id/scroll_thumb" app:skinTintColor="@color/skin_color_white_dark" />
+</androidx.constraintlayout.widget.ConstraintLayout>

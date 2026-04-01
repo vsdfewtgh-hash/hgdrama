@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="232.0dp" android:width="179.0dp" android:viewportWidth="179.0" android:viewportHeight="232.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="#ffffff" android:pathData="M-89,-53h338v390.67h-338z" />
+    <path android:fillColor="@drawable/$skin_bg_staggered_video_post_topic_light__0" android:pathData="M-89,-53h338v390.67h-338z" />
+</vector>

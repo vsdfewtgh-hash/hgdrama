@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="64.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/cover" android:layout_width="45.0dp" android:layout_height="match_parent" android:src="@null" android:scaleType="fitXY" />
+    <ImageView android:id="@id/close" android:layout_width="22.0dp" android:layout_height="22.0dp" android:layout_marginRight="16.0dp" android:src="@drawable/audio_notification_close" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/play_next" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginRight="8.0dp" android:src="@drawable/audio_notification_play_next" android:layout_toLeftOf="@id/close" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/play_toggle" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginRight="12.0dp" android:src="@drawable/audio_notification_play" android:layout_toLeftOf="@id/play_next" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/play_prev" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginRight="12.0dp" android:src="@drawable/audio_notification_play_prev" android:layout_toLeftOf="@id/play_toggle" android:layout_centerVertical="true" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="10.0dp" android:layout_marginRight="1.0dp" android:layout_toLeftOf="@id/play_prev" android:layout_toRightOf="@id/cover">
+        <TextView android:textSize="14.0sp" android:textColor="#ff707070" android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:singleLine="true" />
+        <TextView android:textSize="12.0sp" android:textColor="#b3707070" android:id="@id/author" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:singleLine="true" android:layout_below="@id/title" />
+    </RelativeLayout>
+</RelativeLayout>

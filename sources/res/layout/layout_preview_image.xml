@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.pages.preview.largeimage.PreviewLargeImageView android:id="@id/large_photo_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.read.widget.LoadingImageLayout android:id="@id/loading_image_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true" />
+    <FrameLayout android:id="@id/generate_same_image" android:paddingLeft="12.0dp" android:paddingTop="6.0dp" android:paddingRight="12.0dp" android:paddingBottom="6.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="55.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <TextView android:textSize="14.0sp" android:textColor="@color/color_immersive_white" android:background="@drawable/fqbase_bg_rectangle_radius_24" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/generate_same_image" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" android:backgroundTint="@color/color_immersive_white_10" style="@style/BoldText" />
+    </FrameLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/goto_ai_generate_layout" android:paddingLeft="12.0dp" android:paddingTop="8.0dp" android:paddingRight="12.0dp" android:paddingBottom="8.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:layout_alignBottom="@id/large_photo_view" android:layout_marginStart="16.0dp" android:layout_alignStart="@id/large_photo_view">
+        <ImageView android:layout_gravity="center_vertical" android:layout_width="12.0dp" android:layout_height="10.0dp" android:src="@drawable/icon_ai" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/white" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/goto_ai_generate_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/generate_same_pic" android:layout_marginStart="4.0dp" style="@style/BoldText" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/img_next" android:layout_width="10.0dp" android:layout_height="10.0dp" android:layout_marginStart="4.0dp" />
+    </LinearLayout>
+</RelativeLayout>

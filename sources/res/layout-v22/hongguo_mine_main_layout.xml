@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/mine_tab_container" android:background="@null" android:layout_width="match_parent" android:layout_height="@dimen/fqbase_dp_46" android:layout_marginLeft="@dimen/fqbase_dp_16" android:layout_marginRight="@dimen/fqbase_dp_16" android:layout_marginHorizontal="@dimen/fqbase_dp_16">
+        <com.google.android.material.tabs.TabLayout android:id="@id/mine_tab_layout" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:tabGravity="fill" app:tabIndicator="@drawable/mine_tab_indicator_bg" app:tabIndicatorAnimationDuration="300" app:tabIndicatorColor="@color/white" app:tabIndicatorFullWidth="true" app:tabIndicatorGravity="center" app:tabIndicatorHeight="@dimen/fqbase_dp_30" app:tabMode="fixed" app:tabRippleColor="@color/transparent" app:tabSelectedTextColor="@color/skin_color_black_light" app:tabTextAppearance="@style/TabLayoutTextStyle" app:tabTextColor="@color/skin_color_gray_40_light" />
+    </FrameLayout>
+    <com.dragon.read.widget.viewpager.CustomScrollViewPager android:id="@id/mine_scroll_view_pager" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+</LinearLayout>

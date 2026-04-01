@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.StretchLinearLayout android:orientation="vertical" android:background="@drawable/skin_shape_edit_avatar_dialog_light" android:layout_width="match_parent" android:layout_height="match_parent" app:stretchChildIndex="1">
+        <FrameLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="start|center" android:id="@id/collapse" android:paddingTop="20.0dp" android:paddingBottom="20.0dp" android:layout_width="64.0dp" android:layout_height="64.0dp" android:src="@drawable/skin_icon_collapse_light" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" />
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:gravity="center" android:layout_gravity="center" android:id="@id/title" android:paddingTop="20.0dp" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/invite_fans_dialog_title" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:layout_gravity="end|center" android:id="@id/operateAll" android:paddingTop="20.0dp" android:paddingBottom="20.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/select_all" android:paddingStart="20.0dp" android:paddingEnd="16.0dp" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/inviteFansContainer" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.dragon.read.plugin.im.chatroom.invite.IMInviteFansLayout android:id="@id/inviteFansLayout" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </FrameLayout>
+        <FrameLayout android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="71.0dp">
+            <TextView android:enabled="false" android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/skin_color_white_light" android:gravity="center" android:layout_gravity="center" android:id="@id/inviteBtn" android:background="@drawable/skin_shape_invite_fans_btn_disable_light" android:layout_width="196.0dp" android:layout_height="40.0dp" android:text="@string/invite_fans_msg_button" />
+        </FrameLayout>
+    </androidx.appcompat.widget.StretchLinearLayout>
+</FrameLayout>

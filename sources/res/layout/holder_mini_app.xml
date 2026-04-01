@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.ScaleShapedSimpleDraweeView android:id="@id/icon_mini_app" android:layout_width="50.0dp" android:layout_height="50.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:placeholderImage="@drawable/icon_mini_app_placeholder" app:roundedCornerRadius="100.0dp" app:roundingBorderColor="@color/skin_color_gray_06_light" app:roundingBorderWidth="0.5dp" app:shape_radius="25.0dp" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_70_light" android:ellipsize="end" android:gravity="center" android:id="@id/tv_mini_app_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:maxLines="1" app:layout_constraintEnd_toEndOf="@id/icon_mini_app" app:layout_constraintStart_toStartOf="@id/icon_mini_app" app:layout_constraintTop_toBottomOf="@id/icon_mini_app" />
+</androidx.constraintlayout.widget.ConstraintLayout>

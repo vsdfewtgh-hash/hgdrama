@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.base.basescale.ScaleLayout android:background="@drawable/skin_selector_bookshelf_mine_multi_tab_light" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/fqbase_dp_56"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@drawable/skin_color_bookshelf_mine_multi_tab_text_light" android:gravity="center" android:layout_gravity="center" android:id="@id/bookshelf_mine_tab_name" android:paddingLeft="14.0dp" android:paddingRight="14.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</com.dragon.read.base.basescale.ScaleLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/layout_story_conent_preview_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:id="@id/title_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="16.0dp" android:lineSpacingExtra="6.0dp" android:layout_marginHorizontal="16.0dp" />
+    <com.dragon.read.social.post.feeds.widget.CommunityTagLayout android:id="@id/tag_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="4.0dp" android:layout_marginRight="16.0dp" android:layout_marginHorizontal="16.0dp" />
+    <com.dragon.bdtext.richtext.PageView android:id="@id/page_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="21.0dp" />
+</LinearLayout>

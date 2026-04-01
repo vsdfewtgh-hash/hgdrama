@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" android:weightSum="3.0" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/dissatisfied_container" android:background="@drawable/nps_pop_drawable_bg" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginRight="13.0dp" android:layout_weight="1.0">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <ImageView android:id="@id/icon_dissatisfied" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/nps_dissatisfied_icon" android:scaleType="centerCrop" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/reader_global_text_black" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/text_dissatisfied" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:maxLines="1" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/average_container" android:background="@drawable/nps_pop_drawable_bg" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginRight="13.0dp" android:layout_weight="1.0">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <ImageView android:id="@id/icon_average" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/nps_average_icon" android:scaleType="centerCrop" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/reader_global_text_black" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/text_average" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:maxLines="1" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/satisfied_container" android:background="@drawable/nps_pop_drawable_bg" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <ImageView android:id="@id/icon_satisfied" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/nps_satisfied_icon" android:scaleType="centerCrop" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/reader_global_text_black" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/text_satisfied" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:maxLines="1" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

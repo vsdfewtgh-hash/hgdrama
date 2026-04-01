@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.widget.refresh.SuperSwipeRefreshLayout android:id="@id/swipe_refresh_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:id="@id/body_container" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.dragon.read.component.biz.impl.bookmall.holder.video.view.VideoInfiniteFilterHeaderLayout android:layout_gravity="top" android:id="@id/fixed_infinite_filter_header" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </FrameLayout>
+    </com.dragon.read.widget.refresh.SuperSwipeRefreshLayout>
+    <com.dragon.read.component.biz.impl.bookmall.videotab.guide.SeriesGuideFloatingView android:layout_gravity="bottom" android:id="@id/series_guide_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+</FrameLayout>

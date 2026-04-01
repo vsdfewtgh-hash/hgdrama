@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/layout_container" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/similar_recycler" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.dragon.read.component.biz.impl.bookshelf.similarbook.slidewidget.SlideBookCoverLayout android:id="@id/slide_book_layout" android:layout_width="match_parent" android:layout_height="275.0dp" />
+    <FrameLayout android:tag="@string/fit_parent_tag" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="275.0dp">
+        <com.dragon.read.widget.CommonErrorView android:id="@id/layout_error" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="88.0dp">
+        <View android:id="@id/header_bg" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:id="@id/left_icon_back" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginBottom="10.0dp" android:src="@drawable/fqbase_icon_bookshelf_back_white" android:layout_marginStart="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" />
+        <com.dragon.read.pages.bookshelf.TitleEllipsisMiddle android:id="@id/book_title_bar" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:layout_marginStart="60.0dp" android:layout_marginEnd="60.0dp" app:layout_constraintBottom_toBottomOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

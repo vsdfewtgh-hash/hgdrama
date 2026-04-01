@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/book_forum_container" android:background="@drawable/fqbase_bg_rectangle_radius_6" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/forum_header" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="16.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:paddingStart="16.0dp" app:layout_constraintEnd_toStartOf="@id/tv_count" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_cover" android:layout_width="20.0dp" android:layout_height="20.0dp" app:actualImageScaleType="centerCrop" app:placeholderImage="@null" app:roundAsCircle="true" />
+            <TextView android:textSize="18.0sp" android:textColor="@color/color_303030" android:ellipsize="end" android:id="@id/tv_forum" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/forum" android:maxLines="1" android:layout_marginStart="4.0dp" style="@style/BoldText" />
+        </LinearLayout>
+        <TextView android:textSize="12.0sp" android:textColor="@color/color_303030_40" android:gravity="center_vertical" android:id="@id/tv_count" android:paddingTop="20.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/forum_hint" android:drawablePadding="8.0dp" android:drawableEnd="@drawable/fqbase_icon_sub_color_arrow_white" android:paddingStart="32.0dp" android:paddingEnd="16.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:layout_marginBottom="16.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/forum_header">
+        <LinearLayout android:orientation="vertical" android:id="@id/list_view_container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

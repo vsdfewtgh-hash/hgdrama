@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:background="@color/transparent" android:layout_width="@dimen/token_redpacket_width" android:layout_height="@dimen/token_redpacket_total_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/rectangle_redpacket_bg" android:layout_width="match_parent" android:layout_height="@dimen/token_redpacket_height">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/head_img" android:layout_width="match_parent" android:layout_height="@dimen/token_redpacket_image_height" android:scaleType="centerCrop" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/token_redpacket_line1_height">
+            <TextView android:textSize="@dimen/token_redpacket_line1_text" android:textColor="#b3645f" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/token_detected" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/token_redpacket_line2_height">
+            <TextView android:textSize="@dimen/token_redpacket_line2_text" android:textStyle="bold" android:textColor="#93211a" android:gravity="center" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/token_redpacket_btnline_height">
+            <Button android:textSize="@dimen/token_redpacket_btn_text" android:textColor="#fff9e3" android:id="@id/token_btn" android:background="@drawable/redpacket_btn_rectangle" android:layout_width="@dimen/token_redpacket_btn_width" android:layout_height="@dimen/token_redpacket_btn_height" android:text="@string/receive_now" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <RelativeLayout android:theme="@style/Theme.Transparent" android:layout_width="match_parent" android:layout_height="@dimen/token_redpacket_closebtnline_height">
+        <ImageView android:id="@id/close_icon" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/token_redpacket_close_btn" android:scaleType="centerCrop" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</LinearLayout>

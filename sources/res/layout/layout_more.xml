@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/more_ll" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_13" android:textColor="@color/skin_color_gray_40_light" android:layout_gravity="center_vertical" android:id="@id/more_tv" android:background="@color/transparent" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/more" />
+    <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="center_vertical" android:id="@id/more_iv" android:background="@drawable/fqbase_transparent" android:layout_width="8.0dp" android:layout_height="16.0dp" android:src="@mipmap/icon_jump_to_new" android:layout_marginStart="1.0dp" app:skinTintColor="@color/skin_color_gray_40_dark" />
+</LinearLayout>

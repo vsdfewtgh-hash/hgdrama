@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root_view" android:layout_width="92.0dp" android:layout_height="62.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/animating_background" android:layout_width="70.0dp" android:layout_height="62.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/content_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/left_close_iv" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@null" android:scaleType="centerInside" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <FrameLayout android:id="@id/cover_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:layout_marginBottom="6.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.facebook.drawee.view.SimpleDraweeView android:id="@id/video_cover_sdv" android:layout_width="36.0dp" android:layout_height="50.0dp" app:placeholderImage="@drawable/skin_video_default_cover_light" app:roundedCornerRadius="4.0dp" />
+            <ImageView android:layout_gravity="center" android:id="@id/player_btn" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/global_play12_shadow" />
+            <View android:id="@id/mask" android:background="@color/skin_dark_mask_default" android:layout_width="36.0dp" android:layout_height="50.0dp" app:skinAlpha="0.0 1.0" />
+        </FrameLayout>
+        <ImageView android:id="@id/right_close_iv" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@null" android:scaleType="centerInside" android:alpha="0.0" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:id="@id/left_snap_iv" android:layout_width="24.0dp" android:layout_height="50.0dp" android:src="@drawable/icon_snap_arrow" android:scaleType="centerInside" android:alpha="0.0" android:layout_marginEnd="22.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:skinTintColor="@color/skin_color_gray_30_light" />
+        <ImageView android:id="@id/right_snap_iv" android:layout_width="24.0dp" android:layout_height="50.0dp" android:src="@drawable/icon_snap_arrow" android:scaleType="centerInside" android:alpha="0.0" android:rotation="180.0" android:layout_marginStart="22.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:skinTintColor="@color/skin_color_gray_30_light" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

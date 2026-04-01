@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="56.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.community.common.ui.scale.CSSScaleImageView android:layout_gravity="center_vertical" android:id="@id/icon_back" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginStart="16.0dp" />
+    <com.dragon.community.common.ui.scale.CSSScaleTextView android:textSize="18.0sp" android:textColor="@color/color_black" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/ai_back_to_origin_para" style="@style/BoldText" />
+</FrameLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <solid android:color="@color/black" />
+        </shape>
+    </item>
+    <item>
+        <bitmap android:src="@drawable/skin_splash_background_dark" />
+    </item>
+    <item android:left="43.0dp" android:top="258.0dp">
+        <bitmap android:gravity="left|top" android:src="@drawable/icon_splash_slogan2_dark" />
+    </item>
+    <item android:left="43.0dp" android:bottom="70.0dp">
+        <bitmap android:gravity="left|bottom" android:src="@drawable/icon_splash_bottom_area_dark" />
+    </item>
+</layer-list>

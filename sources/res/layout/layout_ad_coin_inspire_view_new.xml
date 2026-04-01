@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.LabelView android:id="@id/label_view" android:layout_width="match_parent" android:layout_height="36.0dp" app:background_color="@color/switch_layout_background_black" app:border_color="@color/color_FFFFFF_30" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:text_color="@color/colorPrimary" />
+    <com.dragon.read.widget.MarkableAdProgressBarView android:id="@id/mark_progress_bar" android:layout_width="match_parent" android:layout_height="4.0dp" android:layout_marginTop="42.0dp" app:first_color="@color/color_FFFFFF_30" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:progress_height="2.0dp" app:second_color="@color/color_FFFA6725" />
+</androidx.constraintlayout.widget.ConstraintLayout>

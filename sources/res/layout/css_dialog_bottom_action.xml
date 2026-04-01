@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/layout_bottom_container" android:background="@drawable/bg_top_radius_16" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/layout_bottom_action_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.dragon.community.common.ui.bottomaction.BottomActionLayout android:id="@id/layout_bottom_action" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/stubKeyboard" android:layout_width="match_parent" android:layout_height="0.0dp" />
+</LinearLayout>

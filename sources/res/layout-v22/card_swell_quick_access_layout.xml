@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/ll_quick_access_area" android:background="@drawable/skin_mine_background_corner_light" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.widget.swellpager.ScrollSwellRecyclerPager android:id="@id/scroll_swell_recycler_pager" android:layout_width="match_parent" android:layout_height="95.0dp" />
+    <View android:layout_gravity="bottom" android:id="@id/bottom_mask" android:background="@drawable/skin_shape_swell_card_bottom_mask_light" android:layout_width="match_parent" android:layout_height="16.0dp" />
+    <com.dragon.read.component.biz.impl.mine.highfreq.TrebleDetailInfoLayout android:id="@id/fl_treble_info_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="67.0dp" android:layout_marginRight="16.0dp" android:layout_marginHorizontal="16.0dp" />
+    <com.dragon.read.widget.SimpleCircleIndicator android:layout_gravity="center|bottom" android:id="@id/outer_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" />
+    <View android:background="@drawable/skin_shape_gradient_shadow_swell_card_light" android:layout_width="16.0dp" android:layout_height="match_parent" android:rotation="180.0" />
+    <View android:layout_gravity="end" android:background="@drawable/skin_shape_gradient_shadow_swell_card_light" android:layout_width="16.0dp" android:layout_height="match_parent" />
+</FrameLayout>

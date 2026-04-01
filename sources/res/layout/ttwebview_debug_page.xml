@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textStyle="bold" android:id="@id/version_inf" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:text="基本信息(长按复制):" android:textIsSelectable="true" />
+        <View android:background="#efefef" android:layout_width="match_parent" android:layout_height="2.0dp" />
+        <TextView android:id="@id/version_info" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:text="TTWebView 0620010001" android:textIsSelectable="true" />
+        <View android:background="#efefef" android:layout_width="match_parent" android:layout_height="2.0dp" />
+        <Button android:textColor="#ff000000" android:gravity="left|center" android:id="@id/pull_ttwebview" android:background="#ffffffff" android:paddingLeft="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="强制拉取内核（线上内核）" />
+        <View android:background="#efefef" android:layout_width="match_parent" android:layout_height="2.0dp" />
+        <Button android:textColor="#ff000000" android:gravity="left|center" android:id="@id/pull_debug_core" android:background="#ffffffff" android:paddingLeft="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="强制-Debug-内核" />
+        <View android:background="#efefef" android:layout_width="match_parent" android:layout_height="2.0dp" />
+        <View android:background="#efefef" android:layout_width="match_parent" android:layout_height="2.0dp" />
+        <TextView android:id="@id/log_info" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:text="" android:textIsSelectable="true" />
+        <View android:background="#dedede" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <Switch android:id="@id/use_ttwebview" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:text="开启TTWebView" />
+        <View android:background="#efefef" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <Switch android:id="@id/use_boe" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:text="接入boe测试环境(重启后生效)" />
+        <View android:background="#efefef" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <Switch android:id="@id/enable_netlog" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:text="启用NetLog(重启后生效)" />
+        <Switch android:id="@id/should_override_setting_origin" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:text="覆盖默认setting域名" />
+        <View android:background="#efefef" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <Switch android:id="@id/debug_scc" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:text="记录 SCC 云查信息" />
+        <View android:background="#efefef" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <Button android:textColor="@android:color/holo_red_light" android:id="@id/reboot" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="重启" />
+        <View android:background="#eee" android:layout_width="match_parent" android:layout_height="12.0dp" />
+    </LinearLayout>
+</ScrollView>

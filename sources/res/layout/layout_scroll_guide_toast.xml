@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/guide_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/guide_container" android:background="@color/color_222222_80" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/lottie_view" android:layout_width="16.0dp" android:layout_height="16.0dp" app:lottie_autoPlay="true" app:lottie_fileName="more_wonderful_series_up_arrow.json" app:lottie_loop="true" />
+        <TextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/color_white" android:ellipsize="end" android:id="@id/guide_text_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="4.0dp" />
+    </LinearLayout>
+</FrameLayout>

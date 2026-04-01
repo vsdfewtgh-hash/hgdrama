@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/content_layout" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="end|center" android:orientation="horizontal" android:id="@id/more_button_layout" android:layout_width="wrap_content" android:layout_height="44.0dp" android:paddingEnd="20.0dp" android:layout_alignParentEnd="true">
+        <ImageButton android:id="@id/more_button" android:background="@drawable/icon_more_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="20.0dp" />
+    </LinearLayout>
+    <ImageView android:id="@id/back_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/reader_lib_icon_back" android:layout_alignTop="@id/more_button_layout" android:layout_alignBottom="@id/more_button_layout" android:paddingStart="15.0dp" android:paddingEnd="13.0dp" />
+    <TextView android:textSize="16.0sp" android:gravity="center" android:id="@id/book_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@id/more_button_layout" android:layout_alignBottom="@id/more_button_layout" android:layout_toEndOf="@id/back_button" />
+</RelativeLayout>

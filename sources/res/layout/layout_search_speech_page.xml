@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/default_content" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/tips_header" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:alpha="0.0">
+            <View android:layout_gravity="center_vertical" android:background="@color/skin_color_gray_40_light" android:layout_width="20.0dp" android:layout_height="0.5dp" />
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_40_light" android:id="@id/tips_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/you_can_say" android:layout_marginStart="12.0dp" />
+            <View android:layout_gravity="center_vertical" android:background="@color/skin_color_gray_40_light" android:layout_width="20.0dp" android:layout_height="0.5dp" android:layout_marginStart="12.0dp" />
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/tips_body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:alpha="0.0">
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="16.0sp" android:textColor="@color/skin_color_gray_40_light" android:id="@id/tips_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/default_speech_tips" />
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="16.0sp" android:textColor="@color/skin_color_gray_40_light" android:layout_gravity="center_horizontal" android:id="@id/tips_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/etc" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/empty_content" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleImageView android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/bg_speech_empty" android:layout_marginStart="60.0dp" android:layout_marginEnd="60.0dp" app:skinTintColor="@color/skin_color_gray_40_dark" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_40_light" android:id="@id/speech_empty" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/speech_empty" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/net_error_content" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_40_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/speech_error" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="84.0dp" android:layout_height="wrap_content" app:cardBackgroundColor="@color/transparent" app:cardCornerRadius="@dimen/book_mall_video_auto_play_v2_corner_radius" app:cardElevation="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.multigenre.MultiGenreBookCover android:id="@id/video_collection_item_cover" android:layout_width="84.0dp" android:layout_height="118.0dp" app:roundedCornerRadius="8.0dp" app:roundingBorderColor="@color/skin_color_gray_06_light">
+            <View android:layout_gravity="bottom" android:background="@drawable/bg_video_collection_bottom" android:layout_width="match_parent" android:layout_height="30.0dp" />
+            <LinearLayout android:gravity="center_vertical" android:layout_gravity="end|bottom" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6.0dp" android:layout_marginEnd="8.0dp">
+                <ImageView android:id="@id/video_collection_item_play" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/icon_video_collection_play" />
+                <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/white" android:id="@id/video_collection_item_num" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </com.dragon.read.multigenre.MultiGenreBookCover>
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textStyle="bold" android:ellipsize="end" android:id="@id/video_collection_item_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:maxLines="1" />
+        <com.dragon.read.widget.tag.TagLayout android:gravity="center_vertical" android:id="@id/video_collection_item_tag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

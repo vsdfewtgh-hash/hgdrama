@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:dither="true" android:enterFadeDuration="200" android:exitFadeDuration="200"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true" android:drawable="@null" />
+    <item android:state_checked="false" android:drawable="@drawable/fqbase_bookshelf_state_unchecked_b_dark" />
+    <item android:drawable="@drawable/fqbase_bookshelf_state_unchecked_b_dark" />
+</selector>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/tts_layout" android:background="@drawable/bg_robot_tts" android:paddingLeft="12.0dp" android:paddingTop="6.0dp" android:paddingRight="12.0dp" android:paddingBottom="6.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="12.0dp" android:paddingVertical="6.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/tts_icon" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/global_video_play" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/tts_playing_icon" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/immersive_white" android:ellipsize="end" android:id="@id/tts_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginStart="4.0dp" />
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.StretchLinearLayout android:orientation="horizontal" android:paddingTop="16.0dp" android:paddingBottom="12.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" app:stretchChildIndex="1"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/avatar" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="12.0dp" app:actualImageScaleType="fitXY" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:placeholderImage="@color/skin_color_gray_03_light" app:placeholderImageScaleType="fitXY" app:roundAsCircle="true" app:roundingBorderColor="@color/skin_color_gray_06_light" app:roundingBorderPadding="0.5dp" app:roundingBorderWidth="0.5dp" app:skinDarkMask="@color/skin_dark_mask_default" />
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.dragon.read.im.title.ParticipantInfoLayout android:id="@id/titleLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:tagMargin="6.0dp" app:usernameTextSize="16.0sp" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:ellipsize="end" android:id="@id/description" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:singleLine="true" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/checkBox" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@null" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.appcompat.widget.StretchLinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.community.saas.ui.view.swipeback.SwipeBackLayout android:id="@id/swipeBackLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:isEdgeSwipeOnly="false" app:track_edge="top"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/content_view" android:background="@drawable/bg_top_radius_12" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:id="@id/content_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/dialog_community_list_content_container_margin_top" />
+        <com.dragon.community.common.ui.scale.CSSScaleImageView android:id="@id/img_back" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="20.0dp" android:layout_marginStart="12.0dp" />
+        <com.dragon.community.common.ui.scale.CSSScaleImageView android:layout_gravity="end" android:id="@id/img_zoom" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="20.0dp" android:layout_marginEnd="12.0dp" />
+    </FrameLayout>
+</com.dragon.community.saas.ui.view.swipeback.SwipeBackLayout>

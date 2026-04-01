@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-path name="gdt_sdk_download_path" path="GDTDOWNLOAD" />
+    <external-path name="TTDownloadSDK" path="Download" />
+    <external-files-path name="external_files_path" path="." />
+    <external-cache-path name="external_cache_path" path="." />
+    <external-path name="external_root" path="." />
+    <cache-path name="capture_cache" path="head" />
+    <cache-path name="topic_cache" path="topic" />
+    <cache-path name="web_cache" path="web" />
+    <files-path name="im_cache" path="im" />
+    <external-cache-path name="mp_external_picture_share_path" path="picture/" />
+    <external-cache-path name="mp_external_feedback_share_path" path="feedback/" />
+    <external-cache-path name="mp_external_tmpimages_share_path" path="tmpimages/" />
+    <cache-path name="mp_picture_share_path" path="picture/" />
+    <cache-path name="mp_tmpimages_share_path" path="tmpimages/" />
+    <cache-path name="mp_share_sdk_path" path="share_content_cache/" />
+    <files-path name="mp_files_path_bdp" path="bdp/" />
+    <files-path name="mp_files_path_unity" path="StarkContainer/" />
+</paths>

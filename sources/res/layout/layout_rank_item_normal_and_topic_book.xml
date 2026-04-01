@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/normal_book" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/item_rank_category_book" />
+    <include android:id="@id/topic_book" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/item_ugc_topic_book" />
+</FrameLayout>

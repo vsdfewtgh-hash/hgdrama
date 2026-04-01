@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.ui.menu.MenuTitleView android:id="@id/title" android:layout_width="match_parent" android:layout_height="48.0dp" app:title="@string/reader_progress" />
+    <LinearLayout android:orientation="vertical" android:id="@id/container_percent" android:paddingLeft="16.0dp" android:paddingTop="12.0dp" android:paddingRight="16.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="22.0dp" android:layout_marginBottom="12.0dp">
+            <TextView android:textSize="16.0sp" android:id="@id/tv_use_percent" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/show_chapter_read_percent" android:layout_weight="1.0" />
+            <androidx.appcompat.widget.AppCompatCheckBox android:textSize="16.0sp" android:layout_gravity="end|center" android:id="@id/btn_use_percent" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:button="@drawable/fqreader_bg_checkbox_read_setting" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/container_1" android:background="@drawable/fqreader_bg_read_progress_setting_light" android:paddingLeft="16.0dp" android:paddingTop="14.0dp" android:paddingRight="16.0dp" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="48.0dp">
+            <TextView android:id="@id/tv_title_1" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/chapter_name_example" android:layout_weight="1.0" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/color_99303030" android:gravity="end|center" android:id="@id/tv_info_1" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/percent_example" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/container_page" android:paddingLeft="16.0dp" android:paddingTop="12.0dp" android:paddingRight="16.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="22.0dp" android:layout_marginBottom="12.0dp">
+            <TextView android:textSize="16.0sp" android:id="@id/tv_use_page" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/display_chapter_page" android:layout_weight="1.0" />
+            <androidx.appcompat.widget.AppCompatCheckBox android:textSize="16.0sp" android:layout_gravity="end|center" android:id="@id/btn_use_page" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:button="@drawable/fqreader_bg_checkbox_read_setting" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/container_2" android:background="@drawable/fqreader_bg_read_progress_setting_light" android:paddingLeft="16.0dp" android:paddingTop="14.0dp" android:paddingRight="16.0dp" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="70.0dp">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="20.0dp" android:layout_marginBottom="6.0dp">
+                <TextView android:id="@id/tv_title_2" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/chapter_name_example" android:layout_weight="1.0" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/color_99303030" android:id="@id/tv_info_2" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/chapter_begin_page" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="17.0dp">
+                <TextView android:textSize="12.0sp" android:textColor="@color/color_99303030" android:id="@id/tv_info_3" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/this_chapter_word_number" android:layout_weight="1.0" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/color_99303030" android:id="@id/tv_info_4" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/curr_page_progress_example" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

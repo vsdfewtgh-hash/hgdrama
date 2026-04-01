@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="end" android:layout_gravity="end" android:orientation="vertical" android:id="@id/id_gif_parent" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/hand_view" android:visibility="gone" android:layout_width="@dimen/hand_width" android:layout_height="@dimen/hand_height" app:lottie_autoPlay="true" app:lottie_fileName="gif_push_permission_hand_lottie.json" app:lottie_imageAssetsFolder="images/" app:lottie_loop="true" />
+    <ImageView android:id="@id/arrow_view" android:visibility="gone" android:layout_width="@dimen/arrow_width" android:layout_height="@dimen/arrow_height" android:src="@drawable/gif_push_permission_boot_text_arrow" />
+    <TextView android:textColor="@color/gif_push_permission_text__color" android:gravity="center" android:id="@id/text_view" android:background="@drawable/gif_push_permission_boot_text_back" android:padding="@dimen/text_range_padding" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gif_push_permission_text" />
+</LinearLayout>

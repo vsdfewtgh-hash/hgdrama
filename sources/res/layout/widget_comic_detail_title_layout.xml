@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/comic_detail_header_trans_mask" android:background="@drawable/comic_top_trans_mask" android:visibility="visible" android:layout_width="match_parent" android:layout_height="0.0dp" />
+    <View android:id="@id/comic_detail_header_mask" android:layout_width="match_parent" android:layout_height="0.0dp" android:alpha="0.0" />
+    <RelativeLayout android:orientation="vertical" android:id="@id/comic_detail_header_content" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/comic_detail_action_bar" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="44.0dp" android:paddingStart="0.0dp" android:paddingEnd="20.0dp">
+            <TextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/comic_detail_book_name" android:layout_width="wrap_content" android:layout_height="match_parent" android:maxWidth="210.0dp" android:singleLine="true" android:alpha="1.0" android:layout_marginStart="42.0dp" style="@style/fqbase_BoldText" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/comic_detail_add_bookshelf_widget_container" android:layout_width="wrap_content" android:layout_height="24.0dp" android:layout_centerVertical="true" android:layout_marginEnd="44.0dp" android:layout_alignParentEnd="true">
+                <com.dragon.read.component.comic.impl.comic.ui.widget.AddBookShelfWidget android:layout_gravity="center" android:id="@id/comic_detail_title" android:layout_width="wrap_content" android:layout_height="match_parent" />
+            </LinearLayout>
+        </RelativeLayout>
+        <ImageView android:id="@id/comic_detail_back_button" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/comic_nav_white_b" android:layout_centerVertical="true" android:contentDescription="@string/comic_recommend" android:alpha="1.0" android:paddingStart="0.0dp" android:paddingEnd="13.0dp" android:layout_marginStart="20.0dp" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/comic_download_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/comic_download" android:layout_centerVertical="true" android:layout_marginEnd="60.0dp" android:layout_alignParentEnd="true" style="@style/fqbase_BoldText" />
+        <View android:layout_gravity="center" android:id="@id/comic_iv_detail_more" android:background="@drawable/bg_comic_share_icon_v561_new" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_centerInParent="true" android:contentDescription="@string/comic_detail_more" android:layout_marginEnd="16.0dp" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</FrameLayout>

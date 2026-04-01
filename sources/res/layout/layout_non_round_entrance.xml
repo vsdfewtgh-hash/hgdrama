@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp" android:weightSum="2.0" android:layout_centerVertical="true">
+        <RelativeLayout android:id="@id/relativeLeft" android:layout_width="wrap_content" android:layout_height="36.0dp" android:layout_weight="1.0" android:alpha="0.6">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_centerInParent="true" android:layout_centerHorizontal="true" android:layout_centerVertical="true">
+                <TextView android:textSize="15.0sp" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/leftTextVip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" />
+                <ImageView android:layout_gravity="center" android:id="@id/leftImageArrow" android:layout_width="16.0dp" android:layout_height="16.0dp" />
+            </LinearLayout>
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/relativeRight" android:layout_width="wrap_content" android:layout_height="36.0dp" android:layout_weight="1.0" android:alpha="0.6">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_centerInParent="true" android:layout_centerHorizontal="true" android:layout_centerVertical="true">
+                <ImageView android:layout_gravity="center" android:id="@id/rightImageIcon" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginRight="5.0dp" />
+                <TextView android:textSize="15.0sp" android:textColor="@color/color_303030" android:ellipsize="end" android:gravity="left" android:layout_gravity="center" android:id="@id/rightTextInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" />
+                <ImageView android:layout_gravity="center" android:id="@id/rightImageArrow" android:layout_width="16.0dp" android:layout_height="16.0dp" />
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</RelativeLayout>

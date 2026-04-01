@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/bg_gender" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guideline_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.5" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.5" />
+    <FrameLayout android:id="@id/layout_gender_boy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="13.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toLeftOf="@id/guideline_vertical" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:id="@id/iv_gender_boy" android:layout_width="132.0dp" android:layout_height="170.0dp" android:src="@drawable/icon_gender_boy" />
+        <CheckBox android:layout_gravity="end|bottom" android:id="@id/select_state_boy" android:background="@drawable/skin_selector_check_state_b_light" android:visibility="gone" android:clickable="false" android:layout_width="22.0dp" android:layout_height="22.0dp" android:layout_marginBottom="15.0dp" android:button="@color/transparent" android:layout_marginEnd="12.0dp" style="?android:borderlessButtonStyle" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/layout_gender_girl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="13.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/guideline_vertical" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:id="@id/iv_gender_girl" android:layout_width="132.0dp" android:layout_height="170.0dp" android:src="@drawable/icon_gender_girl" />
+        <CheckBox android:layout_gravity="end|bottom" android:id="@id/select_state_girl" android:background="@drawable/skin_selector_check_state_b_light" android:visibility="gone" android:clickable="false" android:layout_width="22.0dp" android:layout_height="22.0dp" android:layout_marginBottom="15.0dp" android:button="@color/transparent" android:layout_marginEnd="12.0dp" style="?android:borderlessButtonStyle" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/layout_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="64.0dp" app:layout_constraintBottom_toTopOf="@id/layout_gender_boy" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent">
+        <TextView android:textSize="20.0sp" android:textColor="@color/color_black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp" android:text="@string/choose_what_you_interest" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/color_gray_70" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/enter_your_only_novel_world_belong_to_you" />
+    </LinearLayout>
+    <ImageView android:id="@id/iv_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="60.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" />
+    <TextView android:textColor="@color/color_gray_40" android:gravity="center" android:id="@id/tv_skip" android:background="@drawable/bg_gender_skip_btn" android:layout_width="66.0dp" android:layout_height="28.0dp" android:layout_marginTop="54.0dp" android:text="@string/skip" app:layout_constraintRight_toRightOf="@id/layout_gender_girl" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

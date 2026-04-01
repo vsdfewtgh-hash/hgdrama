@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/shopping_homepage_card_watched_layout_175253178" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.bytedance.android.ui.base.widget.round.RoundLinearLayout android:gravity="center_vertical" android:id="@id/shopping_homepage_card_watched_layout" android:paddingLeft="6.0dp" android:paddingRight="8.0dp" android:layout_width="wrap_content" android:layout_height="22.0dp" android:paddingStart="6.0dp" android:paddingEnd="8.0dp" app:bg_color="#ff002a" app:bg_cornerRadius_BR="9.0dp">
+        <ImageView android:id="@id/shopping_mall_card_ic_watched" android:layout_width="10.0dp" android:layout_height="9.0dp" android:src="@drawable/shopping_homepage_ic_live_watched" />
+        <TextView android:textSize="12.0dp" android:textColor="@color/shopping_home_color_FFFFFF" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="@string/shopping_mall_watched_rightnow" android:layout_marginStart="3.0dp" />
+    </com.bytedance.android.ui.base.widget.round.RoundLinearLayout>
+    <ImageView android:id="@id/shopping_homepage_ic_live_card_watched_douyin" android:visibility="gone" android:layout_width="67.0dp" android:layout_height="26.0dp" android:src="@drawable/shopping_homepage_ic_card_watched_douyin" />
+</FrameLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="40.0dp" android:layout_height="wrap_content">
+        <ImageView android:id="@id/close_btn" android:padding="4.0dp" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/gold_coin_box_red_packet_close" app:layout_constraintEnd_toEndOf="@id/container" app:layout_constraintStart_toStartOf="@id/container" app:layout_constraintTop_toTopOf="parent" />
+        <androidx.cardview.widget.CardView android:id="@id/container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginEnd="4.0dp" app:cardBackgroundColor="@color/color_23252D_70" app:cardCornerRadius="10.0dp" app:cardElevation="0.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/close_btn">
+            <com.airbnb.lottie.LottieAnimationView android:layout_gravity="bottom" android:id="@id/iv_red_packet" android:layout_width="20.0dp" android:layout_height="33.0dp" android:scaleType="fitEnd" app:lottie_fileName="video_pendant_hide_reward.json" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/color_FFD675_40" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_content" android:layout_width="20.0dp" android:layout_height="wrap_content" android:layout_marginTop="11.0dp" android:text="@string/hide_default_text" />
+            <com.dragon.read.polaris.widget.RoundProgressView android:id="@id/polaris_progress_bar_circle" android:layout_width="20.0dp" android:layout_height="64.0dp" app:round_max_value="360" app:round_progress_color="@color/color_FFD675_40" app:round_progress_width="2.0dp" app:round_stroke_round="true" />
+        </androidx.cardview.widget.CardView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

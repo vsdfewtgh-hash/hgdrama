@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.swipeback.SwipeBackLayout android:id="@id/swipe_back_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:maxHeight="640.0dp" app:isEdgeSwipeOnly="false" app:maskAlpha="0" app:track_edge="top" app:useDefaultListener="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/container" android:background="@drawable/fqbase_bg_dialog_book_comment" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/top_bar" android:layout_width="match_parent" android:layout_height="64.0dp">
+            <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleImageView android:id="@id/back_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/global_unfold" android:scaleType="fitXY" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <com.dragon.read.component.shortvideo.api.scale.ShortSeriesScaleTextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/more_adaptation_dialog_title" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/relate_works_recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</com.dragon.read.widget.swipeback.SwipeBackLayout>

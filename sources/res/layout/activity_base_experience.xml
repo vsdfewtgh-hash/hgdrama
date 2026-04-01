@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.flow.ButtonLayout android:id="@id/container" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent" app:horizontal_space="5.0dp" app:vertical_space="5.0dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

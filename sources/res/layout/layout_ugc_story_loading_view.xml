@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="117.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.widget.DragonLoadingFrameLayout android:layout_gravity="center" android:id="@id/dragon_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="7.0dp" />
+    <TextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/skin_color_gray_40_light" android:gravity="center" android:id="@id/loading_error_text" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="7.0dp" android:text="@string/load_fail_please_retry" />
+</FrameLayout>

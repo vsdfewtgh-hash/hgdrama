@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/book_cover_style_base_layout" android:background="@drawable/fqbase_book_item_shadow" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/book_cover_style_radius_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:id="@id/book_cover_style_content_layout" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:id="@id/book_shadow_top" android:background="@drawable/fqbase_bookshelf_cover_shadow_left" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

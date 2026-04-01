@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionRelativeLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="start" android:orientation="vertical" android:id="@id/book_info" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.widget.ScaleBookCover android:id="@id/book_cover" android:layout_width="64.0dp" android:layout_height="96.0dp" app:audio_width="30.0dp" app:needSpecialScale="true" app:shadow_width="5.0dp" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/book_name" android:layout_width="64.0dp" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:maxLines="2" android:lines="2" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:ellipsize="end" android:id="@id/book_score" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:lines="1" />
+    </LinearLayout>
+</com.bytedance.article.common.impression.ImpressionRelativeLayout>

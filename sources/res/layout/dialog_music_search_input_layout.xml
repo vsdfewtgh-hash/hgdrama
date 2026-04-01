@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="bottom" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/header_space_view" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_above="@id/edit_container" />
+    <FrameLayout android:id="@id/edit_container" android:background="@color/black" android:layout_width="match_parent" android:layout_height="56.0dp" android:layout_above="@id/bottom_space_view">
+        <com.dragon.read.social.editor.video.editor.musicselector.MusicSearchEditTextView android:layout_gravity="center" android:id="@id/search_input" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <View android:id="@id/bottom_space_view" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_alignParentBottom="true" />
+</RelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/item_cell_group" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/apk/tools">
+    <com.dragon.read.widget.ScaleBookCover android:id="@id/cover" android:layout_width="72.0dp" android:layout_height="102.0dp" app:roundedCornerRadius="4.0dp" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/color_303030" android:ellipsize="end" android:id="@id/book_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:maxLines="2" android:lines="2" tools:text="农家娘子有戏了" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/color_303030_40" android:id="@id/book_score" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" tools:text="9.0分" />
+</LinearLayout>

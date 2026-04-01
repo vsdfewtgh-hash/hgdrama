@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/holder_staggered_infinite_banner_layout_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.viewpager.AutoViewPager android:id="@id/auto_view_pager" android:layout_width="match_parent" android:layout_height="263.0dp" app:indicator_margin_bottom="12.0dp" />
+    <View android:background="@color/skin_dark_mask_default" android:layout_width="match_parent" android:layout_height="match_parent" app:skinAlpha="0.0 1.0" />
+</FrameLayout>

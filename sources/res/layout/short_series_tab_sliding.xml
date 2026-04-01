@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.tab.SlidingTabLayout android:layout_gravity="center_vertical" android:id="@id/tab_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="9.0dp" android:layout_marginStart="16.0dp" app:tl_select_text_bold="true" app:tl_select_textsize="16.0sp" app:tl_textSelectColor="@color/skin_series_episode_sliding_select_text_color_light" app:tl_textUnselectColor="@color/skin_color_gray_40_light" app:tl_textsize="16.0sp" />
+    <androidx.viewpager.widget.ViewPager android:id="@id/vp_catalog_history" android:layout_width="match_parent" android:layout_height="match_parent" />
+</androidx.appcompat.widget.LinearLayoutCompat>

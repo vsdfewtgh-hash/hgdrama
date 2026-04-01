@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/skin_audio_inspire_item_notes_bg_light" />
+    <corners android:topLeftRadius="999.0dp" android:topRightRadius="999.0dp" android:bottomLeftRadius="0.0dp" android:bottomRightRadius="999.0dp" />
+</shape>

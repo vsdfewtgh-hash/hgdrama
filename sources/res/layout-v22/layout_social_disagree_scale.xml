@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/layout_agree" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="2.0dp" android:paddingEnd="-20.0dp" android:paddingVertical="2.0dp">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center_vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginStart="-44.0dp">
+            <com.dragon.read.base.basescale.ScaleImageView android:id="@id/iv_agree_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/icon_agree_off_new_2" android:layout_marginStart="88.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_agree" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/favour" android:layout_marginStart="48.0dp" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_agree_count" android:layout_width="wrap_content" android:layout_height="16.0dp" android:fontFamily="@font/roboto_regular" android:layout_marginStart="4.0dp" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/layout_disagree" android:paddingLeft="2.0dp" android:paddingTop="2.0dp" android:paddingRight="2.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12.0dp" android:paddingHorizontal="2.0dp" android:paddingVertical="2.0dp">
+        <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="center_vertical" android:id="@id/iv_disagree_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/icon_disagree_off_new_2" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/skin_color_gray_40_light" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_disagree" android:layout_width="wrap_content" android:layout_height="16.0dp" android:text="@string/against" android:layout_marginStart="4.0dp" />
+    </LinearLayout>
+</merge>

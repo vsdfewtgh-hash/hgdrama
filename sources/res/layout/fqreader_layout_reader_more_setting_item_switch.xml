@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingTop="14.0dp" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="16.0sp" android:id="@id/tv_item_name" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:id="@id/tv_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_item_name" />
+    <com.dragon.read.widget.SwitchButtonV2 android:id="@id/sw_button" android:layout_width="31.0dp" android:layout_height="18.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:sb2_animator_duration="300" app:sb2_button_color="@color/skin_color_white_light" app:sb2_checked_color="@color/skin_color_orange_brand_light" app:sb2_enable_animator="true" app:sb2_enable_vibrate="true" app:sb2_uncheck_color="@color/skin_color_cccccc_light" app:sb2_vibrate_duration="50" />
+</androidx.constraintlayout.widget.ConstraintLayout>

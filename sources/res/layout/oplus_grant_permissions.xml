@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView style="@style/OplusPermissionGrantScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="12.0dp">
+        <LinearLayout android:id="@id/content_container" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" style="@style/OplusPermissionGrantContent">
+            <LinearLayout android:layout_marginBottom="12.0dp" style="@style/PermissionGrantDescription">
+                <TextView android:textColor="@color/oppo_sys_dialog_text_color" android:id="@id/permission_message" android:text="允许“抖音火山版”向你发送通知？" style="@style/OplusPermissionGrantTitleMessage" />
+            </LinearLayout>
+            <TextView android:textColor="@color/oppo_sys_dialog_text_color" android:id="@id/detail_message" android:text="通知提醒可能包括锁屏通知、声音振动、桌面角标等形式。" style="@style/OplusPermissionGrantDetailMessage" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.community.common.ui.scale.CSSScaleImageView android:layout_gravity="center_horizontal" android:id="@id/iv_action_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="8.0dp" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" />
+    <com.dragon.community.common.ui.scale.CSSScaleTextView android:textSize="12.0sp" android:textColor="@color/color_white_white" android:ellipsize="end" android:gravity="center" android:id="@id/tv_action_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:layout_marginBottom="8.0dp" android:maxLines="1" android:lineHeight="18.0dp" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.bytedance.article.common.impression.ImpressionLinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/skin_category_bg_normal_item_light" android:layout_width="match_parent" android:layout_height="wrap_content" app:skinTintColor="@color/skin_color_gray_03_light"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleTextView android:textColor="@color/skin_color_black_light" android:layout_gravity="center_vertical" android:id="@id/tag" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="center_vertical" android:layout_width="5.0dp" android:layout_height="8.0dp" android:src="@drawable/fqbase_icon_right_arrow" android:layout_marginStart="6.0dp" app:skinTintColor="@color/skin_color_black_dark" />
+</com.bytedance.article.common.impression.ImpressionLinearLayout>

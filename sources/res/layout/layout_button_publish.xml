@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.social.ui.DiggView android:id="@id/new_img_digg_3" android:layout_width="wrap_content" android:layout_height="wrap_content" app:icon_size="24.0dp" app:long_press_digg="true" app:normal_color="@color/color_000000" app:show_zero_type="2" app:text_right_top="true" app:text_size="10.0dp" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/comment_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dp">
+        <ImageView android:id="@id/img_comment" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/fqbase_icon_comment_new_2_black" />
+        <TextView android:textSize="10.0sp" android:textColor="@color/color_000000" android:layout_gravity="top" android:id="@id/tv_comment" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginStart="0.5dp" style="@style/fqbase_BoldText" />
+    </LinearLayout>
+</LinearLayout>

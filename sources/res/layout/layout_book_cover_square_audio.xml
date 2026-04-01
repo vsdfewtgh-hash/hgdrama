@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/book_cover_style_base_layout" android:background="@drawable/fqbase_book_item_shadow" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/book_cover_style_radius_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="3.0dp" android:layout_marginEnd="2.0dp">
+        <FrameLayout android:id="@id/book_cover_style_content_layout" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/left_shadow" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:placeholderImage="@drawable/fqbase_bookshelf_cover_shadow_left" app:placeholderImageScaleType="fitXY" />
+    </FrameLayout>
+    <com.dragon.read.widget.AudioIconNew android:id="@id/audio_icon_new" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root_view" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/top_bg_cover" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/scroll_container" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.google.android.material.appbar.AppBarLayout android:id="@id/info_content_container" android:background="@color/transparent" android:fadingEdge="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="44.0dp" app:elevation="0.0dp">
+            <ViewStub android:id="@id/compose_base_info_layout" android:layout="@layout/layout_compose_view_stub" android:inflatedId="@id/compose_base_info" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_scrollFlags="scroll" />
+            <com.dragon.read.component.shortvideo.impl.seriesdetail.detailopt.view.DetailBaseInfoLayout android:id="@id/base_info_layout" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_scrollFlags="scroll" />
+            <FrameLayout android:id="@id/series_comment_nps_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" app:layout_scrollFlags="scroll" />
+            <com.google.android.material.tabs.TabLayout android:id="@id/tab_container" android:background="@color/transparent" android:paddingBottom="0.0dp" android:layout_width="wrap_content" android:layout_height="40.0dp" android:layout_marginLeft="4.0dp" app:tabIndicatorHeight="0.0dp" app:tabMinWidth="@dimen/dp_10" app:tabMode="scrollable" app:tabPaddingEnd="12.0dp" app:tabPaddingStart="12.0dp" app:tabPaddingTop="0.0dp" app:tabTextAppearance="@style/DetailTabSelectedText" />
+        </com.google.android.material.appbar.AppBarLayout>
+        <com.dragon.read.component.shortvideo.impl.seriesdetail.PriorityNestedScrollView android:id="@id/scroll_content_container" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" app:layout_behavior="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior">
+            <LinearLayout android:orientation="vertical" android:paddingBottom="88.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <FrameLayout android:id="@id/introduction_layout_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ViewStub android:id="@id/compose_introduction_layout" android:visibility="gone" android:layout="@layout/layout_compose_view_stub" android:inflatedId="@id/compose_introduction" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/celebrity_layout_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ViewStub android:id="@id/compose_celebrity_layout" android:visibility="gone" android:layout="@layout/layout_compose_view_stub" android:inflatedId="@id/compose_celebrity" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/activity_layout_container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <FrameLayout android:id="@id/fl_playlet_comment_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <com.dragon.read.social.ui.GradientBlendModeFrameLayout android:id="@id/episode_layout_container" android:layout_width="match_parent" android:layout_height="wrap_content" app:edgeSizeLeft="16.0dp" app:edgeSizeRight="16.0dp" />
+                <com.dragon.read.social.ui.GradientBlendModeFrameLayout android:id="@id/subscribe_layout_container" android:layout_width="match_parent" android:layout_height="wrap_content" app:edgeSizeLeft="16.0dp" app:edgeSizeRight="16.0dp" />
+                <FrameLayout android:id="@id/relate_book_container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <com.dragon.read.social.ui.GradientBlendModeFrameLayout android:id="@id/relate_work_container" android:layout_width="match_parent" android:layout_height="wrap_content" app:edgeSizeLeft="16.0dp" app:edgeSizeRight="16.0dp" />
+                <FrameLayout android:id="@id/relate_video_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" />
+                <FrameLayout android:id="@id/fl_playlet_same_product_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" />
+                <FrameLayout android:id="@id/recommend_video_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </com.dragon.read.component.shortvideo.impl.seriesdetail.PriorityNestedScrollView>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <FrameLayout android:id="@id/title_bar_container" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="44.0dp" app:layout_constraintTop_toTopOf="parent">
+        <ViewStub android:id="@id/compose_title_layout" android:visibility="gone" android:layout="@layout/layout_compose_view_stub" android:inflatedId="@id/compose_title" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.dragon.read.component.shortvideo.impl.seriesdetail.VideoCommonTitleBar android:id="@id/title_bar" android:background="@color/transparent" android:visibility="gone" android:layout_width="match_parent" android:layout_height="44.0dp" app:ctb_leftIcon="@null" app:ctb_rightIcon="@null" app:ctb_rightIcon2="@null" app:layout_constraintTop_toTopOf="parent" app:layout_scrollFlags="scroll" />
+    </FrameLayout>
+    <com.dragon.read.widget.CommonErrorView android:id="@id/error_layout" android:background="@color/skin_color_bg_ff_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/title_bar_container" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/bottom_layout" android:background="@color/transparent" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="56.0dp" app:layout_constraintBottom_toBottomOf="parent">
+        <LinearLayout android:gravity="center" android:id="@id/collect_layout" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="0.0dp" android:layout_height="44.0dp" android:layout_weight="0.0" android:layout_marginEnd="8.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toLeftOf="@id/play_layout" app:layout_constraintTop_toTopOf="parent">
+            <com.dragon.read.base.basescale.ScaleImageView android:id="@id/collect_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/color_FFFFFF" android:id="@id/collect_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="2.0dp" style="@style/fqbase_BoldText" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/play_layout" android:paddingTop="8.0dp" android:paddingRight="7.0dp" android:paddingBottom="8.0dp" android:layout_width="0.0dp" android:layout_height="44.0dp" android:layout_weight="0.0" android:layout_marginStart="8.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/collect_layout" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.dragon.read.base.basescale.ScaleImageView android:id="@id/play_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@null" />
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="@dimen/fqbase_sp_14" android:textColor="@color/color_FFFFFF" android:id="@id/play_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/continue_to_play" android:layout_marginStart="@dimen/dp_2" style="@style/fqbase_BoldText" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ViewStub android:id="@id/stub_bottom_layout" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout="@layout/layout_compose_view_stub" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

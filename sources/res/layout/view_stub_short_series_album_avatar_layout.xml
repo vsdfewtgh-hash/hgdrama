@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.base.basescale.ScaleSimpleDraweeView android:layout_width="12.0dp" android:layout_height="12.0dp" app:placeholderImage="@null" app:placeholderImageScaleType="fitXY" app:roundAsCircle="true" app:roundingBorderColor="@color/color_000000_06" app:roundingBorderPadding="0.5dp" app:roundingBorderWidth="0.5dp" app:skinDarkMask="@color/skin_dark_mask_default"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

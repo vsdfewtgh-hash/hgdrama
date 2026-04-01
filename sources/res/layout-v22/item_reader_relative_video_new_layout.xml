@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/content_layout" android:background="@drawable/fqbase_bg_rectangle_radius_8" android:paddingLeft="12.0dp" android:paddingTop="12.0dp" android:paddingRight="12.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="12.0dp" android:paddingVertical="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/cover_group" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/cover" android:layout_width="52.0dp" android:layout_height="74.0dp" app:roundedCornerRadius="4.0dp" />
+        <ImageView android:layout_gravity="center" android:id="@id/play_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/icon_short_series_cover_play_new_v2" />
+    </FrameLayout>
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/info_area" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="12.0dp">
+        <TextView android:textSize="16.0sp" android:ellipsize="end" android:id="@id/video_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        <com.dragon.read.widget.tag.TagLayout android:gravity="center_vertical" android:id="@id/tags" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" />
+        <LinearLayout android:id="@id/tags_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+            <TextView android:textSize="12.0sp" android:id="@id/genre_tag" android:background="@drawable/fqbase_bg_rectangle_radius_4" android:paddingLeft="4.0dp" android:paddingTop="1.0dp" android:paddingRight="4.0dp" android:paddingBottom="1.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="4.0dp" android:paddingHorizontal="4.0dp" android:paddingVertical="1.0dp" />
+            <TextView android:textSize="12.0sp" android:id="@id/fans_tag" android:background="@drawable/fqbase_bg_rectangle_radius_4" android:paddingLeft="4.0dp" android:paddingTop="1.0dp" android:paddingRight="4.0dp" android:paddingBottom="1.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="4.0dp" android:paddingVertical="1.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

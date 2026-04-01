@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.base.basescale.ScaleImageView android:id="@id/iv_video_cover" android:layout_width="match_parent" android:layout_height="555.0dp" android:layout_marginTop="-148.0dp" android:scaleType="fitXY" android:alpha="0.2" />
+    <FrameLayout android:id="@id/list_content_view" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleImageView android:id="@id/cover_blur_iv" android:background="@drawable/bg_short_series_brlue_background" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/content_view_parent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="44.0dp" android:layout_marginBottom="12.0dp">
+            <LinearLayout android:orientation="horizontal" android:id="@id/info_parent" android:background="@drawable/video_bg_shape_radius_8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/scroller_expend_text_parent_margin" android:layout_marginEnd="@dimen/scroller_expend_text_parent_margin" app:layout_constraintTop_toTopOf="parent">
+                <com.dragon.read.component.shortvideo.impl.videolist.view.ScrollerExtendTextView android:layout_gravity="center_horizontal" android:id="@id/scroller_expend_text_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <com.dragon.read.component.shortvideo.impl.videolist.view.ChangeAlphaViewGroup android:id="@id/list_view_parent" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/info_parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </FrameLayout>
+</FrameLayout>

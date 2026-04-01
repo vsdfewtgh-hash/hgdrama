@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/skin_color_bg_f6_light" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/tab_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" app:layout_constraintTop_toTopOf="parent" layout="@layout/layout_skeleton_cell_tab" />
+    <include android:id="@id/rank_skeleton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" app:layout_constraintTop_toBottomOf="@id/tab_layout" layout="@layout/layout_skeleton_cell_rank" />
+    <include android:id="@id/infinite" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" app:layout_constraintTop_toBottomOf="@id/rank_skeleton" layout="@layout/layout_skeleton_cell_infinite_2_column" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/skin_color_bg_dialog_ff_light" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20.0dp" android:paddingEnd="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.bookcover.BookshelfCoverStyle android:id="@id/bookshelf_cover_style" android:layout_width="60.0dp" android:layout_height="88.0dp" app:content_layout="@layout/layout_group_operation_holder_info" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:orientation="vertical" android:paddingBottom="5.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginStart="12.0dp" app:layout_constraintBottom_toBottomOf="@id/bookshelf_cover_style" app:layout_constraintStart_toEndOf="@id/bookshelf_cover_style" app:layout_constraintTop_toTopOf="@id/bookshelf_cover_style">
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="18.0sp" android:textColor="@color/skin_color_black_light" android:id="@id/group_title" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/fqbase_BoldText" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_40_light" android:id="@id/group_sub_info" android:paddingTop="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

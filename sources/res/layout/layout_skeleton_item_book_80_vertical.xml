@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:id="@id/book" android:layout_width="80.0dp" android:layout_height="80.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.dragon.read.widget.skeletonnew.SkeletonRectItem android:id="@id/name" android:layout_width="0.0dp" android:layout_height="12.0dp" android:layout_marginTop="15.0dp" app:layout_constraintLeft_toLeftOf="@id/book" app:layout_constraintRight_toRightOf="@id/book" app:layout_constraintTop_toBottomOf="@id/book" />
+</androidx.constraintlayout.widget.ConstraintLayout>

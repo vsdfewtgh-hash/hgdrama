@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="#801a1a1a" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/root" android:layout_width="311.0dp" android:layout_height="330.0dp" android:layout_centerInParent="true">
+        <TextView android:textSize="16.0sp" android:textColor="#fff85959" android:gravity="center" android:id="@id/tv_view_today_profit" android:background="@drawable/polaris_bg_invite_friend_reward" android:layout_width="207.0dp" android:layout_height="36.0dp" android:layout_marginBottom="47.0dp" android:text="@string/polaris_view_reward" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="24.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/tv_hint" android:layout_width="wrap_content" android:layout_height="33.0dp" android:layout_marginTop="146.0dp" android:text="恭喜！邀请到好友啦" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="18.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/tv_profit" android:layout_width="wrap_content" android:layout_height="25.0dp" android:layout_marginTop="8.0dp" android:text="即将获得3元现金" android:layout_below="@id/tv_hint" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/iv_close" android:background="@drawable/polaris_ic_invitation_code_dialog_close" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginRight="28.0dp" android:layout_marginBottom="41.0dp" android:layout_above="@id/root" android:layout_alignParentRight="true" />
+</RelativeLayout>

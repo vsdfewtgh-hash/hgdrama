@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.gesture.InterceptDispatchTouchConstraintLayout android:id="@id/play_button_layout" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_play" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/audio_play_button_left_to_right_play" />
+    <ImageView android:id="@id/iv_pause" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/audio_play_button_left_to_right_pause" />
+</com.dragon.read.widget.gesture.InterceptDispatchTouchConstraintLayout>

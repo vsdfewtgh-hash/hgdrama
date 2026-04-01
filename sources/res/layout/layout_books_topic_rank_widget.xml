@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.widget.viewpager.AutoViewPager android:id="@id/topic_view_pager" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="15.0dp" app:auto_scroll_millis="5000" app:indicator_normal_drawable="@drawable/skin_shape_indicator_book_rank_normal_light" app:indicator_selected_drawable="@drawable/skin_shape_indicator_book_rank_selected_light" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

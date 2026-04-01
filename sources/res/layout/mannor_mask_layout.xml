@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/feed_ad_layout" android:background="@color/Mannor_SDPrimary" android:paddingLeft="40.0dp" android:paddingRight="40.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <FrameLayout android:id="@id/fl_mask_top_content" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/Mannor_ConstTextInverse" android:gravity="center" android:layout_gravity="center" android:id="@id/button_learn_more" android:background="@drawable/mannor_bg_blue_normal" android:paddingTop="9.5dp" android:paddingBottom="9.5dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="44.0dp" android:text="@string/mannor_mask_button" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/feed_ad_replay_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22.5dp">
+            <TextView android:textSize="15.0sp" android:textColor="@color/Mannor_ConstTextInverse" android:gravity="center" android:layout_gravity="center" android:id="@id/feed_ad_replay" android:paddingTop="9.5dp" android:paddingBottom="9.5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="44.0dp" android:text="@string/mannor_replay" />
+        </LinearLayout>
+        <FrameLayout android:id="@id/fl_mask_bottom_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" />
+    </LinearLayout>
+</FrameLayout>

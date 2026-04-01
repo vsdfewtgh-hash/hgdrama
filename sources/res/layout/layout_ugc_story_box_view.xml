@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/root_view" android:background="@drawable/icon_creation_post_box_view_shadow" android:layout_width="100.0dp" android:layout_height="64.0dp">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="end|center" android:id="@id/box_view_bg" android:background="@drawable/skin_shape_creation_post_box_view_light" android:layout_width="76.0dp" android:layout_height="40.0dp" android:layout_marginEnd="12.0dp">
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:id="@id/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/expand_more" android:maxLines="1" android:layout_marginStart="16.0dp" android:layout_marginEnd="4.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/arrow_down_btn" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <ImageView android:id="@id/arrow_down_btn" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/global_unfold_bold16" android:layout_marginEnd="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/text" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </FrameLayout>
+</merge>

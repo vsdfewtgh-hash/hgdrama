@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_gravity="center" android:background="@drawable/bg_pugc_subscribe" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_subscribe" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_subscribe" android:layout_width="8.0dp" android:layout_height="8.0dp" android:src="@drawable/ic_pugc_subscribe_add" android:layout_marginStart="6.0dp" />
+        <TextView android:textSize="10.0sp" android:textColor="@color/color_white" android:layout_gravity="center_vertical" android:id="@id/tv_subscribe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/follow" android:maxLines="1" android:layout_marginStart="2.0dp" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="center" android:id="@id/iv_subscribed" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_pugc_subscribed" />
+</merge>

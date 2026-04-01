@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <layer-list>
+            <item android:gravity="right" android:height="40.0dp" android:width="16.0dp" android:drawable="@drawable/fast_scroll_thumb_white_in_audio_detail" android:left="15.0dp" android:top="15.0dp" android:right="6.0dp" android:bottom="15.0dp" />
+        </layer-list>
+    </item>
+</selector>

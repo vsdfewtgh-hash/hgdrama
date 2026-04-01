@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/ll_check_code_top" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_000000_40_light" android:id="@id/tv_send_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <View android:id="@id/v_divider" android:background="@color/skin_color_000000_40_light" android:layout_width="0.5dp" android:layout_height="14.0dp" android:layout_marginLeft="21.0dp" android:layout_marginTop="3.0dp" android:layout_marginRight="21.0dp" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_000000_40_light" android:id="@id/tv_count_down_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toEndOf="@id/v_divider" app:layout_constraintTop_toTopOf="parent" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_orange_brand_light" android:id="@id/tv_retry" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/resend_verify_code" app:layout_constraintBottom_toBottomOf="@id/v_divider" app:layout_constraintStart_toEndOf="@id/v_divider" app:layout_constraintTop_toTopOf="@id/v_divider" />
+    </LinearLayout>
+    <com.dragon.read.component.biz.impl.mine.loginv2.view.CaptchaViewV2 android:id="@id/captcha_view" android:layout_width="wrap_content" android:layout_height="50.0dp" android:layout_marginTop="32.0dp" android:layout_marginBottom="114.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/ll_check_code_top" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/opt_bg_view" android:layout_width="match_parent" android:layout_height="128.0dp" />
+    <com.dragon.read.base.basescale.ScaleImageView android:layout_gravity="end|top" android:id="@id/icon_shadow" android:layout_width="80.0dp" android:layout_height="80.0dp" android:src="@drawable/icon_staggered_infinite_book_shadow" app:skinTintColor="@color/skin_tint_color_1AFFFFFF" />
+    <View android:id="@id/mask_view" android:background="@color/skin_color_mask_CC000000_light" android:layout_width="match_parent" android:layout_height="128.0dp" />
+    <com.dragon.read.widget.bookcover.SimpleBookCover android:layout_gravity="center|bottom" android:id="@id/book_cover1" android:layout_width="84.0dp" android:layout_height="118.0dp">
+        <TextView android:textSize="@dimen/fqbase_sp_12" android:textColor="@color/color_FFFFFF" android:gravity="start|bottom" android:id="@id/card_book_score" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="36.0dp" android:paddingStart="4.0dp" android:paddingEnd="0.0dp" app:layout_constraintBottom_toBottomOf="parent" />
+    </com.dragon.read.widget.bookcover.SimpleBookCover>
+    <com.dragon.read.widget.bookcover.SimpleBookCover android:layout_gravity="center|bottom" android:id="@id/book_cover2" android:layout_width="76.0dp" android:layout_height="106.0dp" />
+    <com.dragon.read.widget.bookcover.SimpleBookCover android:layout_gravity="center|bottom" android:id="@id/book_cover3" android:layout_width="68.0dp" android:layout_height="94.0dp" />
+</FrameLayout>

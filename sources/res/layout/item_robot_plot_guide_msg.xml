@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.blurview.BlurView android:id="@id/blur_view" android:layout_width="match_parent" android:layout_height="wrap_content" app:blurOverlayColor="@color/color_222222_60" app:borderContentSrc="@drawable/bg_normal_content" app:borderLineSrc="@drawable/bg_normal_line"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.plugin.im.chatroom.holder.IMRobotPlotGuideMessageView android:id="@id/robot_clue_message_view" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</com.dragon.read.widget.blurview.BlurView>

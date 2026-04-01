@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:id="@id/reward_layout" android:background="@drawable/fqbase_bg_rectangle_radius_8" android:layout_width="156.0dp" android:layout_height="50.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/iv_reward" android:layout_width="26.0dp" android:layout_height="26.0dp" android:src="@drawable/gift_icon_539" />
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/tv_reward" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/send_gift" android:layout_marginStart="8.0dp" />
+</LinearLayout>

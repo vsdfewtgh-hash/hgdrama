@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:minWidth="150.0dp" android:minHeight="148.0dp" android:updatePeriodMillis="1800000" android:initialLayout="@layout/appwidget_ecom_order" android:previewImage="@drawable/image_app_widget_ecom_order_preview" android:resizeMode="horizontal|vertical" android:widgetCategory="home_screen"
+  xmlns:android="http://schemas.android.com/apk/res/android">> </appwidget-provider>

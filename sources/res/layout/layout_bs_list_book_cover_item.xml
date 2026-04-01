@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/skin_color_FBFBFB_light" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.dragon.read.widget.bookcover.SimpleBookCover android:id="@id/item_cover" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <View android:background="@drawable/bg_book_in_list_stroke" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

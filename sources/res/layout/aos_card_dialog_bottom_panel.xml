@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_panel_dialog_container" android:background="@drawable/aos_feed_bottom_panel_report_dislike_shape" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:background="@drawable/aos_bar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:layout_marginBottom="6.0dp" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/aos_feed_bottom_panel_item_round_shape" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+        <RelativeLayout android:id="@id/not_interesting_ll" android:background="@drawable/aos_feed_bottom_panel_item_round_shape" android:layout_width="match_parent" android:layout_height="52.0dp" android:paddingStart="16.0dp">
+            <ImageView android:id="@id/icon_dislike" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/aos_ic_s_s_heartbreak_outlined_20" android:layout_centerVertical="true" android:layout_marginEnd="12.0dp" android:layout_alignParentStart="true" />
+            <TextView android:textSize="14.0sp" android:textColor="#161823" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="不感兴趣" android:layout_centerVertical="true" android:layout_toEndOf="@id/icon_dislike" />
+            <View android:id="@id/not_interesting_line" android:background="#19161823" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_alignParentBottom="true" android:layout_marginStart="32.0dp" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/report_ll_inner" android:background="@drawable/aos_feed_bottom_panel_item_round_shape" android:layout_width="match_parent" android:layout_height="52.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+            <ImageView android:id="@id/icon_report_inner" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/aos_ic_s_s_exclamationtriangle_red_outlined_30" android:layout_centerVertical="true" android:layout_marginEnd="12.0dp" android:layout_alignParentStart="true" />
+            <TextView android:textSize="14.0sp" android:textColor="#fe2c55" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="举报" android:layout_centerVertical="true" android:layout_toEndOf="@id/icon_report_inner" />
+            <ImageView android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/aos_ic_s_s_arrowforward_outlined_19" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/layout_back_top" android:background="@drawable/fqbase_bg_rectangle_radius_20" android:layout_width="40.0dp" android:layout_height="40.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/iv_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/community_icon_back_to_top" />
+</FrameLayout>

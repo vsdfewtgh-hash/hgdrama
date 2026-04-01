@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/audio_progressbar_bg" android:layout_width="wrap_content" android:layout_height="28.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/commonui_audio_progressbar_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" app:srcCompat="@drawable/brightness_level_2" />
+    <ProgressBar android:layout_gravity="center_vertical" android:id="@id/commonui_audio_progressbar" android:layout_width="134.0dp" android:layout_height="3.0dp" android:layout_marginLeft="50.0dp" android:layout_marginRight="16.0dp" style="@style/audio_progressbar_style" />
+</FrameLayout>

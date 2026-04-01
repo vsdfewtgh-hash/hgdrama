@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/fold" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.dragon.community.common.ui.scale.CSSScaleTextView android:textSize="12.0sp" android:gravity="center" android:layout_gravity="center" android:id="@id/fold_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" />
+        <com.dragon.community.common.ui.scale.CSSScaleTextView android:textSize="12.0sp" android:gravity="center" android:layout_gravity="center" android:id="@id/click_to_unfold" android:paddingTop="12.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/click_to_unfold" android:drawablePadding="4.0dp" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/unfold_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+        <View android:layout_gravity="center" android:id="@id/line_left" android:layout_width="12.0dp" android:layout_height="0.5dp" android:layout_marginEnd="8.0dp" />
+        <com.dragon.community.common.ui.scale.CSSScaleTextView android:textSize="12.0sp" android:layout_gravity="center" android:id="@id/unfold" android:layout_width="wrap_content" android:layout_height="20.0dp" android:text="@string/unfold_view_text" />
+        <View android:layout_gravity="center" android:id="@id/line_right" android:layout_width="12.0dp" android:layout_height="0.5dp" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="290.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:theme="@style/fqbase_BoldText" android:textSize="16.0sp" android:textColor="@color/color_FFFFFF" android:gravity="center" android:layout_gravity="center|top" android:id="@id/tv_next_chapter_btn" android:background="@drawable/bg_audio_text_next_chapter_btn" android:layout_width="196.0dp" android:layout_height="40.0dp" android:layout_marginTop="60.0dp" android:text="@string/audio_to_text_play_next_chapter" />
+</FrameLayout>

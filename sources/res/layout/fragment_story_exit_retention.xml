@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/color_black_mask_50" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/view_pager" android:paddingLeft="48.0dp" android:paddingRight="48.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="434.0dp" app:layout_constraintBottom_toTopOf="@id/close_button" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" />
+    <View android:id="@id/prev_page" android:layout_width="48.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="@id/view_pager" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/view_pager" />
+    <View android:id="@id/next_page" android:layout_width="48.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="@id/view_pager" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/view_pager" />
+    <ImageView android:id="@id/close_button" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginTop="32.0dp" android:src="@null" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/view_pager" app:layout_constraintVertical_chainStyle="packed" />
+</androidx.constraintlayout.widget.ConstraintLayout>

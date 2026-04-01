@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/polaris_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="match_parent" android:layout_height="146.0dp" android:src="@drawable/polaris_ic_redpacket_top" android:scaleType="fitXY" />
+    <ImageView android:id="@id/img_rmb" android:layout_width="54.0dp" android:layout_height="54.0dp" android:layout_marginTop="119.0dp" android:src="@drawable/polaris_icon_rmb" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/img_back" android:padding="10.0dp" android:layout_width="30.0dp" android:layout_height="40.0dp" android:layout_marginTop="20.0dp" android:src="@drawable/polaris_icon_back" android:scaleType="centerInside" />
+    <TextView android:textSize="18.0sp" android:textColor="@color/polaris_white" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="40.0dp" android:layout_marginTop="20.0dp" android:text="收到的红包" android:layout_centerHorizontal="true" />
+    <FrameLayout android:id="@id/redpacket_header" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_below="@id/img_rmb">
+        <include android:id="@id/normal_header" android:visibility="visible" layout="@layout/polaris_layout_redpacket_header" />
+        <include android:id="@id/error_header" android:visibility="gone" layout="@layout/polaris_layout_redpacket_error" />
+    </FrameLayout>
+    <TextView android:textSize="16.0sp" android:textColor="@color/polaris_white" android:gravity="center" android:id="@id/tv_go_to_tab_task" android:background="@drawable/polaris_bg_redpacket_btn" android:visibility="visible" android:layout_width="match_parent" android:layout_height="42.0dp" android:layout_marginLeft="47.0dp" android:layout_marginTop="48.0dp" android:layout_marginRight="47.0dp" android:text="@string/polaris_get_more_money" android:layout_below="@id/redpacket_header" android:layout_centerHorizontal="true" />
+</RelativeLayout>

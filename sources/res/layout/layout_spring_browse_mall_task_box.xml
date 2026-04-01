@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="center" android:id="@id/fl_progress" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.dragon.read.widget.CircleProgressView android:id="@id/cp_progress" android:background="@drawable/bg_browse_task_progress" android:layout_width="52.0dp" android:layout_height="52.0dp" app:circle_progress_color="@color/skin_color_FF5732_light" app:circle_progress_width="3.0dp" app:circle_stroke_round="true" />
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_spring_festival_browse_task" />
+    </FrameLayout>
+    <TextView android:textSize="10.0sp" android:textColor="@color/color_FFFFFF" android:ellipsize="end" android:gravity="center" android:layout_gravity="center|bottom" android:id="@id/tv_button" android:background="@drawable/skin_bg_round_ec_btn_style_new_light" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="52.0dp" android:layout_height="wrap_content" android:maxLines="1" />
+</merge>

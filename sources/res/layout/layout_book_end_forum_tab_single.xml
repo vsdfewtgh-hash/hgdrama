@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="16.0sp" android:textColor="@color/skin_color_FF000000_light" android:id="@id/tab_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    <TextView android:textSize="9.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/tab_red_dot" android:background="@drawable/bg_tab_red_dot" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="16.0dp" android:layout_marginTop="-3.0dp" android:minWidth="16.0dp" android:layout_alignTop="@id/tab_text" android:layout_alignRight="@id/tab_text" />
+    <FrameLayout android:id="@id/fl_author_online_layout" android:visibility="gone" android:clipChildren="false" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_centerVertical="true" android:layout_alignParentStart="true">
+        <com.dragon.read.social.comment.ui.UserAvatarLayout android:id="@id/author_avatar" android:layout_width="wrap_content" android:layout_height="wrap_content" app:avatarSize="24.0dp" />
+        <TextView android:theme="@style/fqbase_BoldText" android:textSize="9.0sp" android:gravity="center" android:layout_gravity="start|bottom" android:id="@id/tv_author_online_text" android:background="@drawable/bg_author_online_tip" android:layout_width="46.0dp" android:layout_height="16.0dp" android:layout_marginBottom="11.0dp" android:text="@string/author_online" android:layout_marginStart="17.0dp" />
+    </FrameLayout>
+</RelativeLayout>

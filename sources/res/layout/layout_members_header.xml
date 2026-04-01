@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.dragon.read.plugin.im.recycler.IMRecyclerView android:id="@id/member_recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:id="@id/all_member_entrance" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_40_light" android:id="@id/all_member_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:id="@id/arrow_right" android:layout_width="4.5dp" android:layout_height="8.0dp" android:src="@drawable/skin_icon_member_arrow_light" android:layout_marginStart="4.0dp" />
+    </LinearLayout>
+</LinearLayout>

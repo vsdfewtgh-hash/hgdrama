@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.social.ui.GradientBlendModeFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" app:edgeSizeLeft="16.0dp" app:edgeSizeRight="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.dragon.read.base.basescale.ScaleTextView android:theme="@style/BoldText" android:textSize="16.0sp" android:textColor="@color/immersive_white" android:id="@id/relate_video_layout_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/detail_page_relate_video_layout_title" android:layout_alignParentTop="true" android:layout_marginStart="16.0dp" android:layout_alignParentStart="true" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/relate_video_layout_more_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@id/relate_video_layout_title" android:layout_alignBottom="@id/relate_video_layout_title" android:layout_marginEnd="16.0dp" android:layout_alignParentEnd="true">
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/color_FFFFFF_40" android:id="@id/tv_more" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/detail_page_relate_video_layout_more" />
+            <com.dragon.read.base.basescale.ScaleImageView android:id="@id/iv_more" android:layout_width="10.0dp" android:layout_height="10.0dp" android:src="@drawable/icon_detail_page_more_arrow" android:translationY="0.5dp" />
+        </LinearLayout>
+        <com.dragon.read.widget.OverScrollLayout android:id="@id/over_scroll_layout" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_below="@id/relate_video_layout_title">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/relate_video_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+        </com.dragon.read.widget.OverScrollLayout>
+    </RelativeLayout>
+</com.dragon.read.social.ui.GradientBlendModeFrameLayout>

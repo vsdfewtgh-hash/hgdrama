@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="#ffffff" android:layout_width="match_parent" android:layout_height="600.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/titleLinear" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/ad_log_text_primary" android:gravity="center" android:id="@id/textTitle" android:layout_width="wrap_content" android:layout_height="60.0dp" android:text="@string/ad_log_scene_inference_title" />
+        <ImageView android:layout_gravity="center_vertical" android:layout_width="10.0dp" android:layout_height="12.0dp" android:src="@drawable/icon_change" android:scaleType="fitXY" />
+    </LinearLayout>
+    <TextView android:textSize="15.0sp" android:textColor="@color/ad_log_text_primary" android:gravity="center" android:id="@id/settingsText" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="60.0dp" android:text="@string/ad_log_settings" android:layout_alignParentRight="true" android:paddingHorizontal="8.0dp" />
+    <View android:id="@id/dividerView" android:background="@drawable/divider_line_bg" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_below="@id/titleLinear" />
+    <com.bytedance.tomatolog.loginfo.ui.FrameLayoutAdSceneDiagnose android:id="@id/frameLayoutAdSceneDiagnose" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/dividerView" />
+    <com.bytedance.tomatolog.loginfo.ui.FrameLayoutAdLogList android:id="@id/frameLayoutAdLogList" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/dividerView" />
+</RelativeLayout>

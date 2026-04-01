@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.dragon.read.widget.swipeback.SwipeBackLayout android:id="@id/swipeBackLayout" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" app:isEdgeSwipeOnly="false" app:track_edge="top" app:useDefaultListener="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/root" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/content_layout" android:background="@drawable/skin_shape_dialog_bg_light" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" app:skinTintBgColor="@color/skin_tint_color_282828">
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/title" android:layout_width="match_parent" android:layout_height="64.0dp" android:text="声音设置" />
+            <View android:id="@id/top_line" android:background="@color/skin_color_gray_10_light" android:layout_width="match_parent" android:layout_height="0.5dp" />
+            <RelativeLayout android:layout_gravity="center" android:id="@id/select_tab" android:background="@drawable/skin_bg_audio_tone_select_tab_light" android:layout_width="wrap_content" android:layout_height="32.0dp" android:layout_marginBottom="8.0dp">
+                <View android:id="@id/white_banner" android:background="@drawable/bg_audio_tone_select_tab_text" android:layout_width="100.0dp" android:layout_height="28.0dp" android:layout_marginLeft="2.0dp" android:layout_centerVertical="true" app:skinTintBgColor="@color/skin_tint_color_282828" />
+                <TextView android:textSize="13.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/ai_tab" android:layout_width="100.0dp" android:layout_height="28.0dp" android:text="AI朗读" android:layout_centerVertical="true" />
+                <TextView android:textSize="13.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/voice_tab" android:layout_width="100.0dp" android:layout_height="28.0dp" android:text="真人讲书" android:layout_toRightOf="@id/ai_tab" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <com.dragon.read.component.audio.impl.ui.tone.ToneSelectTabLayout android:id="@id/tone_select_tab_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <View android:background="@color/skin_color_gray_10_light" android:layout_width="match_parent" android:layout_height="0.5dp" />
+            <TextView android:textSize="17.0sp" android:textColor="@color/skin_color_black_light" android:gravity="center" android:id="@id/dialog_close" android:layout_width="match_parent" android:layout_height="50.0dp" android:text="@string/close" />
+        </LinearLayout>
+        <View android:id="@id/dark_mask" android:background="@drawable/fqbase_bg_bottom_dialog_dark_mask" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </RelativeLayout>
+</com.dragon.read.widget.swipeback.SwipeBackLayout>

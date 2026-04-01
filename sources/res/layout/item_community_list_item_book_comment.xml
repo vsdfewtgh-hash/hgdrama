@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/cover_container" android:clickable="true" android:layout_width="98.0dp" android:layout_height="139.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0dp" android:textColor="@color/skin_color_black_light" android:ellipsize="end" android:id="@id/tv_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="9.0dp" android:lines="2" app:enableScale="true" app:layout_constraintEnd_toEndOf="@id/cover_container" app:layout_constraintStart_toStartOf="@id/cover_container" app:layout_constraintTop_toBottomOf="@id/cover_container" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/user_container" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="@id/cover_container" app:layout_constraintStart_toStartOf="@id/tv_title" app:layout_constraintTop_toBottomOf="@id/tv_title">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/user_avatar" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginRight="2.0dp" app:placeholderImage="@null" app:roundAsCircle="true" />
+        <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0dp" android:textColor="@color/skin_color_gray_40_light" android:ellipsize="end" android:id="@id/tv_user_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" app:enableScale="true" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

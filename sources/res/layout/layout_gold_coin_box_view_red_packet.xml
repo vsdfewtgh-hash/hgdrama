@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/container" android:layout_width="60.0dp" android:layout_height="110.0dp">
+        <ImageView android:id="@id/iv_red_packet_close" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginBottom="2.0dp" android:src="@drawable/gold_coin_box_red_packet_close" android:layout_above="@id/iv_red_packet" android:layout_alignParentRight="true" />
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/iv_guide_anim" android:visibility="gone" android:layout_width="130.0dp" android:layout_height="130.0dp" android:layout_marginLeft="-40.0dp" android:layout_marginRight="-40.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/iv_red_packet" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/gold_coin_box_packet_margin_bottom" android:scaleType="fitCenter" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="10.0sp" android:textColor="@color/color_FFFFFF" android:id="@id/tv_reward" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="11.0dp" android:layout_above="@id/tv_text" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="10.0sp" android:textColor="@color/color_FFFFFF" android:id="@id/tv_reward_pending_to_get" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:layout_above="@id/tv_text" android:layout_centerHorizontal="true" />
+        <com.dragon.read.goldcoinbox.widget.GoldCoinBoxTextView android:gravity="center" android:id="@id/tv_text" android:layout_width="56.0dp" android:layout_height="20.0dp" android:layout_marginBottom="10.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/welfare_anim_view" android:visibility="gone" android:layout_width="100.0dp" android:layout_height="100.0dp" android:layout_marginLeft="-20.0dp" android:layout_marginRight="-20.0dp" android:layout_above="@id/tv_text" app:lottie_loop="true" app:lottie_repeatCount="2" />
+    </RelativeLayout>
+</merge>

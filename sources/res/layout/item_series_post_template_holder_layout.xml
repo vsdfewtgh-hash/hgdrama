@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root" android:clipChildren="true" android:layout_width="@dimen/series_post_template_choose_item_width" android:layout_height="@dimen/series_post_template_choose_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:id="@id/loading_placeholder" android:background="@drawable/skin_series_post_template_item_loading_light" android:visibility="gone" android:layout_width="@dimen/series_post_template_choose_width" android:layout_height="@dimen/series_post_template_choose_height" />
+    <FrameLayout android:layout_gravity="center" android:id="@id/cover_container" android:layout_width="@dimen/series_post_template_choose_width" android:layout_height="@dimen/series_post_template_choose_height">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/bg_image_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:actualImageScaleType="centerCrop" />
+    </FrameLayout>
+    <ImageView android:layout_gravity="center" android:id="@id/unselected_border" android:layout_width="@dimen/series_post_template_choose_width" android:layout_height="@dimen/series_post_template_choose_height" android:src="@drawable/skin_series_post_template_item_unselected_border_light" />
+    <ImageView android:layout_gravity="center" android:id="@id/selected_border" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/series_post_template_item_selected_border" />
+</FrameLayout>

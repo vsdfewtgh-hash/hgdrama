@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="240.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:textColor="@color/skin_color_gray_40_light" android:id="@id/tv_empty_post" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="80.0dp" />
+    <com.dragon.read.social.ui.PublishButton android:id="@id/publish_button" android:layout_width="160.0dp" android:layout_height="44.0dp" android:layout_marginTop="20.0dp" />
+    <LinearLayout android:id="@id/layout_mid_buttons" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="28.0dp">
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/skin_color_orange_brand_light" android:gravity="center" android:id="@id/invite_button" android:background="@drawable/shape_topic_invite_btn_bg" android:layout_width="103.0dp" android:layout_height="36.0dp" android:text="@string/invite_answer" android:layout_marginEnd="24.0dp" app:skinTintBgColor="@color/skin_color_gray_03_dark" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/skin_color_white_light" android:gravity="center" android:id="@id/rec_book_button" android:background="@drawable/fqbase_shape_topic_publish_btn_bg" android:layout_width="103.0dp" android:layout_height="36.0dp" android:text="@string/recommend_book" app:skinTintBgColor="@color/skin_color_orange_brand_dark" />
+    </LinearLayout>
+</LinearLayout>

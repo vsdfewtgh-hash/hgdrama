@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/root_view" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.dragon.read.component.shortvideo.impl.v2.SingleViewPager2Container android:id="@id/view_pager_container" android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.viewpager2.widget.ViewPager2 android:orientation="vertical" android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <ImageView android:layout_gravity="left|bottom" android:id="@id/left_clip_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/left_clip" />
+            <ImageView android:layout_gravity="right|bottom" android:id="@id/right_clip_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/right_clip" />
+            <View android:id="@id/mask_view" android:background="@drawable/series_book_mall_top_mask" android:layout_width="match_parent" android:layout_height="108.0dp" />
+            <RelativeLayout android:id="@id/load_layout" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <ViewStub android:id="@id/animation_container" android:layout="@layout/view_stub_animation_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </com.dragon.read.component.shortvideo.impl.v2.SingleViewPager2Container>
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="end" android:id="@id/split_screen_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

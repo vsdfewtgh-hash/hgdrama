@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rellay_root_view" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/small_ad_container" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="125.0dp" />
+    <RelativeLayout android:background="@color/transparent" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="125.0dp" android:layout_alignParentBottom="true">
+        <TextView android:textSize="14.0sp" android:textColor="@color/color_999999" android:gravity="center" android:id="@id/old_ad_btn_skip" android:background="@drawable/bg_ad_btn_skip_old" android:visibility="gone" android:layout_width="55.0dp" android:layout_height="33.0dp" android:layout_marginTop="45.0dp" android:text="@string/text_ad_skip" android:layout_marginEnd="20.0dp" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/big_ad_container" android:background="@color/transparent" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/color_FFFFFF" android:gravity="center" android:id="@id/new_ad_btn_skip" android:background="@drawable/bg_ad_btn_skip" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/text_ad_skip" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" android:layout_marginEnd="16.0dp" android:layout_alignParentEnd="true" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/color_FFFFFF" android:gravity="center" android:id="@id/shake_setting" android:background="@drawable/bg_ad_btn_shake" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/text_shake_setting" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" android:layout_marginStart="16.0dp" android:layout_alignParentStart="true" />
+    <FrameLayout android:id="@id/fl_imc_splash_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/fl_natural_splash_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <View android:id="@id/cover_mask" android:background="@drawable/layer_splash_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <View android:id="@id/loading_layout" android:background="@color/color_F5F5F5" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/loading" android:visibility="gone" android:layout_width="62.0dp" android:layout_height="62.0dp" android:layout_centerInParent="true" app:lottie_autoPlay="true" app:lottie_loop="true" />
+</RelativeLayout>

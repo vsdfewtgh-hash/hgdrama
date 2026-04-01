@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/comic_linear_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cover_container" android:layout_width="112.0dp" android:layout_height="64.0dp">
+            <com.facebook.drawee.view.SimpleDraweeView android:id="@id/comic_chapter_cover" android:layout_width="112.0dp" android:layout_height="64.0dp" android:scaleType="centerCrop" app:actualImageScaleType="none" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:placeholderImage="@drawable/comic_reader_catalog_item_normal" app:placeholderImageScaleType="fitXY" app:roundedCornerRadius="4.0dp" app:roundingBorderColor="@color/color_000000_10" app:roundingBorderWidth="0.5dp" />
+            <ImageView android:id="@id/cover_mask" android:visibility="gone" android:layout_width="112.0dp" android:layout_height="64.0dp" android:src="@drawable/comic_cover_mask" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <ImageView android:id="@id/icon_cover_addition" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginBottom="6.0dp" android:src="@drawable/icon_comic_lock" android:layout_marginEnd="6.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12.0dp" android:layout_marginEnd="20.0dp">
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="14.0sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="start|center" android:layout_gravity="start|center" android:id="@id/comic_chapter_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" />
+            <com.dragon.read.base.basescale.ScaleTextView android:textSize="12.0sp" android:textColor="@color/color_FFFFFF_40" android:id="@id/comic_sub_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:id="@id/item_end_margin" android:background="@drawable/fqbase_vertical_divider_transparent_20" android:layout_width="match_parent" android:layout_height="10.0dp" />
+</LinearLayout>
